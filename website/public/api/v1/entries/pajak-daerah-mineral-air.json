@@ -1,17 +1,17 @@
 {
   "api": "tarif-pajak-id",
   "version": "v1",
-  "generated": "2026-08-29T07:16:55.000Z",
+  "generated": "2026-09-05T23:07:01.000Z",
   "data": {
     "id": "pajak-daerah-mineral-air",
     "category": "Pajak Daerah",
     "taxType": "Pajak Daerah",
     "transactionType": "Pajak MBLB",
-    "description": "Pajak atas pengambilan/eksploitasi mineral bukan logam dan batuan. Tarif maksimum 20% dari nilai jual penghasilan (NJP) per Pasal 58 UU 1/2022.",
+    "description": "Pajak atas pengambilan/eksploitasi mineral bukan logam dan batuan. Tarif maksimum 20% dari nilai jual penghasilan (NJP) per Pasal 63 ayat (1) UU 1/2022.",
     "rate": {
       "type": "percentage",
       "value": 20,
-      "effectiveRate": "Tarif maksimum 20% (Pasal 58 UU 1/2022); besaran pastinya ditetapkan Perda"
+      "effectiveRate": "Tarif maksimum 20% (Pasal 63 ayat (1) UU 1/2022); besaran pastinya ditetapkan Perda"
     },
     "taxBase": "NJP (Nilai Jual Penghasilan)",
     "payer": "WP Daerah",
@@ -23,25 +23,25 @@
     "legalBasis": [
       {
         "regulation": "UU 1/2022 (HKPD)",
-        "article": "Pasal 58",
-        "sourceUrl": "https://peraturan.bpk.go.id/Details/189054/uu-no-1-tahun-2022"
+        "article": "Pasal 63 ayat (1)",
+        "sourceUrl": "https://peraturan.bpk.go.id/Details/195696/uu-no-1-tahun-2022"
       }
     ],
     "supersedes": [],
     "supersededBy": [],
-    "notes": "Tarif maksimum 20% dari NJP (sebelumnya maks 25% era UU 28/2009). Ketentuan PBJT UU 1/2022 berlaku penuh sejak 5 Januari 2023.",
+    "notes": "Tarif maksimum 20% dari NJP (sebelumnya maks 25% era UU 28/2009). Ketentuan MBLB UU 1/2022 berlaku penuh sejak 5 Januari 2023.",
     "examples": [
       {
         "scenario": "Penambangan pasir NJP Rp 100.000.000",
         "calculation": "10%×100jt",
-        "result": "Pajak=R10.000.000"
+        "result": "Pajak = Rp 10.000.000"
       }
     ],
     "tags": [
       "pajak-daerah",
       "mblb"
     ],
-    "lastVerified": "2026-05-28",
+    "lastVerified": "2026-09-05",
     "relatedEntries": {
       "sameCategory": [
         "pajak-daerah-hotel",

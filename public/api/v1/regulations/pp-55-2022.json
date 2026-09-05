@@ -1,7 +1,7 @@
 {
   "api": "tarif-pajak-id",
   "version": "v1",
-  "generated": "2026-08-29T07:16:55.000Z",
+  "generated": "2026-09-05T23:07:01.000Z",
   "data": {
     "id": "pp-55-2022",
     "number": "55",
@@ -11,7 +11,7 @@
     "type": "PP",
     "promulgationDate": "2022-12-20",
     "effectiveDate": "2022-12-20",
-    "sourceUrl": "https://peraturan.bpk.go.id/Details/194769/pp-no-55-tahun-2022",
+    "sourceUrl": "https://peraturan.bpk.go.id/Details/233488/pp-no-55-tahun-2022",
     "status": "diubah_sebagian",
     "description": "PP penyesuaian pengaturan PPh, antara lain PPh Final UMKM 0,5% untuk peredaran bruto s.d. Rp 4,8 miliar (termasuk membuka fasilitas bagi WP badan). Berlaku pada tanggal diundangkan, 20 Desember 2022. Diubah oleh PP 20/2026 (berlaku 22 April 2026), antara lain ketentuan UMKM: fasilitas 0,5% hanya untuk WP OP tanpa batas waktu; WP badan (PT/CV) tidak lagi memperoleh fasilitas.",
     "relevantArticles": "Pasal 2, 3, Pasal 56-59 (UMKM)",
@@ -20,9 +20,9 @@
       "pp-20-2026"
     ],
     "referencingEntries": [
-      "bea-masuk-asean-atiga",
       "pph-umkm-05pct-2023",
-      "pph-umkm-05pct-op-pp20-2026"
+      "pph-umkm-05pct-op-pp20-2026",
+      "pph-umkm-0pct-500jt"
     ]
   }
 }

@@ -1,19 +1,19 @@
 {
   "api": "tarif-pajak-id",
   "version": "v1",
-  "generated": "2026-08-29T07:16:55.000Z",
+  "generated": "2026-09-05T23:07:01.000Z",
   "data": {
     "id": "pph-badan-ikn-10y",
     "category": "PPh",
     "taxType": "PPh Badan",
-    "transactionType": "PPh Badan IKN 10 Tahun (10%)",
-    "description": "Tarif PPh badan 10% setelah masa fasilitas 0% di IKN.",
+    "transactionType": "PPh Badan IKN Pasca-Masa Fasilitas (Efektif 11%)",
+    "description": "Setelah berakhirnya masa fasilitas pengurangan 100% di IKN, kegiatan usaha di IKN diberikan pengurangan 50% dari jumlah PPh badan terutang, sehingga tarif efektifnya 11% (50% × 22%). Tarif '10%' tidak ada dalam regulasi.",
     "rate": {
       "type": "percentage",
-      "value": 10
+      "value": 11
     },
-    "taxBase": "Penghasilan Kena Pajak (PKP) badan",
-    "payer": "WP Badan yang beroperasi di IKN",
+    "taxBase": "PPh terutang atas kegiatan usaha di IKN (pengurangan 50% dari tarif umum 22% -> efektif 11%)",
+    "payer": "WP Badan yang beroperasi di IKN (pasca masa fasilitas pengurangan 100%)",
     "recipient": "Negara",
     "withholder": null,
     "effectiveFrom": "2024-01-01",
@@ -21,28 +21,33 @@
     "status": "berlaku",
     "legalBasis": [
       {
-        "regulation": "PP 28/2023",
-        "article": "Pasal 2",
-        "sourceUrl": "https://peraturan.bpk.go.id/Details/196894/pp-no-28-tahun-2023"
+        "regulation": "PP 12/2023",
+        "article": "Fasilitas pengurangan PPh badan bagi pelaku usaha di IKN (pengurangan 100% disusul 50%)"
+      },
+      {
+        "regulation": "PMK 28/2024",
+        "article": "Pasal 30-32 (fasilitas pengurangan PPh badan di IKN)",
+        "sourceUrl": "https://peraturan.bpk.go.id/Details/286058/pmk-no-28-tahun-2024"
       }
     ],
     "supersedes": [],
     "supersededBy": [],
-    "notes": "Tarif PPh badan 10% setelah masa fasilitas 0% di IKN.",
+    "notes": "Insentif PPh badan IKN diatur PP 12/2023 jo. PMK 28/2024 (BUKAN PP 28/2023 — PP 28/2023 adalah PP omnibus penyelenggaraan kewenangan pemerintah/pajak daerah). Struktur: pengurangan PPh badan 100% (efektif 0%) selama masa fasilitas sesuai nilai investasi, disusul pengurangan 50% dari PPh terutang -> efektif 11% (50% × 22%). Tidak ada tarif 10% dalam regulasi IKN.",
     "examples": [
       {
-        "scenario": "PT di IKN PKP Rp 1.000.000.000",
-        "calculation": "10% × 1.000.000.000",
-        "result": "PPh Badan = Rp 100.000.000"
+        "scenario": "PT di IKN PKP Rp 1.000.000.000 pada tahun pasca masa fasilitas 100%",
+        "calculation": "PPh terutang = 22% × 1 miliar, lalu dikurangi 50%",
+        "result": "PPh Badan = Rp 22.000.000 × 50% = Rp 11.000.000 (efektif 11%)"
       }
     ],
     "tags": [
       "pph-badan",
       "ikn",
       "fasilitas",
+      "tarif-dikurangi",
       "berlaku"
     ],
-    "lastVerified": "2026-05-28",
+    "lastVerified": "2026-09-05",
     "relatedEntries": {
       "sameCategory": [
         "pph-badan-2022-plus",

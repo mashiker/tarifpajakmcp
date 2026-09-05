@@ -1,11 +1,11 @@
 {
   "api": "tarif-pajak-id",
   "version": "v1",
-  "generated": "2026-08-29T07:16:55.000Z",
+  "generated": "2026-09-05T23:07:01.000Z",
   "data": {
     "category": "Cukai",
     "taxType": "Cukai",
-    "description": "Cukai — pungutan negara atas barang tertentu (hasil tembakau, etil alkohol, MMEA, KMEA, rokok elektrik) — tarif 2025 = 2024 (dibekukan s.d. 2027)",
+    "description": "Cukai — pungutan negara atas barang tertentu (hasil tembakau, etil alkohol, MMEA, KMEA, rokok elektrik) — tarif 2025 = 2024; 2025-2026 terkonfirmasi tidak naik (2027 masih komitmen kebijakan)",
     "count": 3,
     "entries": [
       {

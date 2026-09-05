@@ -1,7 +1,7 @@
 {
   "api": "tarif-pajak-id",
   "version": "v1",
-  "generated": "2026-08-29T07:16:55.000Z",
+  "generated": "2026-09-05T23:07:01.000Z",
   "data": {
     "id": "pph-final-konstruksi",
     "category": "PPh",
@@ -35,7 +35,7 @@
     ],
     "supersedes": [],
     "supersededBy": [],
-    "notes": "Struktur 7 tarif final konstruksi diatur PP 9/2022 (perubahan kedua atas PP 51/2008), pelaksana UU 7/2021 Pasal 40; berlaku sejak masa pajak April 2022. Sektor jasa konstruksinya sendiri (kualifikasi usaha, sertifikat) diatur PP 22/2020 jo. PP 14/2021. Kode objek pajak BPPU aktif 7 kode: 28-409-22 s.d. 28-409-28 dengan tarif 1,75% (kualifikasi kecil/perseorangan bersertifikat), 2,65% (selain kecil bersertifikat dan konstruksi terintegrasi bersertifikat), 3,5% (konsultansi bersertifikat), 4% (tanpa sertifikat badan usaha), dan 6% (konsultansi tanpa sertifikat). Kode lama era PP 51/2008 jo. PP 40/2009 (28-409-08 s.d. 28-409-14: perencanaan 4%/6%, pelaksanaan 2%/3%/4%, pengawasan 4%/6%) HISTORIS dan tidak dipakai lagi.",
+    "notes": "Struktur 7 kode objek pajak final konstruksi dengan 5 nilai tarif (1,75%, 2,65%, 3,5%, 4%, 6%) diatur PP 9/2022 (perubahan kedua atas PP 51/2008), pelaksana UU 7/2021 Pasal 40; berlaku sejak masa pajak April 2022. Sektor jasa konstruksinya sendiri (kualifikasi usaha, sertifikat) diatur PP 22/2020 jo. PP 14/2021. Kode objek pajak BPPU aktif 7 kode: 28-409-22 s.d. 28-409-28 dengan tarif 1,75% (kualifikasi kecil/perseorangan bersertifikat), 2,65% (selain kecil bersertifikat dan konstruksi terintegrasi bersertifikat), 3,5% (konsultansi bersertifikat), 4% (tanpa sertifikat badan usaha), dan 6% (konsultansi tanpa sertifikat). Kode lama era PP 51/2008 jo. PP 40/2009 (28-409-08 s.d. 28-409-14: perencanaan 4%/6%, pelaksanaan 2%/3%/4%, pengawasan 4%/6%) HISTORIS dan tidak dipakai lagi.",
     "examples": [
       {
         "scenario": "Pekerjaan Konstruksi Rp 100.000.000 oleh penyedia jasa kualifikasi kecil bersertifikat",

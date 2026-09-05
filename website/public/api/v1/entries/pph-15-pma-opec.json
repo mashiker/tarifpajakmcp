@@ -1,24 +1,24 @@
 {
   "api": "tarif-pajak-id",
   "version": "v1",
-  "generated": "2026-08-29T07:16:55.000Z",
+  "generated": "2026-09-05T23:07:01.000Z",
   "data": {
     "id": "pph-15-pma-opec",
-    "category": "PPh",
+    "category": "PPh 15",
     "taxType": "PPh 15",
-    "transactionType": "Perusahaan Minyak Asing (PMA)",
-    "description": "PPh deemed profit atas penghasilan badan usaha migas asing (PSC). Tarif 48%.",
+    "transactionType": "Perusahaan Minyak Asing (PMA) - HISTORIS",
+    "description": "ENRI HISTORIS (tidak berlaku lagi): PPh deemed profit 48% atas penghasilan badan usaha migas asing (PSC) pada rezim UU 7/1983 Pasal 15 ayat (4). Rezim ini sudah lama tidak berlaku.",
     "rate": {
       "type": "percentage",
       "value": 48
     },
     "taxBase": "Deemed profit (norma laba netto × peredaran bruto)",
-    "payer": "WP Badan / WP Luar Negeri",
+    "payer": "Badan usaha migas asing (PSC era UU 7/1983)",
     "recipient": "Negara",
     "withholder": null,
     "effectiveFrom": "1984-01-01",
     "effectiveTo": null,
-    "status": "berlaku",
+    "status": "dicabut",
     "legalBasis": [
       {
         "regulation": "UU 7/1983",
@@ -28,20 +28,21 @@
     ],
     "supersedes": [],
     "supersededBy": [],
-    "notes": "PPh Pasal 15: PPh deemed profit atas penghasilan badan usaha migas asing (PSC). Tarif 48%. Tarif 48%.",
+    "notes": "HISTORIS: tarif 48% adalah rezim UU 7/1983 Pasal 15 ayat (4) untuk badan usaha yang mendapat perlakuan khusus perusahaan minyak/gas bumi. Rezim ini sudah lama tidak berlaku — kontraktor KK/PKP2B saat ini dikenai tarif umum PPh badan (kini 22% sejak UU HPP). Tanggal berakhir rezim ini tidak dipastikan dalam sumber, sehingga effectiveTo dibiarkan null meski statusnya dicabut. Enri PPh 15 dimuat di file PPh 4(2) Final untuk sementara karena belum ada file kategori PPh 15 tersendiri.",
     "examples": [
       {
-        "scenario": "Perusahaan Minyak Asing (PMA) bruto Rp 10 miliar",
+        "scenario": "Perusahaan Minyak Asing (PMA) bruto Rp 10 miliar (rezim historis UU 7/1983)",
         "calculation": "Norma laba netto × 48%",
-        "result": "PPh 15 = deemed profit × 48%"
+        "result": "PPh 15 (historis) = deemed profit × 48% - TIDAK BERLAKU LAGI"
       }
     ],
     "tags": [
       "pph-15",
       "deemed-profit",
-      "berlaku"
+      "historis",
+      "uu-7-1983"
     ],
-    "lastVerified": "2026-05-28",
+    "lastVerified": "2026-09-05",
     "relatedEntries": {
       "sameCategory": []
     }

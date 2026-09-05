@@ -1,14 +1,14 @@
 {
   "category": "Cukai",
   "taxType": "Cukai",
-  "description": "Cukai — pungutan negara atas barang tertentu (hasil tembakau, etil alkohol, MMEA, KMEA, rokok elektrik) — tarif 2025 = 2024 (dibekukan s.d. 2027)",
+  "description": "Cukai — pungutan negara atas barang tertentu (hasil tembakau, etil alkohol, MMEA, KMEA, rokok elektrik) — tarif 2025 = 2024; 2025-2026 terkonfirmasi tidak naik (2027 masih komitmen kebijakan)",
   "entries": [
     {
       "id": "cukai-hasil-tembakau",
       "category": "Cukai",
       "taxType": "Cukai",
       "transactionType": "Cukai Hasil Tembakau (Rokok)",
-      "description": "Cukai atas rokok berdasarkan UU 39/2007 dengan tarif spesifik per batang sesuai jenis dan golongan. Tarif 2025 = 2024 (dibekukan, dijamin tidak naik s.d. 2027) melalui PMK 97/2024, efektif 1 Januari 2025.",
+      "description": "Cukai atas rokok berdasarkan UU 39/2007 dengan tarif spesifik per batang sesuai jenis dan golongan. Tarif 2025 = 2024 melalui PMK 97/2024, efektif 1 Januari 2025; kenaikan 2026 terkonfirmasi tidak terjadi, sementara 2027 masih berupa komitmen kebijakan.",
       "rate": {
         "type": "formula",
         "value": "Tarif spesifik per batang sesuai jenis/golongan",
@@ -35,7 +35,7 @@
       ],
       "supersedes": [],
       "supersededBy": [],
-      "notes": "Tarif utama 2025 (= 2024, dibekukan s.d. 2027): SKM Gol I Rp 1.231/batang (HJE min Rp 2.375), SKM Gol II Rp 746; SPM Gol I Rp 1.336 (HJE min Rp 2.495), SPM Gol II Rp 794; SKT/SPT Gol I Rp 378 (HJE Rp 1.555-2.170) dan Rp 483 (HJE > Rp 2.170); SKT/SPT Gol II Rp 223; SKT/SPT Gol III Rp 122 (tarif terendah); SKTF/SPTF Rp 1.231; cerutu (CRT) s.d. Rp 110.000/gram. Hasil tembakau impor: SKM Rp 1.231, SPM Rp 1.336 per batang. Menggantikan basis tarif PMK 202/2023 (tahun 2024).",
+      "notes": "Tarif utama 2025 (= 2024): SKM Gol I Rp 1.231/batang (HJE min Rp 2.375), SKM Gol II Rp 746; SPM Gol I Rp 1.336 (HJE min Rp 2.495), SPM Gol II Rp 794; SKT/SPT Gol I Rp 378 (HJE Rp 1.555-2.170) dan Rp 483 (HJE > Rp 2.170); SKT/SPT Gol II Rp 223; SKT/SPT Gol III Rp 122 (tarif terendah); SKTF/SPTF Rp 1.231; cerutu (CRT) s.d. Rp 110.000/gram. Hasil tembakau impor: SKM Rp 1.231, SPM Rp 1.336 per batang. Menggantikan basis tarif PMK 202/2023 (tahun 2024). Konfirmasi 2026: Desember 2025 Menkeu Purbaya Yudhi Sadewa & DJBC menegaskan tarif CHT dan HJE tidak naik di 2026; status 2027 masih berupa komitmen kebijakan yang perlu dipantau.",
       "examples": [
         {
           "scenario": "Rokok SKM Gol I produksi 10.000 batang",
@@ -135,7 +135,7 @@
       ],
       "supersedes": [],
       "supersededBy": [],
-      "notes": "Sejak 1 Januari 2025 (PMK 96/2024, perubahan kedua atas PMK 193/2021): rokok elektrik padat Rp 3.074/gram (HJE min Rp 6.240/gram); rokok elektrik cair sistem terbuka Rp 636/ml (HJE min Rp 1.368/ml); rokok elektrik cair sistem tertutup Rp 6.776/ml (HJE min Rp 41.983/cartridge). Skema ad valorem (±15-27% HJE) yang berlaku Jul-Des 2024 via PMK 202/2023 sudah tidak berlaku. Tarif 2025 = 2024, dibekukan s.d. 2027.",
+      "notes": "Sejak 1 Januari 2025 (PMK 96/2024, perubahan kedua atas PMK 193/2021): rokok elektrik padat Rp 3.074/gram (HJE min Rp 6.240/gram); rokok elektrik cair sistem terbuka Rp 636/ml (HJE min Rp 1.368/ml); rokok elektrik cair sistem tertutup Rp 6.776/ml (HJE min Rp 41.983/cartridge). Skema ad valorem (±15-27% HJE) yang berlaku Jul-Des 2024 via PMK 202/2023 sudah tidak berlaku. Tarif 2025 = 2024; sama dengan CHT, kenaikan 2026 terkonfirmasi tidak terjadi (2027 masih komitmen kebijakan).",
       "examples": [
         {
           "scenario": "e-Liquid sistem terbuka 10.000 botol × 10 ml",

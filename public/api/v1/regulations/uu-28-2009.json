@@ -1,7 +1,7 @@
 {
   "api": "tarif-pajak-id",
   "version": "v1",
-  "generated": "2026-08-29T07:16:55.000Z",
+  "generated": "2026-09-05T23:07:01.000Z",
   "data": {
     "id": "uu-28-2009",
     "number": "28",
@@ -12,8 +12,8 @@
     "promulgationDate": "2009-09-23",
     "effectiveDate": "2010-01-01",
     "sourceUrl": "https://peraturan.bpk.go.id/Details/44213/uu-no-28-tahun-2009",
-    "status": "dicabut_sebagian",
-    "description": "UU PDRD lama. Mengatur PBB, BPHTB, dan pajak daerah. Dicabut sebagian oleh UU 1/2022 (HKPD) yang mengambil alih PBB-P3 dan BPHTB.",
+    "status": "dicabut",
+    "description": "UU PDRD lama (historis). Mengatur PBB, BPHTB, dan pajak daerah. UU 1/2022 (HKPD) Pasal 130 mencabut UU 28/2009 pada tanggal berakhirnya masa transisi — 5 Januari 2025; sejak itu seluruh PBB-P2/PBB-P3/BPHTB/pajak daerah diatur UU 1/2022.",
     "relevantArticles": "Pasal 1-7, 14",
     "relatedRegulations": [
       "uu-1-2022-hkpd"

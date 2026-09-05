@@ -1,14 +1,14 @@
 {
   "api": "tarif-pajak-id",
   "version": "v1",
-  "generated": "2026-08-29T07:16:55.000Z",
+  "generated": "2026-09-05T23:07:01.000Z",
   "data": {
-    "totalEntries": 140,
+    "totalEntries": 141,
     "totalCategories": 15,
     "totalRegulations": 47,
     "byStatus": {
       "berlaku": 109,
-      "dicabut": 20,
+      "dicabut": 21,
       "diubah": 11
     },
     "byCategory": [
@@ -75,7 +75,7 @@
       {
         "taxType": "PPh UMKM",
         "slug": "pph-umkm",
-        "count": 4
+        "count": 5
       },
       {
         "taxType": "PPN",

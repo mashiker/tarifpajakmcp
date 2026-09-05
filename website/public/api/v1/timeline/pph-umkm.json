@@ -1,7 +1,7 @@
 {
   "api": "tarif-pajak-id",
   "version": "v1",
-  "generated": "2026-08-29T07:16:55.000Z",
+  "generated": "2026-09-05T23:07:01.000Z",
   "data": {
     "group": "pph-umkm",
     "count": 3,
@@ -25,7 +25,7 @@
         "transactionType": "Penghasilan Usaha (PP 23/2018)",
         "rate": "0.5%",
         "effectiveFrom": "2018-07-01",
-        "effectiveTo": "2022-12-31",
+        "effectiveTo": "2022-04-30",
         "status": "dicabut",
         "legalBasis": "PP 23/2018 Pasal 2-3",
         "supersedes": [
@@ -39,8 +39,8 @@
         "id": "pph-umkm-05pct-2023",
         "transactionType": "Penghasilan Usaha (Peredaran Bruto s.d. Rp 4,8 miliar) - Era PP 55/2022",
         "rate": "0.5%",
-        "effectiveFrom": "2023-01-01",
-        "effectiveTo": "2026-04-21",
+        "effectiveFrom": "2022-01-01",
+        "effectiveTo": null,
         "status": "diubah",
         "legalBasis": "PP 55/2022 Pasal 2-3; UU 7/2021 (HPP) Pasal 4 ayat (2)",
         "supersedes": [

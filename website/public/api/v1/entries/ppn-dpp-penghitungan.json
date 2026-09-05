@@ -1,47 +1,64 @@
 {
   "api": "tarif-pajak-id",
   "version": "v1",
-  "generated": "2026-08-29T07:16:55.000Z",
+  "generated": "2026-09-05T23:07:01.000Z",
   "data": {
     "id": "ppn-dpp-penghitungan",
     "category": "PPN",
     "taxType": "PPN",
     "transactionType": "Dasar Pengenaan Pajak (DPP) PPN",
-    "description": "Aturan penghitungan DPP untuk PPN. DPP umum = harga jual/penggantian/impor.",
+    "description": "Aturan penghitungan Dasar Pengenaan Pajak (DPP) PPN. DPP umum = harga jual/penggantian/nilai impor/nilai ekspor. Sejak 1 Januari 2025, untuk penyerahan BKP/JKP selain barang mewah DPP menggunakan nilai lain 11/12 dari harga jual sehingga beban efektif 11% dari tarif dasar 12% (PMK 131/2024 jo. PMK 11/2025); BKP mewah memakai DPP penuh.",
     "rate": {
       "type": "percentage",
-      "value": 11
+      "value": 11,
+      "effectiveRate": "12% × 11/12 = 11% untuk selain barang mewah; 12% penuh untuk BKP mewah"
     },
     "taxBase": "Dasar Pengenaan Pajak (DPP)",
     "payer": "Konsumen / pembeli akhir",
     "recipient": "Negara",
     "withholder": null,
-    "effectiveFrom": "1984-04-01",
+    "effectiveFrom": "2025-01-01",
     "effectiveTo": null,
     "status": "berlaku",
     "legalBasis": [
       {
-        "regulation": "UU 8/1983",
-        "article": "Pasal 8",
-        "sourceUrl": "https://peraturan.bpk.go.id/Details/44024/uu-no-8-tahun-1983"
+        "regulation": "UU 7/2021 (HPP)",
+        "article": "Pasal 11 (Dasar Pengenaan Pajak)",
+        "sourceUrl": "https://peraturan.bpk.go.id/Details/185162/uu-no-7-tahun-2021"
+      },
+      {
+        "regulation": "UU 42/2009",
+        "article": "Pasal 11",
+        "sourceUrl": "https://peraturan.bpk.go.id/Details/45861/uu-no-42-tahun-2009"
+      },
+      {
+        "regulation": "PMK 131/2024",
+        "article": "Pasal 2-3",
+        "sourceUrl": "https://peraturan.bpk.go.id/Details/204066/pmk-no-131-tahun-2024"
+      },
+      {
+        "regulation": "PMK 11/2025",
+        "article": "Pasal 2-3 (DPP Nilai Lain & Besaran Tertentu PPN)",
+        "sourceUrl": "https://peraturan.bpk.go.id/Details/313574"
       }
     ],
     "supersedes": [],
     "supersededBy": [],
-    "notes": "DPP PPN = Harga Jual/Penggantian/Nilai Impor/Nilai Ekspor. Industri tertentu: DPP = 65-100% HJE.",
+    "notes": "DPP PPN = Harga Jual/Penggantian/Nilai Impor/Nilai Ekspor (Pasal 11 UU PPN). Sejak 1 Januari 2025 (PMK 131/2024 jo. PMK 11/2025): BKP mewah → DPP penuh dengan tarif 12%; selain barang mewah → DPP nilai lain 11/12 (efektif 11%). Frasa 'industri tertentu: DPP = 65-100% HJE' adalah rezim lama pra-UU HPP dan sudah tidak digunakan.",
     "examples": [
       {
-        "scenario": "Transaksi Dasar Pengenaan Pajak (DPP) PPN Rp 100.000.000",
-        "calculation": "11% × 100.000.000",
-        "result": "PPN = Rp 11.000.000"
+        "scenario": "Penyerahan BKP selain barang mewah Rp 100.000.000",
+        "calculation": "12% × (11/12 × 100.000.000)",
+        "result": "PPN = Rp 11.000.000 (efektif 11%)"
       }
     ],
     "tags": [
       "ppn",
       "detail",
+      "dpp-nilai-lain",
       "berlaku"
     ],
-    "lastVerified": "2026-05-28",
+    "lastVerified": "2026-09-05",
     "relatedEntries": {
       "sameCategory": [
         "ppn-11pct-effective-2025",

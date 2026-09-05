@@ -1,7 +1,7 @@
 {
   "api": "tarif-pajak-id",
   "version": "v1",
-  "generated": "2026-08-29T07:16:55.000Z",
+  "generated": "2026-09-05T23:07:01.000Z",
   "data": {
     "id": "pph-26-tax-treaty",
     "category": "PPh",
@@ -36,7 +36,7 @@
     ],
     "supersedes": [],
     "supersededBy": [],
-    "notes": "Tarif P3B bervariasi per negara. Contoh: Singapura 10-15%, Jepang 7-15%, Belanda 5-15%, Malaysia 10-15%, Australia 10-15%, UK 10-15%, US 10-15%, China 10%, India 10%, Korea 10-15%. Wajib disertai Certificate of Residence (CoR).",
+    "notes": "Tarif P3B bervariasi per negara. Contoh P3B Indonesia-Singapura terbaru (efektif 1 Januari 2022): dividen 10% (kepemilikan minimal 25%) atau 15%, bunga 10%, royalti 10%/8%, branch profit tax 10%. Contoh lain: Jepang 7-15%, Belanda 5-15%, Malaysia 10-15%, Australia 10-15%, UK 10-15%, US 10-15%, China 10%, India 10%, Korea 10-15%. Wajib disertai Certificate of Residence (CoR).",
     "examples": [
       {
         "scenario": "Dividen ke residen Singapura Rp 100.000.000",

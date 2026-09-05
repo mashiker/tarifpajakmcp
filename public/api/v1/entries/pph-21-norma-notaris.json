@@ -1,13 +1,13 @@
 {
   "api": "tarif-pajak-id",
   "version": "v1",
-  "generated": "2026-08-29T07:16:55.000Z",
+  "generated": "2026-09-05T23:07:01.000Z",
   "data": {
     "id": "pph-21-norma-notaris",
     "category": "PPh",
     "taxType": "PPh 21",
     "transactionType": "Norma - Notaris/PPAT",
-    "description": "Norma penghitungan penghasilan neto 50% dari bruto untuk pekerjaan bebas. Dasar: PMK 523/2002 jo. PMK 43/2022.",
+    "description": "Norma penghitungan penghasilan neto 50% dari bruto untuk pekerjaan bebas. Dasar: PP 16/2009 Pasal 17.",
     "rate": {
       "type": "percentage",
       "value": 50
@@ -21,14 +21,14 @@
     "status": "berlaku",
     "legalBasis": [
       {
-        "regulation": "PMK 523/KMK.04/2002",
-        "article": "Lampiran",
-        "sourceUrl": "https://peraturan.bpk.go.id/Details/47898/pmk-no-523kmk042002"
+        "regulation": "PP 16/2009",
+        "article": "Pasal 17",
+        "sourceUrl": "https://peraturan.bpk.go.id/Details/50297/pp-no-16-tahun-2009"
       },
       {
-        "regulation": "PMK 43/2022",
-        "article": "Lampiran",
-        "sourceUrl": "https://peraturan.bpk.go.id/Details/195814/pmk-no-43-tahun-2022"
+        "regulation": "UU 7/2021 (HPP)",
+        "article": "Pasal 17 ayat (1) huruf a",
+        "sourceUrl": "https://peraturan.bpk.go.id/Details/185162/uu-no-7-tahun-2021"
       }
     ],
     "supersedes": [],

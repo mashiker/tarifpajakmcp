@@ -1,9 +1,9 @@
 {
   "api": "tarif-pajak-id",
   "version": "v1",
-  "generated": "2026-08-29T07:16:55.000Z",
+  "generated": "2026-09-05T23:07:01.000Z",
   "data": {
-    "category": "Pajak Daerah",
+    "category": "PBB",
     "taxType": "PBB",
     "description": "Pajak Bumi dan Bangunan - Pajak atas bumi dan/atau bangunan yang dimiliki, dikuasai, dan/atau dimanfaatkan",
     "count": 4,
@@ -19,7 +19,7 @@
       {
         "id": "pbb-perkebunan",
         "transactionType": "PBB Perkebunan (PBB-P3)",
-        "rate": "0.05%",
+        "rate": "0.5%",
         "status": "berlaku",
         "effectiveFrom": "2022-01-01",
         "effectiveTo": null
@@ -27,7 +27,7 @@
       {
         "id": "pbb-kehutanan",
         "transactionType": "PBB Kehutanan (PBB-P3)",
-        "rate": "0.05%",
+        "rate": "0.5%",
         "status": "berlaku",
         "effectiveFrom": "2022-01-01",
         "effectiveTo": null
@@ -35,7 +35,7 @@
       {
         "id": "pbb-pertambangan",
         "transactionType": "PBB Pertambangan (PBB-P3)",
-        "rate": "0.05%",
+        "rate": "0.5%",
         "status": "berlaku",
         "effectiveFrom": "2022-01-01",
         "effectiveTo": null

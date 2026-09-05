@@ -1,7 +1,7 @@
 {
   "api": "tarif-pajak-id",
   "version": "v1",
-  "generated": "2026-08-29T07:16:55.000Z",
+  "generated": "2026-09-05T23:07:01.000Z",
   "data": {
     "id": "pph-22-impor-2024",
     "category": "PPh",
@@ -21,11 +21,6 @@
     "status": "berlaku",
     "legalBasis": [
       {
-        "regulation": "PP 60/2023",
-        "article": "Pasal 2",
-        "sourceUrl": "https://peraturan.go.id/id/pp-no-60-tahun-2023"
-      },
-      {
         "regulation": "PMK 51/2025",
         "article": "Pasal 3-4 (daftar barang impor)",
         "sourceUrl": "https://jdih.kemenkeu.go.id/dok/pmk-51-tahun-2025"
@@ -39,7 +34,7 @@
     ],
     "supersedes": [],
     "supersededBy": [],
-    "notes": "Tarif 7,5% untuk impor yang tidak menggunakan API atau menggunakan API umum (selain daftar barang impor tertentu yang dikenai 10% dan kedelai/gandum/tepung terigu API 0,5%). Impor dengan API produsen: 2,5%. Impor atas barang yang tidak dikuasai: 7,5% × harga jual lelang. Tanpa NPWP: tarif tidak final × 2. Daftar barang impor diperbarui melalui PMK 51/2025 (menggantikan PMK 34/PMK.010/2017 jo. PMK 41/PMK.010/2022 yang dicabut via PMK 81/2024).",
+    "notes": "Tarif 7,5% untuk impor yang tidak menggunakan API atau menggunakan API umum (selain daftar barang impor tertentu yang dikenai 10% dan kedelai/gandum/tepung terigu API 0,5%). Impor dengan API produsen: 2,5%. Impor atas barang yang tidak dikuasai: 7,5% × harga jual lelang. Tanpa NPWP: tarif tidak final × 2. Daftar barang impor diperbarui melalui PMK 51/2025 (mencabut dan menggantikan PMK 34/PMK.010/2017 jo. PMK 41/PMK.010/2022).",
     "tags": [
       "pph-22",
       "impor",

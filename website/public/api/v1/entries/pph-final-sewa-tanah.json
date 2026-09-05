@@ -1,7 +1,7 @@
 {
   "api": "tarif-pajak-id",
   "version": "v1",
-  "generated": "2026-08-29T07:16:55.000Z",
+  "generated": "2026-09-05T23:07:01.000Z",
   "data": {
     "id": "pph-final-sewa-tanah",
     "category": "PPh",
@@ -41,22 +41,12 @@
       "bangunan",
       "berlaku"
     ],
-    "lastVerified": "2026-05-26",
+    "lastVerified": "2026-09-05",
     "bppuKode": [
       {
-        "kode": "28-402-01",
-        "nama": "Pengalihan Hak atas Tanah dan/atau Bangunan",
-        "tarif": 2.5
-      },
-      {
-        "kode": "28-402-02",
-        "nama": "Pengalihan Rumah Sederhana dan Rumah Susun Sederhana yang Dilakukan oleh WP yang Usaha Pokoknya Mengalihkan Hak atas Tanah dan/atau Bangunan",
-        "tarif": 1
-      },
-      {
-        "kode": "28-402-03",
-        "nama": "Pengalihan Hak atas Tanah dan/atau Bangunan kepada Pemerintah, BUMN yang Mendapat Penugasan Khusus dari Pemerintah, atau BUMD yang Mendapat Penugasan Khusus dari Kepala Daerah, sesuai UU mengenai Pengadaan Tanah bagi Pembangunan untuk Kepentingan Umum",
-        "tarif": 0
+        "kode": "28-403-02",
+        "nama": "Persewaan Tanah dan/atau Bangunan",
+        "tarif": 10
       }
     ],
     "examples": [

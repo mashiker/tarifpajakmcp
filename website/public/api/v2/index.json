@@ -13,15 +13,15 @@
     "sources": "/api/v2/sources"
   },
   "release": {
-    "generatedAt": "2026-08-29T07:16:55.000Z",
-    "gitCommit": "ccb0caac060f017830bd03761da06a4fb1c71df6",
-    "sourceDateEpoch": 1787987815,
-    "sourceHash": "ca945dce06e5a02561cb265033c18fa8c545dc8f88de43fb8de6a5f0b211bc4e",
+    "generatedAt": "2026-09-05T23:07:01.000Z",
+    "gitCommit": "54ebd65cb4a509c153027d9a77b30fe06240b8c4",
+    "sourceDateEpoch": 1788649621,
+    "sourceHash": "d562c4c7a8c0fb1733f87d94bcc230e1e39c22cf518eda17c81d2d454a1d3990",
     "version": "0.1.0"
   },
   "stats": {
     "bppu": 7,
-    "categories": 7,
+    "categories": 16,
     "concepts": 41,
     "conflicts": 1,
     "rules": 67,

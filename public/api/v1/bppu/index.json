@@ -1,9 +1,9 @@
 {
   "api": "tarif-pajak-id",
   "version": "v1",
-  "generated": "2026-08-29T07:16:55.000Z",
+  "generated": "2026-09-05T23:07:01.000Z",
   "data": {
-    "count": 250,
+    "count": 249,
     "prefixes": [
       "22-100",
       "22-101",
@@ -21,7 +21,6 @@
       "27-102",
       "27-103",
       "28-401",
-      "28-402",
       "28-403",
       "28-404",
       "28-405",
@@ -277,7 +276,7 @@
       {
         "kode": "22-405-01",
         "nama": "Penghasilan Sehubungan dengan Aset Kripto yang dipungut oleh Penyelenggara Perdagangan Melalui Sistem Elektronik yang Merupakan Pedagang Fisik Aset Kripto",
-        "tarif": 0.1,
+        "tarif": 0.21,
         "entryId": "pph-22-kripto"
       },
       {
@@ -289,7 +288,7 @@
       {
         "kode": "22-405-02",
         "nama": "Penghasilan Sehubungan dengan Aset Kripto yang dipungut oleh Penyelenggara Perdagangan Melalui Sistem Elektronik yang Bukan Merupakan Pedagang Fisik Aset Kripto",
-        "tarif": 0.2,
+        "tarif": 0.21,
         "entryId": "pph-22-kripto"
       },
       {
@@ -1241,28 +1240,16 @@
         "entryId": "pph-final-bunga-deposito"
       },
       {
-        "kode": "28-402-01",
-        "nama": "Pengalihan Hak atas Tanah dan/atau Bangunan",
-        "tarif": 2.5,
-        "entryId": "pph-final-sewa-tanah"
-      },
-      {
-        "kode": "28-402-02",
-        "nama": "Pengalihan Rumah Sederhana dan Rumah Susun Sederhana yang Dilakukan oleh WP yang Usaha Pokoknya Mengalihkan Hak atas Tanah dan/atau Bangunan",
-        "tarif": 1,
-        "entryId": "pph-final-sewa-tanah"
-      },
-      {
-        "kode": "28-402-03",
-        "nama": "Pengalihan Hak atas Tanah dan/atau Bangunan kepada Pemerintah, BUMN yang Mendapat Penugasan Khusus dari Pemerintah, atau BUMD yang Mendapat Penugasan Khusus dari Kepala Daerah, sesuai UU mengenai Pengadaan Tanah bagi Pembangunan untuk Kepentingan Umum",
-        "tarif": 0,
-        "entryId": "pph-final-sewa-tanah"
+        "kode": "28-403-02",
+        "nama": "Persewaan Tanah dan/atau Bangunan",
+        "tarif": 10,
+        "entryId": "pph-23-sewa-tanah-bangunan"
       },
       {
         "kode": "28-403-02",
         "nama": "Persewaan Tanah dan/atau Bangunan",
         "tarif": 10,
-        "entryId": "pph-23-sewa-tanah-bangunan"
+        "entryId": "pph-final-sewa-tanah"
       },
       {
         "kode": "28-404-01",
@@ -1489,14 +1476,20 @@
       {
         "kode": "28-423-03",
         "nama": "Pemotongan atau Pemungutan PPh atas transaksi penjualan barang atau penyerahan jasa yang dilakukan oleh Wajib Pajak orang pribadi yang memiliki peredaran bruto tertentu sesuai dengan PP 55 Tahun 2022 dengan peredaran usaha s.d Rp500.000.000,00.",
-        "tarif": 0.5,
+        "tarif": 0,
         "entryId": "pph-umkm-05pct-2023"
       },
       {
         "kode": "28-423-03",
         "nama": "Pemotongan atau Pemungutan PPh atas transaksi penjualan barang atau penyerahan jasa yang dilakukan oleh Wajib Pajak orang pribadi yang memiliki peredaran bruto tertentu sesuai dengan PP 55 Tahun 2022 dengan peredaran usaha s.d Rp500.000.000,00.",
-        "tarif": 0.5,
+        "tarif": 0,
         "entryId": "pph-umkm-05pct-op-pp20-2026"
+      },
+      {
+        "kode": "28-423-03",
+        "nama": "Pemotongan atau Pemungutan PPh atas transaksi penjualan barang atau penyerahan jasa yang dilakukan oleh Wajib Pajak orang pribadi yang memiliki peredaran bruto tertentu sesuai dengan PP 55 Tahun 2022 dengan peredaran usaha s.d Rp500.000.000,00.",
+        "tarif": 0,
+        "entryId": "pph-umkm-0pct-500jt"
       },
       {
         "kode": "28-423-12",

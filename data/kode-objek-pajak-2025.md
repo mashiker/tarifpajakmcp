@@ -55,12 +55,12 @@
 | Kode Objek Pajak | Nama Objek Pajak | Tarif |
 |---|---|---|
 | **Hasil/Keuangan** | | |
-| 24-101-01 | Dividen | 15% |
-| 24-102-01 | Bunga selain yang dikenakan PPh 4(2) | 15% |
-| 24-103-01 | Royalti | 15% |
-| 24-100-01 | Hadiah, penghargaan, bonus dan lainnya | 15% |
-| 24-100-02 | Sewa dan penghasilan lain sehubungan dengan penggunaan harta (kecuali sewa tanah/bangunan yang telah dikenai PPh 4(2)) | 15% |
-| 24-105-01 | Bunga pinjaman via fintech (P2P lending) | 15% |
+| 24-101-01 | Dividen | 15% (HISTORIS — bukan objek PPh 23 pasca-UU HPP, efektif 2022; dividen dalam negeri kena PPh 4(2) final 10% dengan syarat investasi) |
+| 24-102-01 | Bunga selain yang dikenakan PPh 4(2) | 15% (HISTORIS — pasca-UU HPP bunga dari debitor dalam negeri bukan objek PPh 23) |
+| 24-103-01 | Royalti | 15% (HISTORIS — pasca-UU HPP royalti bukan objek pemotongan PPh 23) |
+| 24-100-01 | Hadiah, penghargaan, bonus dan lainnya | 25% (UU HPP, sejak YA 2022; sebelumnya 15%) |
+| 24-100-02 | Sewa dan penghasilan lain sehubungan dengan penggunaan harta (kecuali sewa tanah/bangunan yang telah dikenai PPh 4(2)) | 2% (4% tanpa NPWP — tarif 15% adalah tarif umum era UU 7/1983, dikoreksi audit 2026-09-05) |
+| 24-105-01 | Bunga pinjaman via fintech (P2P lending) | 15% (dasar khusus PMK 84/PMK.03/2022) |
 | **Jasa Lainnya (tarif 2%)** | | |
 | 24-104-01 | Jasa Teknik | 2% |
 | 24-104-02 | Jasa Manajemen | 2% |
@@ -142,7 +142,7 @@
 | 28-403-01 | Persewaan tanah dan/atau bangunan (tanah ≥ 10%) | 10% | FINAL |
 | 28-403-02 | Persewaan tanah dan/atau bangunan (tanah < 10%) | 10% | FINAL |
 | **Pengalihan Hak atas Tanah dan/atau Bangunan** | | | |
-| 28-402-01 | Pengalihan Hak atas Tanah dan/atau Bangunan | 5% | FINAL |
+| 28-402-01 | Pengalihan Hak atas Tanah dan/atau Bangunan | 2,5% | FINAL |
 | 28-402-02 | Pengalihan rumah sederhana/rusun oleh WP pengembang | 1% | FINAL |
 | 28-402-03 | Pengalihan hak untuk kepentingan umum (pemerintah/BUMN) | 0% | FINAL |
 | **Jasa Konstruksi** | | | |
@@ -195,7 +195,7 @@
 | 28-417-01 | Bunga simpanan koperasi (sampai Rp240.000) | 0% | FINAL |
 | 28-417-02 | Bunga simpanan koperasi (di atas Rp240.000) | 10% | FINAL |
 | 28-419-01 | Dividen yang diterima WP OP Dalam Negeri | 10% | FINAL |
-| 28-423-01 | Transaksi WP dengan tarif PP 23/2018 (UMKM) | 0,5% | FINAL |
+| 28-423-01 | Transaksi WP dengan tarif PP 23/2018 (UMKM) | 0,5% | FINAL (dasar kini PP 55/2022 jo. PP 20/2026) |
 | 28-421-01 | Uplift Hulu Migas | Sesuai tarif | FINAL |
 | 28-421-02 | Participating Interest Eksplorasi Hulu Migas | Sesuai tarif | FINAL |
 | 28-421-03 | Participating Interest Eksploitasi Hulu Migas | Sesuai tarif | FINAL |
@@ -237,7 +237,7 @@
 | 28-411-01 | Imbalan kepada perusahaan pelayaran/penerbangan LN (selain charter) | 2,64% / 4,8% |
 | 28-411-02 | Imbalan charter kapal/pesawat ke perusahaan LN via BUT | Sesuai tarif |
 | 28-413-01 | Penghasilan WP LN yang punya kantor perwakilan dagang | Sesuai tarif |
-| 28-499-01 | Jasa Maklon Internasional (Produksi Mainan Anak) | Sesuai tarif |
+| 28-499-01 | Jasa Maklon Internasional (Produksi Mainan Anak) | Sesuai tarif — HISTORIS/DICABUT per 2024-03-01 (kode yang sama kini rezim PPh 4(2) FINAL per PP 8/2024) |
 | 29-101-01 | Imbalan charter pesawat UD kepada perusahaan penerbangan DN | Sesuai tarif |
 
 ---
@@ -309,14 +309,15 @@
 | **PPh 21** | Pasal 17 UU PPh (5%-35%) / Final (sesuai jenis) | Tidak final & final |
 | **PPh 22 Impor** | 0,5% / 7,5% / 10% | Tidak final (kecuali final tertentu) |
 | **PPh 22 Dalam Negeri** | 0,25% / 1,5% / 5% | Tidak final & final |
-| **PPh 23 Sewa/Hasil/Keuangan** | 15% | Tidak final |
+| **PPh 23 Sewa Harta (non tanah/bangunan)** | 2% (4% tanpa NPWP) | Tidak final |
+| **PPh 23 Dividen/Bunga/Royalti (kode 24-101/102/103)** | Tidak berobjek pasca-UU HPP (efektif 2022) — entri 15% historis | — |
 | **PPh 23 Jasa Lain** | 2% | Tidak final |
 | **PPh 4(2) Sewa Tanah/Bangunan** | 10% | FINAL |
 | **PPh 4(2) Pengalihan Harta** | 1% / 5% | FINAL |
-| **PPh 4(2) Konstruksi** | 2% / 3% / 4% | FINAL |
+| **PPh 4(2) Konstruksi** | 1,75% / 2,65% / 3,5% / 4% / 6% (PP 9/2022; angka lama 2%/3%/4% era PP 51/2008 sudah tidak berlaku) | FINAL |
 | **PPh 4(2) Bunga Deposito** | 20% | FINAL |
 | **PPh 4(2) Hadiah Undian** | 25% | FINAL |
-| **PPh 4(2) UMKM (PP 23/2018)** | 0,5% | FINAL |
+| **PPh 4(2) UMKM** | 0,5% (dasar kini PP 55/2022 jo. PP 20/2026 — PP 23/2018 dicabut) | FINAL |
 | **PPh 4(2) Saham (bukan pendiri)** | 0,1% | FINAL |
 | **PPh 4(2) Saham Pendiri** | 0,5% | FINAL |
 | **PPh 26** | 20% (atau sesuai P3B/SKD) | Tidak final |
@@ -326,3 +327,4 @@
 
 *Sumber: KEP-143/PJ/2022, PER-24/PJ/2021, PER-11/PJ/2025, pajak.go.id, tipspajak.com, DDTC News, pajak.com*
 *Riset: 26 Mei 2026 via Exa AI + web search*
+*Terakhir diverifikasi & dikoreksi: 2026-09-05 (audit konsistensi tarifpajakmcp — koreksi entri pra-UU HPP PPh 23, duplikat 28-499-01, ringkasan konstruksi PP 9/2022, dasar UMKM PP 20/2026)*

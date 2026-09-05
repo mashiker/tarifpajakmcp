@@ -1,7 +1,7 @@
 {
   "api": "tarif-pajak-id",
   "version": "v1",
-  "generated": "2026-08-29T07:16:55.000Z",
+  "generated": "2026-09-05T23:07:01.000Z",
   "data": {
     "category": "PPN",
     "taxType": "PPN",
@@ -101,7 +101,7 @@
         "transactionType": "Jasa Kegiatan Usaha Persewaan (JKP)",
         "rate": "11%",
         "status": "berlaku",
-        "effectiveFrom": "1984-04-01",
+        "effectiveFrom": "2025-01-01",
         "effectiveTo": null
       },
       {
@@ -109,7 +109,7 @@
         "transactionType": "Dasar Pengenaan Pajak (DPP) PPN",
         "rate": "11%",
         "status": "berlaku",
-        "effectiveFrom": "1984-04-01",
+        "effectiveFrom": "2025-01-01",
         "effectiveTo": null
       },
       {

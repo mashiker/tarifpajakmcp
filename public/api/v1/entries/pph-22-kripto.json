@@ -1,31 +1,29 @@
 {
   "api": "tarif-pajak-id",
   "version": "v1",
-  "generated": "2026-08-29T07:16:55.000Z",
+  "generated": "2026-09-05T23:07:01.000Z",
   "data": {
     "id": "pph-22-kripto",
     "category": "PPh",
     "taxType": "PPh 22",
     "transactionType": "Transaksi Aset Kripto",
-    "description": "Pemungutan PPh 22 atas penghasilan sehubungan dengan aset kripto yang dipungut oleh penyelenggara perdagangan melalui sistem elektronik.",
+    "description": "Pemungutan PPh Pasal 22 FINAL sebesar 0,21% dari nilai penjualan aset kripto yang dilakukan melalui Penyelenggara Perdagangan Melalui Sistem Elektronik (PPMSE) aset kripto, berlaku sejak 1 Agustus 2025 berdasarkan PMK 50/2025.",
     "rate": {
-      "type": "range",
-      "value": [
-        0.1,
-        0.2
-      ]
+      "type": "percentage",
+      "value": 0.21
     },
     "taxBase": "Nilai transaksi penjualan aset kripto",
-    "payer": "Pedagang/pemilik aset kripto",
+    "payer": "Penjual/pemilik aset kripto",
     "recipient": "Negara",
-    "withholder": "Penyelenggara perdagangan kripto (exchange)",
-    "effectiveFrom": "2024-01-01",
+    "withholder": "Penyelenggara perdagangan kripto (exchange/PPMSE aset kripto)",
+    "effectiveFrom": "2025-08-01",
     "effectiveTo": null,
     "status": "berlaku",
     "legalBasis": [
       {
-        "regulation": "PP 60/2023",
-        "article": "Pasal 4 ayat (3)"
+        "regulation": "PMK 50/2025",
+        "article": "Pasal 11 ayat (1)",
+        "sourceUrl": "https://datacenter.ortax.org/ortax/aturan/show/26356"
       },
       {
         "regulation": "UU 7/2021 (HPP)",
@@ -35,7 +33,7 @@
     ],
     "supersedes": [],
     "supersededBy": [],
-    "notes": "Pedagang fisik aset kripto: 0,1%. Bukan pedagang fisik: 0,2%.",
+    "notes": "Sejak 1 Agustus 2025 (PMK 50/2025): PPh Pasal 22 final TUNGGAL 0,21% dari nilai penjualan aset kripto melalui penyelenggara PPMSE aset kripto, menggantikan tarif lama 0,1% (pedagang fisik aset kripto) / 0,2% (bukan pedagang fisik) era PMK 68/PMK.03/2022. PPN atas penjualan aset kripto juga DIHAPUS karena kripto dipersamakan dengan aset keuangan (rangkaian UU P2SK).",
     "tags": [
       "pph-22",
       "kripto",
@@ -43,24 +41,24 @@
       "final",
       "berlaku"
     ],
-    "lastVerified": "2026-05-27",
+    "lastVerified": "2026-09-05",
     "bppuKode": [
       {
         "kode": "22-405-01",
         "nama": "Penghasilan Sehubungan dengan Aset Kripto yang dipungut oleh Penyelenggara Perdagangan Melalui Sistem Elektronik yang Merupakan Pedagang Fisik Aset Kripto",
-        "tarif": 0.1
+        "tarif": 0.21
       },
       {
         "kode": "22-405-02",
         "nama": "Penghasilan Sehubungan dengan Aset Kripto yang dipungut oleh Penyelenggara Perdagangan Melalui Sistem Elektronik yang Bukan Merupakan Pedagang Fisik Aset Kripto",
-        "tarif": 0.2
+        "tarif": 0.21
       }
     ],
     "examples": [
       {
-        "scenario": "Transaksi Aset Kripto Rp 100.000.000",
-        "calculation": "Tarif 0.1%-0.2% × 100jt",
-        "result": "Pajak = Rp 100.000 - Rp 200.000"
+        "scenario": "Penjualan aset kripto Rp 100.000.000 via exchange (per 1 Agustus 2025)",
+        "calculation": "0.21% × 100.000.000",
+        "result": "PPh 22 final = Rp 210.000"
       }
     ],
     "relatedEntries": {

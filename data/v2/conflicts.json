@@ -4,6 +4,9 @@
     "kind": "rate",
     "ruleIds": ["rule-illustrative-conflict-a", "rule-illustrative-conflict-b"],
     "description": "Illustrative declared rate conflict between two synthetic rules covering the same interval. Not tax law.",
-    "declaredAt": "2026-08-06"
+    "declaredAt": "2026-08-06",
+    "status": "resolved",
+    "resolvedAt": "2026-09-05",
+    "resolution": "Konflik fixture illustrative (0,15% vs 0,20%) sudah mati secara interval sejak 2025-01-01 (rule konflik validToExclusive 2025-01-01); ditandai resolved secara administratif pada audit 2026-09-05. Konflik substantif CSV-vs-primer yang hidup di cat-pph-23.knownDiscrepancies telah ditindaklanjuti pada 2026-09-05 di data/kop-pajak-unifikasi.csv: 24-101-01/24-102-01/24-103-01 (dividen/bunga/royalti 15%) ditandai historis-dicabut per 2022-01-01 (pasca-UU HPP bukan objek PPh 23); 24-100-02 dikoreksi 15% → 2% (4% tanpa NPWP); duplikat kode 28-499-01 rezim PPh 15 (L195) ditandai dicabut per 2024-03-01 mengikuti rezim PPh 4(2) FINAL PP 8/2024. Konflik atribusi 28-403-02 (PP 8/2024 vs PP 34/2017) tetap dideklarasikan di knownDiscrepancies karena keduanya sah sebagai metadata pelaporan vs dasar tarif."
   }
 ]

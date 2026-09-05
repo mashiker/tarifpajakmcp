@@ -1,18 +1,18 @@
 {
   "api": "tarif-pajak-id",
   "version": "v1",
-  "generated": "2026-08-29T07:16:55.000Z",
+  "generated": "2026-09-05T23:07:01.000Z",
   "data": {
     "id": "bphtb-perolehan-umum-era-uu-28-2009",
-    "category": "Pajak Daerah",
+    "category": "BPHTB",
     "taxType": "BPHTB",
     "transactionType": "Perolehan Hak atas Tanah/Bangunan (Rejim UU 28/2009)",
-    "description": "BPHTB era UU 28/2009 dengan NPOPTKP Rp 80.000.000 untuk perorangan. Berakhir saat ketentuan BPHTB UU 1/2022 (HKPD) berlaku penuh pada 5 Januari 2025.",
+    "description": "BPHTB era UU 28/2009 dengan NPOPTKP Rp 60.000.000 untuk WP Orang Pribadi (minimum nasional, dapat lebih besar via Perda) dan Rp 80.000.000 × jumlah penerima hak untuk perolehan waris oleh badan. Berakhir saat ketentuan BPHTB UU 1/2022 (HKPD) berlaku penuh pada 5 Januari 2025.",
     "rate": {
       "type": "percentage",
       "value": 5
     },
-    "taxBase": "NPOP dikurangi NPOPTKP (Rp 80.000.000 untuk perorangan)",
+    "taxBase": "NPOP dikurangi NPOPTKP (Rp 60.000.000 untuk orang pribadi; Rp 300.000.000 untuk waris/hibah wasiat per penerima; Rp 80.000.000 × jumlah penerima hak untuk perolehan waris oleh badan)",
     "payer": "Penerima/pemperoleh hak",
     "recipient": "Pemerintah Daerah",
     "withholder": "PPAT / Notaris",
@@ -30,12 +30,12 @@
     "supersededBy": [
       "bphtb-perolehan-umum"
     ],
-    "notes": "Historis. NPOPTKP Rp 80.000.000 (perorangan) atau Rp 80.000.000 × jumlah penerima hak (waris). Digantikan NPOPTKP Rp 250.000.000 (perolehan umum) dan Rp 300.000.000 (waris/hibah wasiat) sesuai UU 1/2022.",
+    "notes": "Historis. NPOPTKP UU 28/2009 Pasal 5 ayat (3): Rp 60.000.000 untuk WP Orang Pribadi; Rp 300.000.000 untuk perolehan waris/hibah wasiat per penerima; Rp 80.000.000 × jumlah penerima hak untuk perolehan waris oleh badan. (Angka Rp 80.000.000 untuk orang pribadi hanyalah praktik sebagian Perda, mis. DKI Jakarta, bukan angka UU.) Digantikan NPOPTKP Rp 250.000.000 (perolehan umum) dan Rp 300.000.000 (waris/hibah wasiat) sesuai UU 1/2022.",
     "examples": [
       {
-        "scenario": "Membeli rumah NPOP Rp 1.000.000.000 (rejim lama s.d. 4 Jan 2025)",
-        "calculation": "5% × (1.000.000.000 - 80.000.000)",
-        "result": "BPHTB = Rp 46.000.000"
+        "scenario": "Membeli rumah NPOP Rp 1.000.000.000 oleh orang pribadi (rejim lama s.d. 4 Jan 2025)",
+        "calculation": "5% × (1.000.000.000 - 60.000.000)",
+        "result": "BPHTB = Rp 47.000.000"
       }
     ],
     "tags": [
@@ -43,7 +43,7 @@
       "historis",
       "uu-28-2009"
     ],
-    "lastVerified": "2026-08-28",
+    "lastVerified": "2026-09-05",
     "relatedEntries": {
       "supersededBy": [
         "bphtb-perolehan-umum"

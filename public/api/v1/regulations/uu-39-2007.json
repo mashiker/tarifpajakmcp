@@ -1,7 +1,7 @@
 {
   "api": "tarif-pajak-id",
   "version": "v1",
-  "generated": "2026-08-29T07:16:55.000Z",
+  "generated": "2026-09-05T23:07:01.000Z",
   "data": {
     "id": "uu-39-2007",
     "number": "39",
@@ -22,6 +22,7 @@
       "pmk-160-2023"
     ],
     "referencingEntries": [
+      "bea-masuk-bmt",
       "cukai-hasil-tembakau",
       "cukai-eti-alkohol",
       "cukai-ecigarette"

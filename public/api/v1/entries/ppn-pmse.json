@@ -1,19 +1,19 @@
 {
   "api": "tarif-pajak-id",
   "version": "v1",
-  "generated": "2026-08-29T07:16:55.000Z",
+  "generated": "2026-09-05T23:07:01.000Z",
   "data": {
     "id": "ppn-pmse",
     "category": "PPN",
     "taxType": "PPN",
     "transactionType": "Penyerahan melalui Perdagangan Melalui Sistem Elektronik (PMSE)",
-    "description": "PPN atas penyerahan BKP dan/atau JKP melalui PMSE (e-commerce/marketplace) baik dari pedagang dalam negeri maupun luar negeri. Penyelenggara PMSE bertindak sebagai pemungut PPN.",
+    "description": "PPN atas penyerahan BKP dan/atau JKP melalui PMSE (e-commerce/marketplace) baik dari pedagang dalam negeri maupun luar negeri. Penyelenggara PMSE bertindak sebagai pemungut PPN. BKP umum dikenai efektif 11% via DPP nilai lain 11/12; BKP mewah yang disalurkan via PMSE dikenai 12% penuh atas harga jual tanpa DPP nilai lain.",
     "rate": {
       "type": "percentage",
       "value": 11,
-      "effectiveRate": "11% (PMK 131/2024)"
+      "effectiveRate": "Barang umum: 12% × 11/12 = efektif 11% (PMK 131/2024 jo. PMK 11/2025); BKP mewah via PMSE: 12% penuh"
     },
-    "taxBase": "Harga jual/penggantian yang disepakati (DPP)",
+    "taxBase": "Harga jual/penggantian yang disepakati (DPP); selain barang mewah DPP nilai lain 11/12 × harga jual",
     "payer": "Konsumen",
     "recipient": "Negara",
     "withholder": "Penyelenggara PMSE (marketplace)",
@@ -38,15 +38,16 @@
     ],
     "supersedes": [],
     "supersededBy": [],
-    "notes": "PPN PMSE dipungut oleh penyelenggara (Shopee, Tokopedia, dll). PMSE luar negeri (Amazon, dll) wajib mendaftar sebagai PKP dan memungut PPN. DPP untuk BKP melalui PMSE = harga jual yang disepakati.",
+    "notes": "PPN PMSE dipungut oleh penyelenggara (Shopee, Tokopedia, dll). PMSE luar negeri (Amazon, dll) wajib mendaftar sebagai PKP dan memungut PPN. DPP untuk BKP melalui PMSE = harga jual yang disepakati. Sejak 1 Januari 2025 (PMK 131/2024 jo. PMK 11/2025): barang PMSE selain barang mewah efektif 11% (DPP nilai lain 11/12); kategori BKP mewah via PMSE/impor — antara lain mobil mewah, sepeda motor ≥ 250 cc, perhiasan/logam mulia dengan HJE ≥ Rp 5.000.000 per lapak, dan barang mewah lainnya sesuai daftar PMK 131/2024 — dikenai 12% penuh atas harga penuh. Penyelenggara PMSE memungut sesuai tarif yang berlaku untuk barang tersebut.",
     "tags": [
       "ppn",
       "pmse",
       "e-commerce",
       "marketplace",
+      "barang-mewah",
       "berlaku"
     ],
-    "lastVerified": "2026-05-27",
+    "lastVerified": "2026-09-05",
     "examples": [
       {
         "scenario": "Penyerahan melalui Perdagangan Melalui Sistem Elektronik (PMSE) Rp 100.000.000",

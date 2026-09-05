@@ -1,10 +1,10 @@
 {
   "api": "tarif-pajak-id",
   "version": "v1",
-  "generated": "2026-08-29T07:16:55.000Z",
+  "generated": "2026-09-05T23:07:01.000Z",
   "data": {
     "id": "bphtb-hibah-sedarah-keturunan-lurus",
-    "category": "Pajak Daerah",
+    "category": "BPHTB",
     "taxType": "BPHTB",
     "transactionType": "Hibah kepada Orang Pribadi Sedarah Garis Keturunan Lurus Satu Derajat",
     "description": "BPHTB atas hibah kepada orang pribadi yang memiliki hubungan sedarah dalam garis keturunan lurus satu derajat (orang tua-anak; kakek/nenek-cucu). NPOPTKP khusus sekurang-kurangnya Rp 60.000.000 (Pasal 80 ayat (1) huruf c UU 1/2022).",
@@ -23,7 +23,7 @@
       {
         "regulation": "UU 1/2022 (HKPD)",
         "article": "Pasal 80 ayat (1) huruf c",
-        "sourceUrl": "https://peraturan.bpk.go.id/Details/186730/uu-no-1-tahun-2022"
+        "sourceUrl": "https://peraturan.bpk.go.id/Details/195696/uu-no-1-tahun-2022"
       }
     ],
     "supersedes": [],

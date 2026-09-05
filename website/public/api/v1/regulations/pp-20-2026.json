@@ -1,7 +1,7 @@
 {
   "api": "tarif-pajak-id",
   "version": "v1",
-  "generated": "2026-08-29T07:16:55.000Z",
+  "generated": "2026-09-05T23:07:01.000Z",
   "data": {
     "id": "pp-20-2026",
     "number": "20",
@@ -19,7 +19,10 @@
       "pp-55-2022"
     ],
     "referencingEntries": [
+      "bea-masuk-umum-mf",
       "bea-masuk-asean-atiga",
+      "bea-masuk-bmt",
+      "bea-masuk-anti-dumping",
       "bea-meterai-dokumen-2021",
       "bea-meterai-cek-bilyet",
       "bea-meterai-kontrak",
@@ -110,6 +113,11 @@
       "pph-final-bunga-pre2009",
       "pph-final-pengalihan-pp131",
       "pph-final-pengalihan-pp71",
+      "pph-15-penerbangan-domestik",
+      "pph-15-pelayaran-domestik",
+      "pph-15-perusahaan-asuransi",
+      "pph-15-buta-charter",
+      "pph-15-perusahaan-kontraktor",
       "pph-badan-2022-plus",
       "pph-badan-pre2022",
       "pph-badan-go-public",
@@ -119,6 +127,7 @@
       "pph-badan-ikn-10y",
       "pph-umkm-05pct-2023",
       "pph-umkm-05pct-op-pp20-2026",
+      "pph-umkm-0pct-500jt",
       "pph-umkm-05pct-2018",
       "pph-umkm-1pct-pp46",
       "ppn-11pct-effective-2025",
@@ -133,6 +142,8 @@
       "ppn-tidak-kena-pajak",
       "ppn-jkpt-industri",
       "ppn-jasa-kegiatan-usaha-persewaan",
+      "ppn-dpp-penghitungan",
+      "ppn-pengkreditan",
       "ppnbm-general",
       "ppnbm-sedan-station-wagon",
       "ppnbm-suv-4x4",

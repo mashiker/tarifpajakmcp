@@ -1,11 +1,11 @@
 {
-  "category": "Pajak Daerah",
+  "category": "PBB",
   "taxType": "PBB",
   "description": "Pajak Bumi dan Bangunan - Pajak atas bumi dan/atau bangunan yang dimiliki, dikuasai, dan/atau dimanfaatkan",
   "entries": [
     {
       "id": "pbb-perkotaan",
-      "category": "Pajak Daerah",
+      "category": "PBB",
       "taxType": "PBB",
       "transactionType": "PBB Perkotaan dan Perdesaan (PBB-P2)",
       "description": "Pajak Bumi dan Bangunan Perkotaan dan Perdesaan (PBB-P2) yang dikelola oleh Pemerintah Daerah sejak UU HKPD berlaku. Tarif ditetapkan Perda, paling tinggi 0,5%, berupa tarif progresif wajib dengan jumlah jenjang paling sedikit 3 dan paling banyak 10.",
@@ -27,7 +27,7 @@
         {
           "regulation": "UU 1/2022 (HKPD)",
           "article": "Pasal 39-46 (tarif: Pasal 41)",
-          "sourceUrl": "https://peraturan.bpk.go.id/Details/189054/uu-no-1-tahun-2022"
+          "sourceUrl": "https://peraturan.bpk.go.id/Details/195696/uu-no-1-tahun-2022"
         }
       ],
       "supersedes": [],
@@ -52,15 +52,16 @@
     },
     {
       "id": "pbb-perkebunan",
-      "category": "Pajak Daerah",
+      "category": "PBB",
       "taxType": "PBB",
       "transactionType": "PBB Perkebunan (PBB-P3)",
-      "description": "Pajak Bumi dan Bangunan untuk sektor perkebunan yang dikelola oleh Pemerintah Pusat.",
+      "description": "Pajak Bumi dan Bangunan untuk sektor perkebunan yang dikelola oleh Pemerintah Pusat. Tarif tunggal 0,5% dari NJKP (rezim UU 12/1994) masih dipakai pada masa transisi sampai Peraturan Pemerintah menetapkan tarif baru sesuai UU 1/2022 (band 0,01%-0,2% dari NJKP).",
       "rate": {
         "type": "percentage",
-        "value": 0.05
+        "value": 0.5,
+        "effectiveRate": "0,5% × NJKP; NJKP = 40% × (NJOP - NJOPTKP Rp 12.000.000) sehingga efektif ± 0,2% dari NJOP. Band tarif baru 0,01%-0,2% dari NJKP (Pasal 48 ayat (1) UU 1/2022) menunggu Peraturan Pemerintah"
       },
-      "taxBase": "NJOP bumi dan bangunan perkebunan",
+      "taxBase": "NJKP (Nilai Jual Kena Pajak) = 40% × (NJOP - NJOPTKP Rp 12.000.000) untuk objek sektor perkebunan (PP 25/2002; NJOPTKP per PMK 23/PMK.03/2014)",
       "payer": "Pemilik/penguasaan perkebunan",
       "recipient": "Negara (Pemerintah Pusat)",
       "withholder": null,
@@ -70,13 +71,27 @@
       "legalBasis": [
         {
           "regulation": "UU 1/2022 (HKPD)",
-          "article": "Pasal 47-52",
-          "sourceUrl": "https://peraturan.bpk.go.id/Details/189054/uu-no-1-tahun-2022"
+          "article": "Pasal 47-49 (PBB-P3 dikelola Pemerintah Pusat; tarif 0,01%-0,2% × NJKP ditetapkan Peraturan Pemerintah; NJKP ditetapkan PMK)",
+          "sourceUrl": "https://peraturan.bpk.go.id/Details/195696/uu-no-1-tahun-2022"
+        },
+        {
+          "regulation": "PP 25/2002",
+          "article": "Pasal 1 (NJKP 40% dari NJOP untuk objek PBB sektor perkebunan, kehutanan, dan pertambangan)",
+          "sourceUrl": "https://peraturan.bpk.go.id/Details/52422/pp-no-25-tahun-2002"
+        },
+        {
+          "regulation": "UU 12/1994",
+          "article": "Pasal 5 (tarif PBB paling tinggi 0,5% × NJKP — dipakai masa transisi sampai PP tarif PBB-P3 terbit)",
+          "sourceUrl": "https://peraturan.bpk.go.id/Details/46237/uu-no-12-tahun-1994"
+        },
+        {
+          "regulation": "PMK 23/PMK.03/2014",
+          "article": "Pasal 2 (NJOPTKP PBB selain PBB-P2 = Rp 12.000.000)"
         }
       ],
       "supersedes": [],
       "supersededBy": [],
-      "notes": "PBB Perkebunan dikelola oleh Pemerintah Pusat dengan tarif 0,05% dari NJOP berdasarkan peraturan Menteri Keuangan pelaksana PBB-P3. Band Pasal 48 UU 1/2022: paling rendah 0,01% dan paling tinggi 0,2%. Tidak ada NJOPTKP.",
+      "notes": "Tarif tunggal '0,05% dari NJOP' tidak ditemukan dasar hukumnya pada peraturan pelaksana mana pun dan telah dikoreksi. Konfirmasi resmi DJP (Mei 2026): perhitungan PBB-P3 masih memakai PBB = 0,5% × NJKP dengan NJKP = 40% × (NJOP - NJOPTKP Rp 12 juta) berdasarkan PP 25/2002 jo. PMK 23/PMK.03/2014, sampai tarif baru ditetapkan dengan Peraturan Pemerintah sesuai Pasal 48 ayat (2) UU 1/2022 (band 0,01%-0,2% dari NJKP).",
       "tags": [
         "pbb",
         "perkebunan",
@@ -84,26 +99,27 @@
         "pusat",
         "berlaku"
       ],
-      "lastVerified": "2026-05-27",
+      "lastVerified": "2026-09-05",
       "examples": [
         {
-          "scenario": "PBB Perkebunan (PBB-P3) Rp 100.000.000",
-          "calculation": "0.05% × 100.000.000",
-          "result": "Pajak = Rp 50.000"
+          "scenario": "Objek perkebunan dengan NJOP Rp 100.000.000",
+          "calculation": "NJKP = 40% × (100.000.000 - 12.000.000) = 35.200.000; PBB = 0,5% × 35.200.000",
+          "result": "Pajak = Rp 176.000"
         }
       ]
     },
     {
       "id": "pbb-kehutanan",
-      "category": "Pajak Daerah",
+      "category": "PBB",
       "taxType": "PBB",
       "transactionType": "PBB Kehutanan (PBB-P3)",
-      "description": "Pajak Bumi dan Bangunan untuk sektor kehutanan yang dikelola oleh Pemerintah Pusat.",
+      "description": "Pajak Bumi dan Bangunan untuk sektor kehutanan yang dikelola oleh Pemerintah Pusat. Tarif tunggal 0,5% dari NJKP (rezim UU 12/1994) masih dipakai pada masa transisi sampai Peraturan Pemerintah menetapkan tarif baru sesuai UU 1/2022 (band 0,01%-0,2% dari NJKP).",
       "rate": {
         "type": "percentage",
-        "value": 0.05
+        "value": 0.5,
+        "effectiveRate": "0,5% × NJKP; NJKP = 40% × (NJOP - NJOPTKP Rp 12.000.000) sehingga efektif ± 0,2% dari NJOP. Band tarif baru 0,01%-0,2% dari NJKP (Pasal 48 ayat (1) UU 1/2022) menunggu Peraturan Pemerintah"
       },
-      "taxBase": "NJOP bumi dan bangunan kehutanan",
+      "taxBase": "NJKP (Nilai Jual Kena Pajak) = 40% × (NJOP - NJOPTKP Rp 12.000.000) untuk objek sektor kehutanan (PP 25/2002; NJOPTKP per PMK 23/PMK.03/2014)",
       "payer": "Pemilik/penguasaan kawasan hutan",
       "recipient": "Negara (Pemerintah Pusat)",
       "withholder": null,
@@ -113,13 +129,27 @@
       "legalBasis": [
         {
           "regulation": "UU 1/2022 (HKPD)",
-          "article": "Pasal 47-52",
-          "sourceUrl": "https://peraturan.bpk.go.id/Details/189054/uu-no-1-tahun-2022"
+          "article": "Pasal 47-49 (PBB-P3 dikelola Pemerintah Pusat; tarif 0,01%-0,2% × NJKP ditetapkan Peraturan Pemerintah; NJKP ditetapkan PMK)",
+          "sourceUrl": "https://peraturan.bpk.go.id/Details/195696/uu-no-1-tahun-2022"
+        },
+        {
+          "regulation": "PP 25/2002",
+          "article": "Pasal 1 (NJKP 40% dari NJOP untuk objek PBB sektor perkebunan, kehutanan, dan pertambangan)",
+          "sourceUrl": "https://peraturan.bpk.go.id/Details/52422/pp-no-25-tahun-2002"
+        },
+        {
+          "regulation": "UU 12/1994",
+          "article": "Pasal 5 (tarif PBB paling tinggi 0,5% × NJKP — dipakai masa transisi sampai PP tarif PBB-P3 terbit)",
+          "sourceUrl": "https://peraturan.bpk.go.id/Details/46237/uu-no-12-tahun-1994"
+        },
+        {
+          "regulation": "PMK 23/PMK.03/2014",
+          "article": "Pasal 2 (NJOPTKP PBB selain PBB-P2 = Rp 12.000.000)"
         }
       ],
       "supersedes": [],
       "supersededBy": [],
-      "notes": "PBB Kehutanan dikelola oleh Pemerintah Pusat dengan tarif 0,05% dari NJOP berdasarkan peraturan Menteri Keuangan pelaksana PBB-P3. Band Pasal 48 UU 1/2022: paling rendah 0,01% dan paling tinggi 0,2%. Tidak ada NJOPTKP.",
+      "notes": "Tarif tunggal '0,05% dari NJOP' tidak ditemukan dasar hukumnya pada peraturan pelaksana mana pun dan telah dikoreksi. Konfirmasi resmi DJP (Mei 2026): perhitungan PBB-P3 masih memakai PBB = 0,5% × NJKP dengan NJKP = 40% × (NJOP - NJOPTKP Rp 12 juta) berdasarkan PP 25/2002 jo. PMK 23/PMK.03/2014, sampai tarif baru ditetapkan dengan Peraturan Pemerintah sesuai Pasal 48 ayat (2) UU 1/2022 (band 0,01%-0,2% dari NJKP).",
       "tags": [
         "pbb",
         "kehutanan",
@@ -127,26 +157,27 @@
         "pusat",
         "berlaku"
       ],
-      "lastVerified": "2026-05-27",
+      "lastVerified": "2026-09-05",
       "examples": [
         {
-          "scenario": "PBB Kehutanan (PBB-P3) Rp 100.000.000",
-          "calculation": "0.05% × 100.000.000",
-          "result": "Pajak = Rp 50.000"
+          "scenario": "Objek kehutanan dengan NJOP Rp 100.000.000",
+          "calculation": "NJKP = 40% × (100.000.000 - 12.000.000) = 35.200.000; PBB = 0,5% × 35.200.000",
+          "result": "Pajak = Rp 176.000"
         }
       ]
     },
     {
       "id": "pbb-pertambangan",
-      "category": "Pajak Daerah",
+      "category": "PBB",
       "taxType": "PBB",
       "transactionType": "PBB Pertambangan (PBB-P3)",
-      "description": "Pajak Bumi dan Bangunan untuk sektor pertambangan yang dikelola oleh Pemerintah Pusat.",
+      "description": "Pajak Bumi dan Bangunan untuk sektor pertambangan yang dikelola oleh Pemerintah Pusat. Tarif tunggal 0,5% dari NJKP (rezim UU 12/1994) masih dipakai pada masa transisi sampai Peraturan Pemerintah menetapkan tarif baru sesuai UU 1/2022 (band 0,01%-0,2% dari NJKP).",
       "rate": {
         "type": "percentage",
-        "value": 0.05
+        "value": 0.5,
+        "effectiveRate": "0,5% × NJKP; NJKP = 40% × (NJOP - NJOPTKP Rp 12.000.000) sehingga efektif ± 0,2% dari NJOP. Band tarif baru 0,01%-0,2% dari NJKP (Pasal 48 ayat (1) UU 1/2022) menunggu Peraturan Pemerintah"
       },
-      "taxBase": "NJOP bumi dan bangunan pertambangan",
+      "taxBase": "NJKP (Nilai Jual Kena Pajak) = 40% × (NJOP - NJOPTKP Rp 12.000.000) untuk objek sektor pertambangan (PP 25/2002; NJOPTKP per PMK 23/PMK.03/2014)",
       "payer": "Pemilik/penguasaan area pertambangan",
       "recipient": "Negara (Pemerintah Pusat)",
       "withholder": null,
@@ -156,13 +187,27 @@
       "legalBasis": [
         {
           "regulation": "UU 1/2022 (HKPD)",
-          "article": "Pasal 47-52",
-          "sourceUrl": "https://peraturan.bpk.go.id/Details/189054/uu-no-1-tahun-2022"
+          "article": "Pasal 47-49 (PBB-P3 dikelola Pemerintah Pusat; tarif 0,01%-0,2% × NJKP ditetapkan Peraturan Pemerintah; NJKP ditetapkan PMK)",
+          "sourceUrl": "https://peraturan.bpk.go.id/Details/195696/uu-no-1-tahun-2022"
+        },
+        {
+          "regulation": "PP 25/2002",
+          "article": "Pasal 1 (NJKP 40% dari NJOP untuk objek PBB sektor perkebunan, kehutanan, dan pertambangan)",
+          "sourceUrl": "https://peraturan.bpk.go.id/Details/52422/pp-no-25-tahun-2002"
+        },
+        {
+          "regulation": "UU 12/1994",
+          "article": "Pasal 5 (tarif PBB paling tinggi 0,5% × NJKP — dipakai masa transisi sampai PP tarif PBB-P3 terbit)",
+          "sourceUrl": "https://peraturan.bpk.go.id/Details/46237/uu-no-12-tahun-1994"
+        },
+        {
+          "regulation": "PMK 23/PMK.03/2014",
+          "article": "Pasal 2 (NJOPTKP PBB selain PBB-P2 = Rp 12.000.000)"
         }
       ],
       "supersedes": [],
       "supersededBy": [],
-      "notes": "PBB Pertambangan dikelola oleh Pemerintah Pusat dengan tarif 0,05% dari NJOP berdasarkan peraturan Menteri Keuangan pelaksana PBB-P3. Band Pasal 48 UU 1/2022: paling rendah 0,01% dan paling tinggi 0,2%. Tidak ada NJOPTKP.",
+      "notes": "Tarif tunggal '0,05% dari NJOP' tidak ditemukan dasar hukumnya pada peraturan pelaksana mana pun dan telah dikoreksi. Konfirmasi resmi DJP (Mei 2026): perhitungan PBB-P3 masih memakai PBB = 0,5% × NJKP dengan NJKP = 40% × (NJOP - NJOPTKP Rp 12 juta) berdasarkan PP 25/2002 jo. PMK 23/PMK.03/2014, sampai tarif baru ditetapkan dengan Peraturan Pemerintah sesuai Pasal 48 ayat (2) UU 1/2022 (band 0,01%-0,2% dari NJKP).",
       "tags": [
         "pbb",
         "pertambangan",
@@ -170,12 +215,12 @@
         "pusat",
         "berlaku"
       ],
-      "lastVerified": "2026-05-27",
+      "lastVerified": "2026-09-05",
       "examples": [
         {
-          "scenario": "PBB Pertambangan (PBB-P3) Rp 100.000.000",
-          "calculation": "0.05% × 100.000.000",
-          "result": "Pajak = Rp 50.000"
+          "scenario": "Objek pertambangan dengan NJOP Rp 100.000.000",
+          "calculation": "NJKP = 40% × (100.000.000 - 12.000.000) = 35.200.000; PBB = 0,5% × 35.200.000",
+          "result": "Pajak = Rp 176.000"
         }
       ]
     }

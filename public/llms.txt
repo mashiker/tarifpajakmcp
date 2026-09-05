@@ -2,7 +2,7 @@
 
 > Open database tarif pajak Indonesia, bersumber dari regulasi resmi Republik Indonesia.
 > Kanonik: https://tarif-pajak-id.pages.dev
-> Rilis: 2026-08-29 · versi 0.1.0 · sourceHash ca945dce06e5
+> Rilis: 2026-09-05 · versi 0.1.0 · sourceHash d562c4c7a8c0
 > Lisensi: MIT (kode) + CC-BY-SA 4.0 (data)
 
 ## Apa ini
@@ -11,7 +11,7 @@ bersifat machine-readable. Setiap aturan punya interval berlaku (half-open),
 kondisi penerapan, dasar hukum primer, dan status verifikasi.
 
 ## Statistik (kanonik, dari data v2)
-- 67 aturan · 41 konsep · 7 kategori
+- 67 aturan · 41 konsep · 16 kategori
 - 49 aturan open-ended (masih berlaku sampai sekarang)
 - 47 aturan berstatus verified_primary (total; 13 historis sudah tutup interval, 34 open-ended)
 - 34 aturan berlaku saat ini (open-ended) DAN berstatus verified_primary
@@ -40,11 +40,20 @@ Resolver mengembalikan satu dari lima nilai determination. JANGAN memberikan jaw
 - Database ini BUKAN nasihat pajak resmi dan BUKAN panduan pemerintah. Konteks fakta transaksi menentukan penerapan tarif. Selalu verifikasi ke sumber primer.
 
 ## Kategori (dengan jumlah aturan)
+- Bea Masuk (`/kategori/bea-masuk`): 0 aturan
+- Bea Meterai (`/kategori/bea-meterai`): 0 aturan
+- Bea Perolehan Hak atas Tanah dan Bangunan (BPHTB) (`/kategori/bphtb`): 0 aturan
+- Cukai (`/kategori/cukai`): 0 aturan
 - Illustrative fixtures (`/kategori/illustrative`): 5 aturan
+- Pajak Bumi dan Bangunan (PBB-P2/PBB-P3) (`/kategori/pbb`): 0 aturan
+- Pajak Daerah (UU 1/2022 HKPD) (`/kategori/pajak-daerah`): 0 aturan
 - Pajak Penghasilan Badan (`/kategori/pph-badan`): 8 aturan
 - Pajak Penghasilan Final Pasal 4(2) dan UMKM (PP 46/2013 / PP 23/2018 / PP 55/2022 / PP 20/2026) (`/kategori/pph-final-umkm`): 9 aturan
 - Pajak Penghasilan Pasal 21 (`/kategori/pph-21`): 20 aturan
+- Pajak Penghasilan Pasal 22 (`/kategori/pph-22`): 0 aturan
 - Pajak Penghasilan Pasal 23 (`/kategori/pph-23`): 11 aturan
+- Pajak Penghasilan Pasal 26 (`/kategori/pph-26`): 0 aturan
+- Pajak Penjualan atas Barang Mewah (PPnBM) (`/kategori/ppnbm`): 0 aturan
 - Pajak Pertambahan Nilai (PPN) (`/kategori/ppn`): 13 aturan
 - Rezim Pajak Penghasilan Khusus (PPh Pasal 15 dan sejenisnya) (`/kategori/pph-special-regimes`): 1 aturan
 

@@ -1,7 +1,7 @@
 {
   "api": "tarif-pajak-id",
   "version": "v1",
-  "generated": "2026-08-29T07:16:55.000Z",
+  "generated": "2026-09-05T23:07:01.000Z",
   "data": {
     "id": "pmk-138-2005",
     "number": "138",
@@ -10,7 +10,7 @@
     "shortName": "PMK PTKP 2005",
     "type": "PMK",
     "promulgationDate": "2005-12-27",
-    "effectiveDate": "2005-01-01",
+    "effectiveDate": "2006-01-01",
     "sourceUrl": "https://peraturan.bpk.go.id/Details/45016/pmk-no-138-pmk-010-2005",
     "status": "dicabut",
     "description": "PMK menetapkan PTKP: Single Rp 12.000.000. Digantikan oleh PMK 162/2009.",

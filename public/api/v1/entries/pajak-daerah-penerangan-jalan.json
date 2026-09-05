@@ -1,17 +1,17 @@
 {
   "api": "tarif-pajak-id",
   "version": "v1",
-  "generated": "2026-08-29T07:16:55.000Z",
+  "generated": "2026-09-05T23:07:01.000Z",
   "data": {
     "id": "pajak-daerah-penerangan-jalan",
     "category": "Pajak Daerah",
     "taxType": "Pajak Daerah",
     "transactionType": "Pajak Penerangan Jalan",
-    "description": "Pajak atas penggunaan listrik PJU. Tarif maksimum 10% dari nilai tenaga listrik (Pasal 58 UU 1/2022).",
+    "description": "Pajak atas penggunaan listrik PJU. Tarif maksimum 10% dari nilai tenaga listrik (Pasal 63 ayat (1) UU 1/2022).",
     "rate": {
       "type": "percentage",
       "value": 10,
-      "effectiveRate": "Tarif maksimum 10% (Pasal 58 UU 1/2022); besaran pastinya ditetapkan Perda"
+      "effectiveRate": "Tarif maksimum 10% (Pasal 63 ayat (1) UU 1/2022); besaran pastinya ditetapkan Perda"
     },
     "taxBase": "Nilai tenaga listrik",
     "payer": "WP Daerah",
@@ -23,25 +23,25 @@
     "legalBasis": [
       {
         "regulation": "UU 1/2022 (HKPD)",
-        "article": "Pasal 58 ayat (1)",
-        "sourceUrl": "https://peraturan.bpk.go.id/Details/189054/uu-no-1-tahun-2022"
+        "article": "Pasal 63 ayat (1)",
+        "sourceUrl": "https://peraturan.bpk.go.id/Details/195696/uu-no-1-tahun-2022"
       }
     ],
     "supersedes": [],
     "supersededBy": [],
-    "notes": "Tarif maksimum 10% dari nilai tenaga listrik yang digunakan (sebelumnya maks 5% era UU 28/2009). Ketentuan PBJT UU 1/2022 berlaku penuh sejak 5 Januari 2023.",
+    "notes": "Tarif maksimum 10% dari nilai tenaga listrik yang digunakan. Catatan historis: UU 28/2009 juga sudah menetapkan maksimum 10% (bukan 5%). Ketentuan PPJ UU 1/2022 berlaku penuh sejak 5 Januari 2023.",
     "examples": [
       {
         "scenario": "Listrik PJU Rp 5.000.000/bulan",
         "calculation": "5%×5jt",
-        "result": "PPJ=R250.000"
+        "result": "PPJ = Rp 250.000"
       }
     ],
     "tags": [
       "pajak-daerah",
       "ppj"
     ],
-    "lastVerified": "2026-05-28",
+    "lastVerified": "2026-09-05",
     "relatedEntries": {
       "sameCategory": [
         "pajak-daerah-hotel",

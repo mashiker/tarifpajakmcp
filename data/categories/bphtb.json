@@ -1,11 +1,11 @@
 {
-  "category": "Pajak Daerah",
+  "category": "BPHTB",
   "taxType": "BPHTB",
   "description": "Bea Perolehan Hak atas Tanah dan Bangunan - Pajak yang dikenakan atas perolehan hak atas tanah dan/atau bangunan (UU 1/2022 HKPD berlaku penuh sejak 5 Januari 2025)",
   "entries": [
     {
       "id": "bphtb-perolehan-umum",
-      "category": "Pajak Daerah",
+      "category": "BPHTB",
       "taxType": "BPHTB",
       "transactionType": "Perolehan Hak atas Tanah/Bangunan (Umum)",
       "description": "BPHTB atas perolehan hak atas tanah dan/atau bangunan melalui jual beli, tukar-menukar, hibah (selain hibah wasiat dan hibah sedarah garis keturunan lurus satu derajat), pemasukan dalam perseroan, pemisahan hak, penunjukan pembeli dalam lelang, pelaksanaan putusan hakim, penggabungan usaha, peleburan usaha, pemekaran usaha, hadiah, pemberian hak baru. Tarif paling tinggi 5% (Pasal 78 UU 1/2022).",
@@ -24,7 +24,7 @@
         {
           "regulation": "UU 1/2022 (HKPD)",
           "article": "Pasal 78, Pasal 80",
-          "sourceUrl": "https://peraturan.bpk.go.id/Details/186730/uu-no-1-tahun-2022"
+          "sourceUrl": "https://peraturan.bpk.go.id/Details/195696/uu-no-1-tahun-2022"
         }
       ],
       "supersedes": [
@@ -51,15 +51,15 @@
     },
     {
       "id": "bphtb-perolehan-umum-era-uu-28-2009",
-      "category": "Pajak Daerah",
+      "category": "BPHTB",
       "taxType": "BPHTB",
       "transactionType": "Perolehan Hak atas Tanah/Bangunan (Rejim UU 28/2009)",
-      "description": "BPHTB era UU 28/2009 dengan NPOPTKP Rp 80.000.000 untuk perorangan. Berakhir saat ketentuan BPHTB UU 1/2022 (HKPD) berlaku penuh pada 5 Januari 2025.",
+      "description": "BPHTB era UU 28/2009 dengan NPOPTKP Rp 60.000.000 untuk WP Orang Pribadi (minimum nasional, dapat lebih besar via Perda) dan Rp 80.000.000 × jumlah penerima hak untuk perolehan waris oleh badan. Berakhir saat ketentuan BPHTB UU 1/2022 (HKPD) berlaku penuh pada 5 Januari 2025.",
       "rate": {
         "type": "percentage",
         "value": 5
       },
-      "taxBase": "NPOP dikurangi NPOPTKP (Rp 80.000.000 untuk perorangan)",
+      "taxBase": "NPOP dikurangi NPOPTKP (Rp 60.000.000 untuk orang pribadi; Rp 300.000.000 untuk waris/hibah wasiat per penerima; Rp 80.000.000 × jumlah penerima hak untuk perolehan waris oleh badan)",
       "payer": "Penerima/pemperoleh hak",
       "recipient": "Pemerintah Daerah",
       "withholder": "PPAT / Notaris",
@@ -77,12 +77,12 @@
       "supersededBy": [
         "bphtb-perolehan-umum"
       ],
-      "notes": "Historis. NPOPTKP Rp 80.000.000 (perorangan) atau Rp 80.000.000 × jumlah penerima hak (waris). Digantikan NPOPTKP Rp 250.000.000 (perolehan umum) dan Rp 300.000.000 (waris/hibah wasiat) sesuai UU 1/2022.",
+      "notes": "Historis. NPOPTKP UU 28/2009 Pasal 5 ayat (3): Rp 60.000.000 untuk WP Orang Pribadi; Rp 300.000.000 untuk perolehan waris/hibah wasiat per penerima; Rp 80.000.000 × jumlah penerima hak untuk perolehan waris oleh badan. (Angka Rp 80.000.000 untuk orang pribadi hanyalah praktik sebagian Perda, mis. DKI Jakarta, bukan angka UU.) Digantikan NPOPTKP Rp 250.000.000 (perolehan umum) dan Rp 300.000.000 (waris/hibah wasiat) sesuai UU 1/2022.",
       "examples": [
         {
-          "scenario": "Membeli rumah NPOP Rp 1.000.000.000 (rejim lama s.d. 4 Jan 2025)",
-          "calculation": "5% × (1.000.000.000 - 80.000.000)",
-          "result": "BPHTB = Rp 46.000.000"
+          "scenario": "Membeli rumah NPOP Rp 1.000.000.000 oleh orang pribadi (rejim lama s.d. 4 Jan 2025)",
+          "calculation": "5% × (1.000.000.000 - 60.000.000)",
+          "result": "BPHTB = Rp 47.000.000"
         }
       ],
       "tags": [
@@ -90,11 +90,11 @@
         "historis",
         "uu-28-2009"
       ],
-      "lastVerified": "2026-08-28"
+      "lastVerified": "2026-09-05"
     },
     {
       "id": "bphtb-perolehan-waris",
-      "category": "Pajak Daerah",
+      "category": "BPHTB",
       "taxType": "BPHTB",
       "transactionType": "Perolehan Hak melalui Waris / Hibah Wasiat",
       "description": "BPHTB atas perolehan hak melalui waris dan hibah wasiat. NPOPTKP lebih tinggi (sekurang-kurangnya Rp 300.000.000) plus fasilitas BPHTB yang terutang hanya sebesar 50% dari yang seharusnya terutang (Pasal 83 UU 1/2022).",
@@ -114,7 +114,7 @@
         {
           "regulation": "UU 1/2022 (HKPD)",
           "article": "Pasal 80, Pasal 83",
-          "sourceUrl": "https://peraturan.bpk.go.id/Details/186730/uu-no-1-tahun-2022"
+          "sourceUrl": "https://peraturan.bpk.go.id/Details/195696/uu-no-1-tahun-2022"
         }
       ],
       "supersedes": [],
@@ -139,7 +139,7 @@
     },
     {
       "id": "bphtb-hibah-sedarah-keturunan-lurus",
-      "category": "Pajak Daerah",
+      "category": "BPHTB",
       "taxType": "BPHTB",
       "transactionType": "Hibah kepada Orang Pribadi Sedarah Garis Keturunan Lurus Satu Derajat",
       "description": "BPHTB atas hibah kepada orang pribadi yang memiliki hubungan sedarah dalam garis keturunan lurus satu derajat (orang tua-anak; kakek/nenek-cucu). NPOPTKP khusus sekurang-kurangnya Rp 60.000.000 (Pasal 80 ayat (1) huruf c UU 1/2022).",
@@ -158,7 +158,7 @@
         {
           "regulation": "UU 1/2022 (HKPD)",
           "article": "Pasal 80 ayat (1) huruf c",
-          "sourceUrl": "https://peraturan.bpk.go.id/Details/186730/uu-no-1-tahun-2022"
+          "sourceUrl": "https://peraturan.bpk.go.id/Details/195696/uu-no-1-tahun-2022"
         }
       ],
       "supersedes": [],
@@ -183,7 +183,7 @@
     },
     {
       "id": "bphtb-pengalihan-dinkes",
-      "category": "Pajak Daerah",
+      "category": "BPHTB",
       "taxType": "BPHTB",
       "transactionType": "Pengalihan Hak untuk Kepentingan Umum",
       "description": "BPHTB yang tidak dipungut atas pengalihan hak atas tanah dan/atau bangunan untuk kepentingan umum yang dilakukan oleh pemerintah.",
@@ -202,7 +202,7 @@
         {
           "regulation": "UU 1/2022 (HKPD)",
           "article": "Pasal 84",
-          "sourceUrl": "https://peraturan.bpk.go.id/Details/186730/uu-no-1-tahun-2022"
+          "sourceUrl": "https://peraturan.bpk.go.id/Details/195696/uu-no-1-tahun-2022"
         }
       ],
       "supersedes": [],

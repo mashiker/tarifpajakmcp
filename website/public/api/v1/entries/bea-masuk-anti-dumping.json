@@ -1,37 +1,44 @@
 {
   "api": "tarif-pajak-id",
   "version": "v1",
-  "generated": "2026-08-29T07:16:55.000Z",
+  "generated": "2026-09-05T23:07:01.000Z",
   "data": {
     "id": "bea-masuk-anti-dumping",
     "category": "Bea Masuk",
     "taxType": "Bea Masuk",
     "transactionType": "Bea Masuk Anti-Dumping (BMAD)",
-    "description": "BM tambahan atas impor barang yang masuk dengan harga di bawah normal (dumping).",
+    "description": "BM tambahan atas impor barang yang masuk dengan harga di bawah normal (dumping) dan menyebabkan/mengancam kerugian industri dalam negeri. Besarnya ditetapkan berdasarkan hasil penyelidikan (tanpa band tarif tetap dalam UU), paling tinggi sebesar selisih antara nilai normal dan harga ekspor.",
     "rate": {
-      "type": "range",
-      "value": [
-        5,
-        100
-      ]
+      "type": "formula",
+      "value": "Setinggi-tingginya selisih antara nilai normal dan harga ekspor (Pasal 19 UU 10/1995); besaran konkret ditetapkan per hasil penyelidikan"
     },
     "taxBase": "Nilai Pabean (CIF)",
     "payer": "Importir barang dumping",
     "recipient": "Negara",
     "withholder": null,
-    "effectiveFrom": "1996-01-01",
+    "effectiveFrom": "1995-12-30",
     "effectiveTo": null,
     "status": "berlaku",
     "legalBasis": [
       {
         "regulation": "UU 10/1995",
-        "article": "Pasal 20-22",
+        "article": "Pasal 18-19 (BMAD)",
         "sourceUrl": "https://peraturan.bpk.go.id/Details/44070/uu-no-10-tahun-1995"
+      },
+      {
+        "regulation": "UU 17/2006",
+        "article": "BMAD/BMAE/BMP (Pasal 18A-23D) dan pengaturan pengamanan perdagangan",
+        "sourceUrl": "https://peraturan.bpk.go.id/Details/40189/uu-no-17-tahun-2006"
+      },
+      {
+        "regulation": "UU 6/2023 (Ciptaker)",
+        "article": "Penetapan Perppu 2/2022 menjadi UU",
+        "sourceUrl": "https://peraturan.bpk.go.id/Details/246523/uu-no-6-tahun-2023"
       }
     ],
     "supersedes": [],
     "supersededBy": [],
-    "notes": "BMAD berdasarkan penyelidikan KPUB. Contoh: baja China 5-30%. Masa berlaku 5 tahun.",
+    "notes": "BMAD ditetapkan per hasil penyelidikan (pasca-reformasi penyelidikan dilakukan oleh Komite Pengamanan Perdagangan Indonesia/KAPI), bukan dalam band tarif statutori — versi lama entri ini memuat band '5-100%' yang tidak ditemukan dasarnya dalam UU dan telah dihapus. Contoh riil: baja dari China kena BMAD (besaran per produk). Berlaku untuk jangka waktu tertentu sesuai keputusan dan dapat ditinjau kembali/diperpanjang sesuai rezim peraturan yang berlaku (termasuk pasca-UU Ciptaker).",
     "examples": [
       {
         "scenario": "Impor baja China kena BMAD 15%, CIF Rp 1.000.000.000",
@@ -45,7 +52,7 @@
       "bmad",
       "berlaku"
     ],
-    "lastVerified": "2026-05-28",
+    "lastVerified": "2026-09-05",
     "relatedEntries": {
       "sameCategory": [
         "bea-masuk-umum-mf",

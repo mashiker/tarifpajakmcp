@@ -1,7 +1,7 @@
 {
   "api": "tarif-pajak-id",
   "version": "v1",
-  "generated": "2026-08-29T07:16:55.000Z",
+  "generated": "2026-09-05T23:07:01.000Z",
   "data": {
     "category": "PPh",
     "taxType": "PPh Badan",
@@ -58,7 +58,7 @@
       },
       {
         "id": "pph-badan-ikn-0pct",
-        "transactionType": "PPh Badan IKN (0%)",
+        "transactionType": "PPh Badan IKN Masa Fasilitas (Efektif 0%)",
         "rate": "0%",
         "status": "berlaku",
         "effectiveFrom": "2024-01-01",
@@ -66,8 +66,8 @@
       },
       {
         "id": "pph-badan-ikn-10y",
-        "transactionType": "PPh Badan IKN 10 Tahun (10%)",
-        "rate": "10%",
+        "transactionType": "PPh Badan IKN Pasca-Masa Fasilitas (Efektif 11%)",
+        "rate": "11%",
         "status": "berlaku",
         "effectiveFrom": "2024-01-01",
         "effectiveTo": null

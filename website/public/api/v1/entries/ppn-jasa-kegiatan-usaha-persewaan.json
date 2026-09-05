@@ -1,47 +1,55 @@
 {
   "api": "tarif-pajak-id",
   "version": "v1",
-  "generated": "2026-08-29T07:16:55.000Z",
+  "generated": "2026-09-05T23:07:01.000Z",
   "data": {
     "id": "ppn-jasa-kegiatan-usaha-persewaan",
     "category": "PPN",
     "taxType": "PPN",
     "transactionType": "Jasa Kegiatan Usaha Persewaan (JKP)",
-    "description": "PPN atas JKP (sewa menyewa BKP/JKP). PPN dipungut penyewa.",
+    "description": "PPN atas jasa kegiatan usaha persewaan (sewa menyewa tanah, bangunan, kendaraan, mesin, dan barang lain). Jasa persewaan diperlakukan sebagai penyerahan JKP biasa: PKP pemberi sewa (lessor) yang memungut PPN atas nilai sewa dan menerbitkan faktur pajak. Mekanisme 'penyewa sebagai pemungut PPN' (penerima jasa memungut) adalah warisan era UU 8/1983 dan sudah tidak berlaku.",
     "rate": {
       "type": "percentage",
-      "value": 11
+      "value": 11,
+      "effectiveRate": "11% (12% × 11/12 DPP nilai lain untuk selain barang mewah, PMK 131/2024 jo. PMK 11/2025)"
     },
-    "taxBase": "Dasar Pengenaan Pajak (DPP)",
-    "payer": "Konsumen / pembeli akhir",
+    "taxBase": "Nilai sewa/imbalan persewaan yang diterima atau yang seharusnya diterima oleh pemberi sewa (termasuk penerimaan angsuran/uang muka)",
+    "payer": "Penyewa (konsumen akhir)",
     "recipient": "Negara",
-    "withholder": null,
-    "effectiveFrom": "1984-04-01",
+    "withholder": "PKP pemberi sewa (lessor) selaku penyerah JKP",
+    "effectiveFrom": "2025-01-01",
     "effectiveTo": null,
     "status": "berlaku",
     "legalBasis": [
       {
         "regulation": "UU 7/2021 (HPP)",
-        "article": "Pasal 4 ayat (3) huruf a angka 2",
+        "article": "Pasal 4 ayat (1) dan ayat (3)",
         "sourceUrl": "https://peraturan.bpk.go.id/Details/185162/uu-no-7-tahun-2021"
+      },
+      {
+        "regulation": "PP 1/2012 (Pelaksanaan UU PPN dan PPnBM, jo. PP 41/2021)",
+        "article": "Pasal 2 (usaha persewaan sebagai JKP) dan Pasal 20 (PKP memungut PPN)",
+        "sourceUrl": "https://jdih.kemenkeu.go.id/api/download/FullText/2012/1TAHUN2012PP.htm"
       }
     ],
     "supersedes": [],
     "supersededBy": [],
-    "notes": "JKP diperlakukan sebagai penyerahan BKP/JKP yang terutang PPN. Penyewa = pemungut PPN.",
+    "notes": "Jasa persewaan termasuk JKP sejak UU PPN (Pasal 4 ayat (1) menyebut secara eksplisit kegiatan usaha persewaan); penyerahannya terjadi pada saat penerimaan pembayaran (Pasal 4 ayat (3)). PKP pemberi sewa wajib memungut PPN dan menerbitkan faktur pajak atas penerimaan sewa. Pemberi sewa yang bukan PKP tidak memungut PPN atas sewa yang diserahkannya. Panduan resmi DJP/Kemenkeu dan praktik konsultan pajak konsisten bahwa pemungut PPN sewa adalah pemberi sewa yang merupakan PKP, bukan penyewa.",
     "examples": [
       {
-        "scenario": "Transaksi Jasa Kegiatan Usaha Persewaan (JKP) Rp 100.000.000",
-        "calculation": "11% × 100.000.000",
-        "result": "PPN = Rp 11.000.000"
+        "scenario": "Sewa gedung Rp 100.000.000 oleh PKP pemberi sewa",
+        "calculation": "11% (12% × 11/12) × 100.000.000",
+        "result": "PPN = Rp 11.000.000, dipungut dan difakturkan oleh PKP pemberi sewa"
       }
     ],
     "tags": [
       "ppn",
       "detail",
+      "persewaan",
+      "sewa",
       "berlaku"
     ],
-    "lastVerified": "2026-05-28",
+    "lastVerified": "2026-09-05",
     "relatedEntries": {
       "sameCategory": [
         "ppn-11pct-effective-2025",

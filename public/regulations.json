@@ -220,8 +220,8 @@
     "promulgationDate": "2009-09-23",
     "effectiveDate": "2010-01-01",
     "sourceUrl": "https://peraturan.bpk.go.id/Details/44213/uu-no-28-tahun-2009",
-    "status": "dicabut_sebagian",
-    "description": "UU PDRD lama. Mengatur PBB, BPHTB, dan pajak daerah. Dicabut sebagian oleh UU 1/2022 (HKPD) yang mengambil alih PBB-P3 dan BPHTB.",
+    "status": "dicabut",
+    "description": "UU PDRD lama (historis). Mengatur PBB, BPHTB, dan pajak daerah. UU 1/2022 (HKPD) Pasal 130 mencabut UU 28/2009 pada tanggal berakhirnya masa transisi — 5 Januari 2025; sejak itu seluruh PBB-P2/PBB-P3/BPHTB/pajak daerah diatur UU 1/2022.",
     "relevantArticles": "Pasal 1-7, 14",
     "relatedRegulations": [
       "uu-1-2022-hkpd"
@@ -262,24 +262,6 @@
     "relatedRegulations": [
       "pmk-168-2023",
       "pp-16-2009"
-    ]
-  },
-  {
-    "id": "pp-60-2023",
-    "number": "60",
-    "year": 2023,
-    "title": "PP tentang Tarif Pemotongan Pajak Penghasilan Pasal 22, Pasal 23, dan Pasal 26",
-    "shortName": "PP Tarif PPh 22/23/26",
-    "type": "PP",
-    "promulgationDate": "2023-12-27",
-    "effectiveDate": "2024-01-01",
-    "sourceUrl": "https://peraturan.go.id/id/pp-no-60-tahun-2023",
-    "status": "berlaku",
-    "description": "PP yang mengatur tarif pemotongan PPh Pasal 22 (impor, pembelian BUMN, bendaharawan, ekspor batubara, PMSE, kripto), PPh Pasal 23, dan PPh Pasal 26. Menggantikan PP 94/2010 untuk PPh 22 dan PP 14/2002 untuk PPh 23/26. Ditandatangani bersama PP 58/2023 pada 27 Desember 2023; tarif berlaku untuk masa pajak Januari 2024.",
-    "relevantArticles": "Pasal 2 (PPh 22 impor/ekspor), Pasal 3 (PPh 22 pembelian/pengadaan), Pasal 4 (PPh 22 penjualan/PMSE/kripto), Pasal 5 (PPh 23 dan 26)",
-    "relatedRegulations": [
-      "pp-94-2010",
-      "pp-14-2002"
     ]
   },
   {
@@ -378,10 +360,10 @@
     "effectiveDate": "2011-01-01",
     "sourceUrl": "https://peraturan.bpk.go.id/Details/44269/pp-no-94-tahun-2010",
     "status": "dicabut",
-    "description": "PP lama mengatur PPh 22. Digantikan oleh PP 60/2023 sejak 1 Januari 2024.",
+    "description": "PP lama mengatur perhitungan PPh 22 dan pemungut PPh 22. Implementasi pemungutan PPh 22 saat ini tidak lagi pada tingkat PP: tarif dan tata cara pemungutannya diatur dengan Peraturan Menteri Keuangan berdasarkan UU PPh Pasal 22 — kini PMK 51/PMK.010/2025 (penerus PMK 34/PMK.010/2017 jo. PMK 41/PMK.010/2022 yang dicabut sejak 2025). Catatan audit 2026-09-05: referensi lama 'digantikan PP 60/2023' adalah regulasi fiktif — PP 60/2023 sebenarnya tentang penambahan penyertaan modal negara ke PT Bahana Pembinaan Usaha Indonesia (Persero), bukan peraturan PPh.",
     "relevantArticles": "Pasal 2, 3, 4",
     "relatedRegulations": [
-      "pp-60-2023"
+      "pmk-51-2025"
     ]
   },
   {
@@ -395,10 +377,10 @@
     "effectiveDate": "2002-04-01",
     "sourceUrl": "https://peraturan.bpk.go.id/Details/44194/pp-no-14-tahun-2002",
     "status": "dicabut",
-    "description": "PP lama mengatur pemotongan PPh 23 dan PPh 26. Digantikan oleh PP 60/2023 sejak 1 Januari 2024.",
+    "description": "PP lama mengatur pemotongan PPh 23 dan PPh 26 beserta bukti pemotongannya. Pelaksanaan pemotongan PPh 23/26 kini berbasis UU PPh Pasal 23/26 dengan ketentuan pelaksana pada tingkat PMK/PER (mis. PMK 141/PMK.03/2015 untuk katering; PER-23/PJ/2020 dan PER-11/PJ/2025 untuk e-Bupot/BPPU). Catatan audit 2026-09-05: referensi lama 'digantikan PP 60/2023' adalah regulasi fiktif.",
     "relevantArticles": "Pasal 2, 3, 5",
     "relatedRegulations": [
-      "pp-60-2023"
+      "pmk-141-2015"
     ]
   },
   {
@@ -444,11 +426,11 @@
     "title": "PP tentang Pajak Penghasilan atas Penghasilan dari Usaha yang Diterima atau Diperoleh Wajib Pajak yang Memiliki Peredaran Bruto Tertentu",
     "shortName": "PP PPh UMKM 0,5%",
     "type": "PP",
-    "promulgationDate": "2018-07-05",
+    "promulgationDate": "2018-06-08",
     "effectiveDate": "2018-07-01",
     "sourceUrl": "https://peraturan.bpk.go.id/Details/65898/pp-no-23-tahun-2018",
-    "status": "dicabut_sebagian",
-    "description": "PP mengatur PPh Final 0,5% atas peredaran bruto s.d. Rp 4,8 miliar, hanya untuk WP OP (0,25% berlaku untuk proposal penawaran/jasa yang tidak dilaksanakan). Menggantikan PP 46/2013. Fasilitas bagi WP badan baru ditambahkan lewat PP 55/2022. Digantikan penerapannya oleh PP 55/2022.",
+    "status": "dicabut",
+    "description": "PP mengatur PPh Final 0,5% atas peredaran bruto s.d. Rp 4,8 miliar, hanya untuk WP OP (0,25% berlaku untuk proposal penawaran/jasa yang tidak dilaksanakan). Menggantikan PP 46/2013. Ditetapkan dan diundangkan 8 Juni 2018 (LN 2018 No. 89), berlaku 1 Juli 2018 (Pasal 12). Dicabut oleh PP 55/2022.",
     "relevantArticles": "Pasal 2, 3",
     "relatedRegulations": [
       "pp-46-2013",
@@ -481,7 +463,7 @@
     "type": "PP",
     "promulgationDate": "2022-12-20",
     "effectiveDate": "2022-12-20",
-    "sourceUrl": "https://peraturan.bpk.go.id/Details/194769/pp-no-55-tahun-2022",
+    "sourceUrl": "https://peraturan.bpk.go.id/Details/233488/pp-no-55-tahun-2022",
     "status": "diubah_sebagian",
     "description": "PP penyesuaian pengaturan PPh, antara lain PPh Final UMKM 0,5% untuk peredaran bruto s.d. Rp 4,8 miliar (termasuk membuka fasilitas bagi WP badan). Berlaku pada tanggal diundangkan, 20 Desember 2022. Diubah oleh PP 20/2026 (berlaku 22 April 2026), antara lain ketentuan UMKM: fasilitas 0,5% hanya untuk WP OP tanpa batas waktu; WP badan (PT/CV) tidak lagi memperoleh fasilitas.",
     "relevantArticles": "Pasal 2, 3, Pasal 56-59 (UMKM)",
@@ -606,7 +588,7 @@
     "description": "PMK mengatur PPh 23 khusus untuk jasa katering/tata boga. Tarif 2% untuk BerNPWP. Memisahkan katering dari jasa umum PPh 23.",
     "relevantArticles": "Pasal 1, 3",
     "relatedRegulations": [
-      "pp-60-2023"
+      "uu-36-2008"
     ]
   },
   {
@@ -632,7 +614,7 @@
     "shortName": "PMK PTKP 2005",
     "type": "PMK",
     "promulgationDate": "2005-12-27",
-    "effectiveDate": "2005-01-01",
+    "effectiveDate": "2006-01-01",
     "sourceUrl": "https://peraturan.bpk.go.id/Details/45016/pmk-no-138-pmk-010-2005",
     "status": "dicabut",
     "description": "PMK menetapkan PTKP: Single Rp 12.000.000. Digantikan oleh PMK 162/2009.",
@@ -649,7 +631,7 @@
     "shortName": "PMK PTKP 2009",
     "type": "PMK",
     "promulgationDate": "2009-12-29",
-    "effectiveDate": "2009-01-01",
+    "effectiveDate": "2010-01-01",
     "sourceUrl": "https://peraturan.bpk.go.id/Details/44745/pmk-no-162-pmk-010-2009",
     "status": "dicabut",
     "description": "PMK menetapkan PTKP: Single Rp 15.840.000. Digantikan oleh PMK 122/2015.",
@@ -778,7 +760,7 @@
     "description": "PMK pelaksana pemungutan PPh 22 (menggantikan PMK 34/PMK.010/2017 jo. PMK 41/PMK.010/2022 yang dicabut via PMK 81/2024 sejak 1 Januari 2025). Memuat daftar barang impor yang dikenai PPh 22: barang tertentu 10% (dengan/tanpa API), barang lainnya 7,5%, kedelai/gandum/tepung terigu 0,5%, dan daftar ekspor komoditas tambang.",
     "relevantArticles": "Pasal 3-4, Lampiran",
     "relatedRegulations": [
-      "pp-60-2023"
+      "uu-7-1983-pph"
     ]
   },
   {
@@ -800,18 +782,18 @@
     ]
   },
   {
-    "id": "perpres-55-2013",
-    "number": "55",
-    "year": 2013,
-    "title": "Perpres tentang Ratifikasi ASEAN Agreement on Trade in Goods (ATIGA)",
+    "id": "perpres-2-2010",
+    "number": "2",
+    "year": 2010,
+    "title": "Perpres tentang Pengesahan ASEAN Trade in Goods Agreement (ATIGA)",
     "shortName": "Perpres ATIGA",
     "type": "Perpres",
-    "promulgationDate": "2013-08-05",
-    "effectiveDate": "2013-08-05",
-    "sourceUrl": "https://peraturan.bpk.go.id/Details/44947/perpres-no-55-tahun-2013",
+    "promulgationDate": "2010-02-02",
+    "effectiveDate": "2010-02-02",
+    "sourceUrl": "https://peraturan.bpk.go.id/Details/38633/perpres-no-2-tahun-2010",
     "status": "berlaku",
-    "description": "Perpres meratifikasi ATIGA — perjanjian perdagangan bebas ASEAN. Mengatur preferensi tarif bea masuk untuk barang ASEAN (0% untuk most products).",
-    "relevantArticles": "Lampiran",
+    "description": "Pengesahan ATIGA — perjanjian perdagangan barang ASEAN yang ditandatangani di Cha-am, Thailand, 26 Februari 2009. Menjadi dasar preferensi tarif bea masuk barang antar-negara ASEAN (Form D), dengan tarif 0% untuk sebagian besar barang. Ditetapkan 21 Januari 2010, diundangkan 2 Februari 2010. Catatan audit 2026-09-05: entri sebelumnya (perpres-55-2013 sebagai 'ratifikasi ATIGA') salah identitas — Perpres 55/2013 sebenarnya Perubahan Keempat Perpres 47/2009 tentang Organisasi Kementerio Koordinator.",
+    "relevantArticles": "Pasal 15 (aturan asal barang), Lampiran (jadwal tarif)",
     "relatedRegulations": [
       "uu-10-1995"
     ]
@@ -832,6 +814,23 @@
     "relatedRegulations": [
       "pp-51-2008",
       "pp-40-2009"
+    ]
+  },
+  {
+    "id": "perpres-8-2023",
+    "number": "8",
+    "year": 2023,
+    "title": "Peraturan Pemerintah yang Berlaku sebagai Peraturan Daerah Nomor 8 Tahun 2023 tentang Penetapan Peraturan Daerah Hubungan Keuangan antara Pemerintah Pusat dan Pemerintahan Daerah",
+    "shortName": "Perda HKPD (Perpres 8/2023)",
+    "type": "Perda",
+    "promulgationDate": "2023-12-27",
+    "sourceUrl": "https://peraturan.go.id/id/files/perpresno8tahun2023-181223115218.pdf",
+    "status": "berlaku",
+    "description": "Perda HKPD hasil penetapan pemerintah pusat (dikenal juga sebagai Perpres 8/2023), diundangkan 27 Desember 2023. Lampiran Bagian Pertama memuat jenjang tarif PBB-P2 (10 kelas berdasarkan NJOP, 0,01%-0,9%) dan PBB-P3 sebagai dasar/acuan bagi Perda kabupaten/kota, dalam batas maksimum tarif Pasal 41 UU 1/2022 (PBB-P2 maks 0,5%). Mencabut Perpres 40/2011 dan Perpres 13/2018 (penetapan Perda PDRD era UU 28/2009). Ditambahkan ke registry pada audit 2026-09-05 (M-3).",
+    "relevantArticles": "Lampiran Bagian Pertama (jenjang tarif PBB-P2/PBB-P3)",
+    "relatedRegulations": [
+      "uu-1-2022-hkpd",
+      "uu-28-2009"
     ]
   }
 ]

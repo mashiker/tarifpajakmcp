@@ -1,19 +1,19 @@
 {
   "api": "tarif-pajak-id",
   "version": "v1",
-  "generated": "2026-08-29T07:16:55.000Z",
+  "generated": "2026-09-05T23:07:01.000Z",
   "data": {
     "id": "ppn-impor-bkp",
     "category": "PPN",
     "taxType": "PPN",
     "transactionType": "Impor Barang Kena Pajak",
-    "description": "PPN atas impor Barang Kena Pajak Berwujud yang dikenakan dan dipungut bersamaan dengan pemungutan Bea Masuk, Cukai, dan pungutan lainnya oleh Direktorat Jenderal Bea dan Cukai.",
+    "description": "PPN atas impor Barang Kena Pajak Berwujud yang dikenakan dan dipungut bersamaan dengan pemungutan Bea Masuk, Cukai, dan pungutan lainnya oleh Direktorat Jenderal Bea dan Cukai. Untuk BKP umum (selain barang mewah) beban efektif 11% via DPP nilai lain 11/12; BKP mewah impor dikenai 12% penuh atas nilai impor tanpa DPP nilai lain.",
     "rate": {
       "type": "percentage",
       "value": 11,
-      "effectiveRate": "11% (PMK 131/2024)"
+      "effectiveRate": "Barang umum: 12% × 11/12 = efektif 11% dari nilai impor (PMK 131/2024 jo. PMK 11/2025); BKP mewah impor: 12% penuh"
     },
-    "taxBase": "Nilai pabean + Bea Masuk + pungutan lain (CIF + BM + Cukai)",
+    "taxBase": "Nilai pabean + Bea Masuk + pungutan lain (CIF + BM + Cukai); selain barang mewah DPP nilai lain 11/12 × nilai impor",
     "payer": "Importir",
     "recipient": "Negara",
     "withholder": "Direktorat Jenderal Bea dan Cukai",
@@ -39,21 +39,27 @@
     ],
     "supersedes": [],
     "supersededBy": [],
-    "notes": "PPN impor = tarif PPN × (Nilai CIF + BM + Cukai). Tidak ada pemisahan PPN-in dan PPN-out seperti pada penyerahan domestik.",
+    "notes": "PPN impor = tarif PPN × DPP × (Nilai CIF + BM + Cukai). Sejak 1 Januari 2025 (PMK 131/2024 jo. PMK 11/2025): barang impor selain barang mewah memakai DPP nilai lain 11/12 sehingga efektif 11%; BKP mewah impor dikenai 12% penuh tanpa DPP nilai lain. Kategori BKP mewah impor meliputi antara lain mobil mewah, sepeda motor dengan kapasitas mesin 250 cc atau lebih, perhiasan/logam mulia dengan HJE Rp 5.000.000 atau lebih per lapak, dan barang mewah lainnya sesuai daftar PMK 131/2024. Tidak ada pemisahan PPN-in dan PPN-out seperti pada penyerahan domestik.",
     "examples": [
       {
-        "scenario": "Impor barang CIF USD 10.000 (Rp 160.000.000), BM 10%, PPN 11%",
-        "calculation": "BM = 10% × 160jt = 16jt. DPP = 160jt + 16jt = 176jt. PPN = 11% × 176jt",
-        "result": "PPN Impor = Rp 19.360.000"
+        "scenario": "Impor barang umum CIF USD 10.000 (Rp 160.000.000), BM 10%, PPN efektif 11%",
+        "calculation": "BM = 10% × 160jt = 16jt. DPP = 160jt + 16jt = 176jt. PPN = 12% × 11/12 × 176jt",
+        "result": "PPN Impor = Rp 19.360.000 (efektif 11%)"
+      },
+      {
+        "scenario": "Impor sepeda motor 250 cc (BKP mewah) CIF + BM = Rp 100.000.000",
+        "calculation": "12% × 100.000.000 (tanpa DPP nilai lain)",
+        "result": "PPN Impor = Rp 12.000.000"
       }
     ],
     "tags": [
       "ppn",
       "impor",
       "bkp",
+      "barang-mewah",
       "berlaku"
     ],
-    "lastVerified": "2026-05-27",
+    "lastVerified": "2026-09-05",
     "relatedEntries": {
       "sameCategory": [
         "ppn-11pct-effective-2025",

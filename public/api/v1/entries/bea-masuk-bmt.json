@@ -1,42 +1,54 @@
 {
   "api": "tarif-pajak-id",
   "version": "v1",
-  "generated": "2026-08-29T07:16:55.000Z",
+  "generated": "2026-09-05T23:07:01.000Z",
   "data": {
     "id": "bea-masuk-bmt",
     "category": "Bea Masuk",
     "taxType": "Bea Masuk",
-    "transactionType": "Bea Masuk Tinggi (BMT) — Barang Mewah",
-    "description": "Tarif BM tinggi untuk barang mewah: rokok 50-150%, alkohol 40-150%, mobil mewah 40-80%.",
+    "transactionType": "Bea Masuk Tinggi — Barang Tertentu (Rokok/Alkohol/Barang Mewah)",
+    "description": "Tarif BM tinggi untuk barang tertentu (rokok/tembakau, minuman beralkohol/MMEA, dan sebagian barang mewah). Tarif pasti mengikuti BTKI berlaku per pos HS; plafon umum 40% (Pasal 12 UU 10/1995) berlaku dengan pengecualian barang tertentu yang tarifnya dapat lebih tinggi. Rokok dan minuman beralkohol impor juga dikenai CUKAI di samping BM.",
     "rate": {
-      "type": "range",
-      "value": [
-        40,
-        150
-      ]
+      "type": "formula",
+      "value": "Sesuai BTKI berlaku per pos HS (lihat PMK sistem tarif/BTKI); dapat jauh di atas 40% untuk barang tertentu"
     },
     "taxBase": "Nilai Pabean (CIF)",
-    "payer": "Importir barang mewah",
+    "payer": "Importir barang tertentu",
     "recipient": "Negara",
     "withholder": null,
-    "effectiveFrom": "1984-04-01",
+    "effectiveFrom": "1995-12-30",
     "effectiveTo": null,
     "status": "berlaku",
     "legalBasis": [
       {
         "regulation": "UU 10/1995",
-        "article": "Pasal 13 ayat (3)",
+        "article": "Pasal 12 ayat (1)-(2) (plafon 40% dan pengecualiannya)",
         "sourceUrl": "https://peraturan.bpk.go.id/Details/44070/uu-no-10-tahun-1995"
+      },
+      {
+        "regulation": "UU 17/2006",
+        "article": "Perubahan atas UU 10/1995 tentang Kepabeanan",
+        "sourceUrl": "https://peraturan.bpk.go.id/Details/40189/uu-no-17-tahun-2006"
+      },
+      {
+        "regulation": "UU 6/2023 (Ciptaker)",
+        "article": "Penetapan Perppu 2/2022 menjadi UU",
+        "sourceUrl": "https://peraturan.bpk.go.id/Details/246523/uu-no-6-tahun-2023"
+      },
+      {
+        "regulation": "UU 39/2007",
+        "article": "Pasal 1-3 (objek cukai: hasil tembakau, etil alkohol, MMEA — rokok/alkohol impor juga kena cukai)",
+        "sourceUrl": "https://peraturan.bpk.go.id/Details/45946/uu-no-39-tahun-2007"
       }
     ],
     "supersedes": [],
     "supersededBy": [],
-    "notes": "BMT: rokok 50-150%, alkohol 40-150%, mobil mewah 40-80%. Ditambah Cukai untuk rokok/alkohol.",
+    "notes": "Angka spesifik pada versi lama entri ini (rokok 50-150%, alkohol 40-150%, mobil mewah 40-80%) tidak dapat dikonfirmasi terhadap BTKI berlaku dan telah dihapus. Tarif BM atas rokok/tembakau, minuman beralkohol, dan barang mewah tertentu diatur pada BTKI/PMK sistem tarif per pos HS dan dapat melebihi plafon umum 40% (Pasal 12 ayat (2) UU 10/1995 mengecualikan barang tertentu). Untuk rokok dan minuman beralkohol, cek juga tarif cukai tahunan (PMK 97/2024 untuk HT; PMK 160/2023 untuk EA/MMEA/KMEA).",
     "examples": [
       {
-        "scenario": "Impor mobil mewah USD 100.000",
-        "calculation": "BM 80% × Rp 1.550.000.000",
-        "result": "BM = Rp 1.240.000.000 + PPN + PPnBM"
+        "scenario": "Impor barang kategori BM tinggi, CIF Rp 1.000.000.000 (tarif per BTKI, contoh ilustratif 80%)",
+        "calculation": "80% × Rp 1.000.000.000 (verifikasi tarif persis per HS Code pada BTKI berlaku)",
+        "result": "BM = Rp 800.000.000 + cukai (untuk rokok/alkohol) + PPN (+PPnBM bila tergolong objek PPnBM)"
       }
     ],
     "tags": [
@@ -45,7 +57,7 @@
       "mewah",
       "berlaku"
     ],
-    "lastVerified": "2026-05-28",
+    "lastVerified": "2026-09-05",
     "relatedEntries": {
       "sameCategory": [
         "bea-masuk-umum-mf",

@@ -2,21 +2,63 @@
   "api": "tarif-pajak-id",
   "version": "v2",
   "release": {
-    "generatedAt": "2026-08-29T07:16:55.000Z",
-    "sourceDateEpoch": 1787987815,
-    "sourceHash": "ca945dce06e5a02561cb265033c18fa8c545dc8f88de43fb8de6a5f0b211bc4e",
-    "gitCommit": "ccb0caac060f017830bd03761da06a4fb1c71df6",
+    "generatedAt": "2026-09-05T23:07:01.000Z",
+    "sourceDateEpoch": 1788649621,
+    "sourceHash": "d562c4c7a8c0fb1733f87d94bcc230e1e39c22cf518eda17c81d2d454a1d3990",
+    "gitCommit": "54ebd65cb4a509c153027d9a77b30fe06240b8c4",
     "version": "0.1.0"
   },
   "data": {
-    "count": 7,
+    "count": 16,
     "categories": [
+      {
+        "id": "cat-bea-masuk",
+        "name": "Bea Masuk",
+        "slug": "bea-masuk",
+        "description": "Bea masuk atas barang impor menurut tarif masukan berbasis HS Code (UU 10/1995 Kepabeanan), termasuk tarif preferensi perjanjian perdagangan (mis. ATIGA 0% dengan Form D — pengesahan ATIGA adalah Perpres 2/2010, BUKAN 'Perpres 55/2013' yang salah identitas di data lama). BELUM dimodelkan sebagai rule v2 (coverage gap, audit 2026-09-05); sumber kebenaran: data/categories/bea-masuk.json.",
+        "conceptCount": 0
+      },
+      {
+        "id": "cat-bea-meterai",
+        "name": "Bea Meterai",
+        "slug": "bea-meterai",
+        "description": "Bea meterai menurut UU 10/2020: Rp 10.000 untuk dokumen dengan jumlah uang > Rp 5.000.000 atau dokumen selain keterangan jumlah uang; di bawahnya tidak dikenai bea meterai. Berlaku 1 Januari 2021 dan masih berlaku per September 2026. BELUM dimodelkan sebagai rule v2 (coverage gap, audit 2026-09-05); sumber kebenaran: data/categories/bea-meterai.json.",
+        "conceptCount": 0
+      },
+      {
+        "id": "cat-bphtb",
+        "name": "Bea Perolehan Hak atas Tanah dan Bangunan (BPHTB)",
+        "slug": "bphtb",
+        "description": "BPHTB 5% × (NPOP − NPOPTKP) menurut UU 1/2022 (HKPD), berlaku penuh sejak 5 Januari 2025 (akhir masa transisi UU 28/2009). NPOPTKP minimum per daerah: Rp 250 juta (rumah/apartemen), Rp 300 juta (tanah), Rp 60 juta (bangunan/other); fasilitas 50% perolehan oleh pengembang untuk rumah sederhana/bersubsidi. Angka NPOPTKP Rp 80 juta adalah historis era UU 28/2009. BELUM dimodelkan sebagai rule v2 (coverage gap, audit 2026-09-05); sumber kebenaran: data/categories/bphtb.json.",
+        "conceptCount": 0
+      },
+      {
+        "id": "cat-cukai",
+        "name": "Cukai",
+        "slug": "cukai",
+        "description": "Cukai atas hasil tembakau (SKM/SPM/SKT/SPT/cerutu), etil alkohol/MMEA/KMEA, dan rokok elektrik/HPTL. Tarif 2025 = 2024 (dibekukan s.d. 2027) per PMK 97/2024 (HT), PMK 96/2024 (e-rokok, tarif spesifik mengganti ad valorem), dan PMK 160/2023 (EA/MMEA/KMEA, mencabut PMK 158/2018). BELUM dimodelkan sebagai rule v2 (coverage gap, audit 2026-09-05); sumber kebenaran: data/categories/cukai.json.",
+        "conceptCount": 0
+      },
       {
         "id": "cat-illustrative",
         "name": "Illustrative fixtures",
         "slug": "illustrative",
         "description": "Synthetic, non-primary fixtures used only to exercise the v2 temporal model and validator. Not tax law.",
         "conceptCount": 3
+      },
+      {
+        "id": "cat-pajak-daerah",
+        "name": "Pajak Daerah (UU 1/2022 HKPD)",
+        "slug": "pajak-daerah",
+        "description": "Pajak daerah menurut UU 1/2022 (HKPD): PBJT (termasuk jasa kepariwisataan; makan/minum di restoran maks 10%), PBB-P3/BPHTB, pajak hiburan (maks 75%; tarif 35-40% era UU 28/2009 tidak berlaku), PPJ (maks 10%), parkir, arti/hiburan tunggal, air tanah, dan pemanfaatan aset. BELUM dimodelkan sebagai rule v2 (coverage gap, audit 2026-09-05); sumber kebenaran: data/categories/pajak-daerah.json.",
+        "conceptCount": 0
+      },
+      {
+        "id": "cat-pbb",
+        "name": "Pajak Bumi dan Bangunan (PBB-P2/PBB-P3)",
+        "slug": "pbb",
+        "description": "PBB menurut UU 1/2022 (HKPD): PBB-P2 tarif paling tinggi 0,5% (khusus lahan produksi pangan/peternakan paling tinggi 0,1%) per Pasal 41 UU 1/2022; jenjang tarif per kelas NJOP diatur Perda HKPD (Perpres 8/2023) sebagai acuan Perda kabupaten/kota. PBB-P3 untuk tanah/bangunan sederhana. BELUM dimodelkan sebagai rule v2 (coverage gap, audit 2026-09-05); sumber kebenaran: data/categories/pbb.json.",
+        "conceptCount": 0
       },
       {
         "id": "cat-pph-21",
@@ -26,11 +68,25 @@
         "conceptCount": 14
       },
       {
+        "id": "cat-pph-22",
+        "name": "Pajak Penghasilan Pasal 22",
+        "slug": "pph-22",
+        "description": "PPh Pasal 22 — pemungutan atas impor (API 2,5%; non-API 7,5%; kedelai/gandum/tepung terigu 0,5%; tidak dikuasai 7,5% × harga jual lelang), pembelian barang oleh badan pemerintah/BUMN/bendaharawan (1,5%; bahan industri 0,25%), penjualan hasil produksi tertentu, dan penjualan oleh penyalur/PMSE/kripto. Dasar hukum: UU PPh Pasal 22 jo. PMK 51/PMK.010/2025 (penerus PMK 34/PMK.010/2017 jo. PMK 41/PMK.010/2022 yang dicabut sejak 2025). BELUM dimodelkan sebagai rule v2 (coverage gap, audit 2026-09-05); sumber kebenaran tarif: data/categories/pph-22.json. Catatan: dasar hukum fiktif 'PP 60/2023 tentang Tarif Pemotongan PPh 22' yang sempat tertulis di data lama telah dihapus — PP 60/2023 sebenarnya tentang penambahan penyertaan modal negara ke PT Bahana Pembinaan Usaha Indonesia.",
+        "conceptCount": 0
+      },
+      {
         "id": "cat-pph-23",
         "name": "Pajak Penghasilan Pasal 23",
         "slug": "pph-23",
         "description": "PPh atas penghasilan dari modal, penyerahan jasa, atau hadiah/penghargaan, dipotong oleh pihak ketiga. Mencakup jasa teknik/manajemen/konsultan/jasa-lain PMK 141 dan sewa harta selain tanah/bangunan, dengan kondisi NPWP/NIK penerima dan pengali Pasal 23 ayat (1a). Persewaan tanah/bangunan TIDAK termasuk di sini (final PPh 4(2) 10% per PP 34/2017 sejak 2 Januari 2018) — hanya ditandai sebagai scope-exclusion.",
         "conceptCount": 6
+      },
+      {
+        "id": "cat-pph-26",
+        "name": "Pajak Penghasilan Pasal 26",
+        "slug": "pph-26",
+        "description": "PPh Pasal 26 — pemotongan atas penghasilan WP luar negeri: 20% dari jumlah bruto (dividen, bunga, royalti, sewa, jasa, premi, dll.) atau lebih rendah menurut P3B/SKD. Termasuk catatan operasional kode billing 27-xxx (BUKAN 24-xxx) pada e-Bupot/Coretax. BELUM dimodelkan sebagai rule v2 (coverage gap, audit 2026-09-05); sumber kebenaran: data/categories/pph-26.json.",
+        "conceptCount": 0
       },
       {
         "id": "cat-pph-badan",
@@ -59,6 +115,13 @@
         "slug": "ppn",
         "description": "Pajak atas konsumsi Barang Kena Pajak (BKP) dan Jasa Kena Pajak (JKP) di dalam Daerah Pabean, serta impor BKP dan perolehan JKP/BKP tidak berwujud dari luar negeri. Tahun transisi 2022 (10% sampai 31 Mar, 11% mulai 1 Apr) dan 2025 (UU HPP menetapkan tarif nominal 12%; PMK 131/2024 mengatur DPP nilai lain 11/12 untuk transaksi non-mewah sehingga beban efektif = 12% × 11/12 = 11%; BKP mewah dikenai PPnBM memakai DPP penuh 12%; transisi retail konsumen akhir Januari 2025 untuk BKP mewah). Karena penerapan di 2025 bergantung pada klasifikasi BKP mewah, status konsumen akhir retail, dan cakupan skema DPP sektoral (PMK 11/2025 efektif 4 Feb 2025; PMK 53/2025 dari 1 Agu 2025), tahun 2025 WAJIB mengembalikan kandidat bersyarat — bukan satu angka universal. Ekspor BKP/JKP berkualifikasi tetap 0% (UU PPN Pasal 7 ayat (2)) dan berdiri sebagai konsep tersendiri yang berbeda dari bukan objek/exempt.",
         "conceptCount": 6
+      },
+      {
+        "id": "cat-ppnbm",
+        "name": "Pajak Penjualan atas Barang Mewah (PPnBM)",
+        "slug": "ppnbm",
+        "description": "PPnBM pasca-UU HPP (1 April 2022): objek hanya 3 kelompok — kapal pesiar/layar mewah, pesawat udara pribadi mewah, dan rumah mewah (HJE > Rp 30 miliar) — tarif tunggal 10%; objek lama (sedan/SUV/van/perhiasan) dicabut efektif 2022-03-31. PPnBM menjadi penanda BKP mewah untuk DPP penuh PPN 12% (PMK 131/2024). BELUM dimodelkan sebagai rule v2 (coverage gap, audit 2026-09-05); sumber kebenaran: data/categories/ppnbm.json.",
+        "conceptCount": 0
       }
     ]
   }

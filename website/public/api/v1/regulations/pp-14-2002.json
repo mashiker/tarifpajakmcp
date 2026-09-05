@@ -1,7 +1,7 @@
 {
   "api": "tarif-pajak-id",
   "version": "v1",
-  "generated": "2026-08-29T07:16:55.000Z",
+  "generated": "2026-09-05T23:07:01.000Z",
   "data": {
     "id": "pp-14-2002",
     "number": "14",
@@ -13,12 +13,15 @@
     "effectiveDate": "2002-04-01",
     "sourceUrl": "https://peraturan.bpk.go.id/Details/44194/pp-no-14-tahun-2002",
     "status": "dicabut",
-    "description": "PP lama mengatur pemotongan PPh 23 dan PPh 26. Digantikan oleh PP 60/2023 sejak 1 Januari 2024.",
+    "description": "PP lama mengatur pemotongan PPh 23 dan PPh 26 beserta bukti pemotongannya. Pelaksanaan pemotongan PPh 23/26 kini berbasis UU PPh Pasal 23/26 dengan ketentuan pelaksana pada tingkat PMK/PER (mis. PMK 141/PMK.03/2015 untuk katering; PER-23/PJ/2020 dan PER-11/PJ/2025 untuk e-Bupot/BPPU). Catatan audit 2026-09-05: referensi lama 'digantikan PP 60/2023' adalah regulasi fiktif.",
     "relevantArticles": "Pasal 2, 3, 5",
     "relatedRegulations": [
-      "pp-60-2023"
+      "pmk-141-2015"
     ],
     "referencingEntries": [
+      "pbb-perkebunan",
+      "pbb-kehutanan",
+      "pbb-pertambangan",
       "pph-23-jasa-lain-2pct",
       "pph-23-jasa-lain-4pct",
       "pph-23-jasa-katering-2pct"

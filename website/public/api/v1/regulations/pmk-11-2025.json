@@ -1,7 +1,7 @@
 {
   "api": "tarif-pajak-id",
   "version": "v1",
-  "generated": "2026-08-29T07:16:55.000Z",
+  "generated": "2026-09-05T23:07:01.000Z",
   "data": {
     "id": "pmk-11-2025",
     "number": "11",
@@ -20,7 +20,8 @@
       "uu-7-2021-hpp"
     ],
     "referencingEntries": [
-      "ppn-11pct-effective-2025"
+      "ppn-11pct-effective-2025",
+      "ppn-dpp-penghitungan"
     ]
   }
 }

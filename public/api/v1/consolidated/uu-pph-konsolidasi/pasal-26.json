@@ -1,7 +1,7 @@
 {
   "api": "tarif-pajak-id",
   "version": "v1",
-  "generated": "2026-08-29T07:16:55.000Z",
+  "generated": "2026-09-05T23:07:01.000Z",
   "data": {
     "number": "26",
     "bab": "VI",
@@ -38,7 +38,7 @@
         },
         "changeType": "amended",
         "effectiveDate": "2022-01-01",
-        "summary": "Perubahan PPh 22 via PP 60/2023"
+        "summary": "Diubah oleh UU 7/2021 (HPP): tarif PPh 22 ditetapkan dengan atau berdasarkan Peraturan Menteri Keuangan (penerapan kini PMK 51/PMK.010/2025). Catatan audit 2026-09-05: summary lama 'via PP 60/2023' merujuk regulasi fiktif"
       }
     ],
     "text": "(1) Atas penghasilan yang diterima atau diperoleh WP dari:\na. pembelian bahan-bahan untuk keperluan industri atau ekspor oleh badan pemerintah;\nb. pembelian bahan-bahan untuk keperluan industri atau ekspor oleh WP badan yang ditetapkan;\nc. penjualan hasil produksi dalam kegiatan usaha di bidang perminyakan, gas, dan geotermal;\nd. penjualan yang dilakukan di bursa;\ne. penjualan media domestik atau media luar negeri;\nf. penjualan kendaraan bermotor melalui distributer atau dealer;\ng. penjualan produsen kendaraan bermotor kepada distributor atau dealer;\nh. penjualan mobil oleh rental;\ni. pemindahan media teknologi informasi;\nj. penjualan alat tulis kantoran;\nk. penjualan makanan dan minuman restoran; atau\nl. penjualan barang dagangan yang ditetapkan oleh Dirjen Pajak,\ndipotong PPh oleh pihak yang wajib memotong.\n(2) Tarif PPh 22 sebagaimana dimaksud pada ayat (1) ditetapkan dengan Peraturan Pemerintah.",

@@ -1,10 +1,10 @@
 {
   "api": "tarif-pajak-id",
   "version": "v1",
-  "generated": "2026-08-29T07:16:55.000Z",
+  "generated": "2026-09-05T23:07:01.000Z",
   "data": {
     "id": "bphtb-perolehan-waris",
-    "category": "Pajak Daerah",
+    "category": "BPHTB",
     "taxType": "BPHTB",
     "transactionType": "Perolehan Hak melalui Waris / Hibah Wasiat",
     "description": "BPHTB atas perolehan hak melalui waris dan hibah wasiat. NPOPTKP lebih tinggi (sekurang-kurangnya Rp 300.000.000) plus fasilitas BPHTB yang terutang hanya sebesar 50% dari yang seharusnya terutang (Pasal 83 UU 1/2022).",
@@ -24,7 +24,7 @@
       {
         "regulation": "UU 1/2022 (HKPD)",
         "article": "Pasal 80, Pasal 83",
-        "sourceUrl": "https://peraturan.bpk.go.id/Details/186730/uu-no-1-tahun-2022"
+        "sourceUrl": "https://peraturan.bpk.go.id/Details/195696/uu-no-1-tahun-2022"
       }
     ],
     "supersedes": [],

@@ -1,13 +1,13 @@
 {
   "api": "tarif-pajak-id",
   "version": "v1",
-  "generated": "2026-08-29T07:16:55.000Z",
+  "generated": "2026-09-05T23:07:01.000Z",
   "data": {
     "id": "pph-23-jasa-lain-2pct",
     "category": "PPh",
     "taxType": "PPh 23",
     "transactionType": "Imbalan Jasa Lain (BerNPWP)",
-    "description": "Pemotongan PPh 23 sebesar 2% atas imbalan sehubungan dengan jasa lain yang dipotong oleh badan pemerintah, SP badan dalam negeri, penyelenggara kegiatan, BUT, atau perwakilan perusahaan luar negeri lainnya. Mencakup 36 jenis jasa sebagaimana diatur dalam PMK 141/PMK.03/2015 Pasal 1 ayat (6) huruf a sampai bj.",
+    "description": "Pemotongan PPh 23 sebesar 2% atas imbalan sehubungan dengan jasa lain yang dipotong oleh badan pemerintah, SP badan dalam negeri, penyelenggara kegiatan, BUT, atau perwakilan perusahaan luar negeri lainnya. Mencakup 62 jenis jasa sebagaimana diatur dalam PMK 141/PMK.03/2015 Pasal 1 ayat (6) huruf a sampai bj.",
     "rate": {
       "type": "percentage",
       "value": 2

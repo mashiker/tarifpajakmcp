@@ -1,0 +1,75 @@
+{
+  "api": "tarif-pajak-id",
+  "version": "v1",
+  "generated": "2026-09-05T23:07:01.000Z",
+  "data": {
+    "id": "pph-umkm-0pct-500jt",
+    "category": "PPh",
+    "taxType": "PPh UMKM",
+    "transactionType": "Penghasilan Usaha WP OP (Omzet s.d. Rp 500 juta/tahun) - PPh Final 0%",
+    "description": "Fasilitas PPh final 0% atas penghasilan dari usaha WP Orang Pribadi dengan peredaran bruto sampai Rp 500 juta dalam tahun pajak (PP 55/2022 Pasal 2, dilanjutkan untuk WP OP dalam PP 20/2026). Fasilitas material bagi UMKM kecil: usaha dengan omzet s.d. Rp 500 juta/tahun tidak terutang PPh final.",
+    "rate": {
+      "type": "percentage",
+      "value": 0
+    },
+    "taxBase": "Peredaran bruto (omzet) bulanan",
+    "payer": "WP Orang Pribadi pelaku UMKM dengan omzet s.d. Rp 500 juta/tahun",
+    "recipient": "Negara",
+    "withholder": null,
+    "effectiveFrom": "2022-01-01",
+    "effectiveTo": null,
+    "status": "berlaku",
+    "legalBasis": [
+      {
+        "regulation": "PP 55/2022",
+        "article": "Pasal 2",
+        "sourceUrl": "https://peraturan.bpk.go.id/Details/196497/pp-no-55-tahun-2022"
+      },
+      {
+        "regulation": "PP 20/2026",
+        "article": "Pasal 1-3",
+        "sourceUrl": "https://peraturan.bpk.go.id/Details/349415/pp-no-20-tahun-2026"
+      },
+      {
+        "regulation": "UU 7/2021 (HPP)",
+        "article": "Pasal 4 ayat (2)",
+        "sourceUrl": "https://peraturan.bpk.go.id/Details/185162/uu-no-7-tahun-2021"
+      }
+    ],
+    "supersedes": [],
+    "supersededBy": [],
+    "notes": "Struktur fasilitas UMKM dua lapis: (1) omzet s.d. Rp 500 juta/tahun -> PPh final 0%; (2) omzet di atas Rp 500 juta s.d. Rp 4,8 miliar/tahun -> PPh final 0,5% (lihat entri pph-umkm-05pct-op-pp20-2026). PP 20/2026 melanjutkan fasilitas ini untuk WP Orang Pribadi. Kode objek pajak BPPU untuk transaksi penjualan/jasa WP OP dengan omzet s.d. Rp 500 juta: 28-423-03 dengan tarif 0%.",
+    "tags": [
+      "pph-umkm",
+      "final",
+      "0-persen",
+      "pp-55-2022",
+      "pp-20-2026",
+      "orang-pribadi",
+      "berlaku"
+    ],
+    "lastVerified": "2026-09-05",
+    "bppuKode": [
+      {
+        "kode": "28-423-03",
+        "nama": "Pemotongan atau Pemungutan PPh atas transaksi penjualan barang atau penyerahan jasa yang dilakukan oleh Wajib Pajak orang pribadi yang memiliki peredaran bruto tertentu sesuai dengan PP 55 Tahun 2022 dengan peredaran usaha s.d Rp500.000.000,00.",
+        "tarif": 0
+      }
+    ],
+    "examples": [
+      {
+        "scenario": "WP OP pedagang, omzet setahun Rp 450.000.000",
+        "calculation": "Omzet s.d. Rp 500 juta/tahun -> PPh final 0%",
+        "result": "PPh Final = Rp 0"
+      }
+    ],
+    "relatedEntries": {
+      "sameCategory": [
+        "pph-umkm-05pct-2023",
+        "pph-umkm-05pct-op-pp20-2026",
+        "pph-umkm-05pct-2018",
+        "pph-umkm-1pct-pp46"
+      ]
+    }
+  }
+}

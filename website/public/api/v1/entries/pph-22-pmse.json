@@ -1,7 +1,7 @@
 {
   "api": "tarif-pajak-id",
   "version": "v1",
-  "generated": "2026-08-29T07:16:55.000Z",
+  "generated": "2026-09-05T23:07:01.000Z",
   "data": {
     "id": "pph-22-pmse",
     "category": "PPh",
@@ -20,10 +20,6 @@
     "effectiveTo": null,
     "status": "berlaku",
     "legalBasis": [
-      {
-        "regulation": "PP 60/2023",
-        "article": "Pasal 4 ayat (2)"
-      },
       {
         "regulation": "UU 7/2021 (HPP)",
         "article": "Pasal 22",

@@ -1,7 +1,7 @@
 {
   "api": "tarif-pajak-id",
   "version": "v1",
-  "generated": "2026-08-29T07:16:55.000Z",
+  "generated": "2026-09-05T23:07:01.000Z",
   "data": {
     "category": "PPh",
     "taxType": "PPh 26",
@@ -51,7 +51,7 @@
       {
         "id": "pph-26-but",
         "transactionType": "Penghasilan BUT (Bentuk Usaha Tetap)",
-        "rate": "Progresif",
+        "rate": "22%",
         "status": "berlaku",
         "effectiveFrom": "2022-01-01",
         "effectiveTo": null

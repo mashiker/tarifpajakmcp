@@ -2,10 +2,10 @@
   "api": "tarif-pajak-id",
   "version": "v2",
   "release": {
-    "generatedAt": "2026-08-29T07:16:55.000Z",
-    "sourceDateEpoch": 1787987815,
-    "sourceHash": "ca945dce06e5a02561cb265033c18fa8c545dc8f88de43fb8de6a5f0b211bc4e",
-    "gitCommit": "ccb0caac060f017830bd03761da06a4fb1c71df6",
+    "generatedAt": "2026-09-05T23:07:01.000Z",
+    "sourceDateEpoch": 1788649621,
+    "sourceHash": "d562c4c7a8c0fb1733f87d94bcc230e1e39c22cf518eda17c81d2d454a1d3990",
+    "gitCommit": "54ebd65cb4a509c153027d9a77b30fe06240b8c4",
     "version": "0.1.0"
   },
   "data": {
@@ -125,7 +125,7 @@
       },
       {
         "id": "src-pmk-141-2015",
-        "name": "Peraturan Menteri Keuangan Nomor 141/PMK.03/2015 tentang Pemotongan Pajak Penghasilan Pasal 23 atas Sehubungan Tidak Jalanya Suatu Hubungan Pekerjaan, Jasa, atau Kegiatan Orang Pribadi (Daftar Jasa Lain dan Mekanika Jumlah Bruto)",
+        "name": "Peraturan Menteri Keuangan Nomor 141/PMK.03/2015 tentang Pemotongan Pajak Penghasilan Pasal 23 atas Pendapatan yang Diterima oleh Badan Usaha Penyedia Jasa Katering atau Tata Boga",
         "official": true,
         "role": "primary",
         "regulationId": "PMK/141/PMK.03/2015",
@@ -185,7 +185,7 @@
         "official": true,
         "role": "primary",
         "regulationId": "PP/20/2026",
-        "url": "https://peraturan.bpk.go.id/Details/330015/pp-no-20-tahun-2026"
+        "url": "https://peraturan.go.id/id/pp-no-20-tahun-2026"
       },
       {
         "id": "src-pp-23-2018",
@@ -205,11 +205,11 @@
       },
       {
         "id": "src-pp-34-2017",
-        "name": "Peraturan Pemerintah Nomor 34 Tahun 2017 tentang Pajak Penghasilan atas Penghasilan dari Persewaan Tanah dan/atau Bangunan dan/atau Jasa Konstruksi serta Pajak Penghasilan Final atas Penghasilan dari Transfer Hak atas Tanah dan/atau Bangunan",
+        "name": "Peraturan Pemerintah Nomor 34 Tahun 2017 tentang Pajak Penghasilan atas Penghasilan dari Persewaan Tanah dan/atau Bangunan",
         "official": true,
         "role": "primary",
         "regulationId": "PP/34/2017",
-        "url": "https://peraturan.bpk.go.id/Details/48328/pp-no-34-tahun-2017"
+        "url": "https://peraturan.bpk.go.id/Details/64693/pp-no-34-tahun-2017"
       },
       {
         "id": "src-pp-46-2013",
@@ -229,19 +229,19 @@
       },
       {
         "id": "src-pp-55-2022-badan",
-        "name": "Peraturan Pemerintah Nomor 55 Tahun 2022 tentang Ketentuan Khusus Pajak Penghasilan atas Penghasilan Wajib Pajak Badan dalam Rangka Investasi (syarat perusahaan listed Pasal 64-65; mengatur pengurangan tarif badan listed)",
+        "name": "Peraturan Pemerintah Nomor 55 Tahun 2022 tentang Penyesuaian Pengaturan di Bidang Pajak Penghasilan (mengatur pengurangan tarif PPh badan listed; syarat Pasal 64-65)",
         "official": true,
         "role": "primary",
         "regulationId": "PP/55/2022",
-        "url": "https://peraturan.bpk.go.id/Details/201266/pp-no-55-tahun-2022"
+        "url": "https://peraturan.bpk.go.id/Details/233488/pp-no-55-tahun-2022"
       },
       {
         "id": "src-pp-55-2022-umkm",
-        "name": "Peraturan Pemerintah Nomor 55 Tahun 2022 tentang Ketentuan Khusus Pajak Penghasilan bagi Wajib Pajak yang Memiliki Peredaran Bruto Tertentu (PPh Final UMKM 0,5%, penerus PP 23/2018)",
+        "name": "Peraturan Pemerintah Nomor 55 Tahun 2022 tentang Penyesuaian Pengaturan di Bidang Pajak Penghasilan (mengatur PPh Final UMKM 0,5%, penerus PP 23/2018)",
         "official": true,
         "role": "primary",
         "regulationId": "PP/55/2022",
-        "url": "https://peraturan.bpk.go.id/Details/201266/pp-no-55-tahun-2022"
+        "url": "https://peraturan.bpk.go.id/Details/233488/pp-no-55-tahun-2022"
       },
       {
         "id": "src-pp-58-2023",
@@ -261,7 +261,7 @@
       },
       {
         "id": "src-uu-15-pph",
-        "name": "Undang-Undang Nomor 36 Tahun 2008 (UU PPh konsolidasi 2008) Pasal 15 — Perhitungan Penghasilan Neto Khusus",
+        "name": "Undang-Undang Nomor 36 Tahun 2008 tentang Perubahan Keempat atas UU Nomor 7 Tahun 1983 tentang Pajak Penghasilan — Pasal 15 (penghasilan neto khusus)",
         "official": true,
         "role": "primary",
         "regulationId": "UU/36/2008",

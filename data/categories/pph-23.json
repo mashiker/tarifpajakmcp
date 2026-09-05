@@ -5,7 +5,7 @@
   "serviceTypes": {
     "source": "PMK 141/PMK.03/2015",
     "sourceUrl": "https://pasal.id/peraturan/permen/permenkeu-no-141-pmk-03-2015-tahun-2015",
-    "totalCategories": 36,
+    "totalCategories": 62,
     "services": [
       {
         "code": "a",
@@ -275,7 +275,7 @@
       "category": "PPh",
       "taxType": "PPh 23",
       "transactionType": "Imbalan Jasa Lain (BerNPWP)",
-      "description": "Pemotongan PPh 23 sebesar 2% atas imbalan sehubungan dengan jasa lain yang dipotong oleh badan pemerintah, SP badan dalam negeri, penyelenggara kegiatan, BUT, atau perwakilan perusahaan luar negeri lainnya. Mencakup 36 jenis jasa sebagaimana diatur dalam PMK 141/PMK.03/2015 Pasal 1 ayat (6) huruf a sampai bj.",
+      "description": "Pemotongan PPh 23 sebesar 2% atas imbalan sehubungan dengan jasa lain yang dipotong oleh badan pemerintah, SP badan dalam negeri, penyelenggara kegiatan, BUT, atau perwakilan perusahaan luar negeri lainnya. Mencakup 62 jenis jasa sebagaimana diatur dalam PMK 141/PMK.03/2015 Pasal 1 ayat (6) huruf a sampai bj.",
       "rate": {
         "type": "percentage",
         "value": 2
@@ -718,7 +718,7 @@
         "pph-23-jasa-2001"
       ],
       "supersededBy": [],
-      "notes": "Tarif 4% = 2% × 2 (pengali 100% lebih tinggi karena tidak berNPWP).",
+      "notes": "Tarif 4% = 2% × 2 (pengali 100% lebih tinggi karena tidak berNPWP). Catatan: daftar kode objek pajak BPPU pada entri ini adalah kode standar dengan tarif dasar 2% (identik dengan entri berNPWP); pengali 2 (menjadi 4%) diberlakukan pada saat pemotongan untuk penerima tanpa NPWP.",
       "tags": [
         "pph-23",
         "jasa-lain",
@@ -1275,7 +1275,7 @@
       "supersededBy": [
         "pph-23-jasa-2001"
       ],
-      "notes": "UU 7/1983 Pasal 23 ayat (1) huruf c: imbalan jasa 15%, sewa 10%. Jasa katering/tata boga belum dibedakan dari jasa lainnya — tarif sama 15%. Belum ada DPP khusus katering (DPP = jumlah bruto). Perlakuan khusus katering baru diatur secara eksplisit oleh PMK 141/2015.",
+      "notes": "UU 7/1983 Pasal 23 ayat (1) huruf c: imbalan jasa 15%, sewa 10%. Jasa katering/tata boga belum dibedakan dari jasa lainnya — tarif sama 15%. Belum ada DPP khusus katering (DPP = jumlah bruto). Perlakuan khusus katering baru diatur secara eksplisit oleh PMK 141/2015. Catatan kehati-hatian: klaim historis tarif sewa 10% pada era UU 7/1983 merupakan interpretasi umum (sewa tanah/bangunan 10% umumnya via Pasal 4(2)); verifikasi ke naskah asli UU 7/1983 dianjurkan untuk keperluan akademis.",
       "examples": [
         {
           "scenario": "Jasa konsultasi Rp 50.000.000 tahun 1995",

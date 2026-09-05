@@ -1,7 +1,7 @@
 {
   "api": "tarif-pajak-id",
   "version": "v1",
-  "generated": "2026-08-29T07:16:55.000Z",
+  "generated": "2026-09-05T23:07:01.000Z",
   "data": {
     "id": "pph-22-impor-barang-tertentu",
     "category": "PPh",
@@ -21,11 +21,6 @@
     "status": "berlaku",
     "legalBasis": [
       {
-        "regulation": "PP 60/2023",
-        "article": "Pasal 2",
-        "sourceUrl": "https://peraturan.go.id/id/pp-no-60-tahun-2023"
-      },
-      {
         "regulation": "PMK 51/2025",
         "article": "Pasal 3 (Lampiran daftar barang impor tertentu)",
         "sourceUrl": "https://jdih.kemenkeu.go.id/dok/pmk-51-tahun-2025"
@@ -38,7 +33,7 @@
     ],
     "supersedes": [],
     "supersededBy": [],
-    "notes": "Band 10% berlaku untuk barang dalam daftar PMK terlepas dari jenis API. Historis daftar: PMK 132/PMK.010/2015 → PMK 34/PMK.010/2017 → PMK 110/PMK.010/2018 → PMK 41/PMK.010/2022 (berlaku 1 April 2022, menaikkan banyak barang konsumsi dari 7,5% ke 10%) → PMK 41/2022 dicabut per 1 Januari 2025 via PMK 81/2024 → kini PMK 51/2025 (2025). Kedelai, gandum, dan tepung terigu oleh importir ber-API dikenai 0,5%.",
+    "notes": "Band 10% berlaku untuk barang dalam daftar PMK terlepas dari jenis API. Historis daftar: PMK 132/PMK.010/2015 → PMK 34/PMK.010/2017 → PMK 110/PMK.010/2018 → PMK 41/PMK.010/2022 (berlaku 1 April 2022, menaikkan banyak barang konsumsi dari 7,5% ke 10%) → dicabut dan diganti PMK 51/2025 (efektif 2025). Kedelai, gandum, dan tepung terigu oleh importir ber-API dikenai 0,5%.",
     "tags": [
       "pph-22",
       "impor",

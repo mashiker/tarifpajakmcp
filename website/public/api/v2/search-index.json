@@ -1288,37 +1288,57 @@
       "yang"
     ],
     "rule-pph-21-ter-daily": [
+      "000",
       "01",
+      "05",
+      "09",
+      "10",
+      "168",
       "17",
       "2023",
       "2024",
+      "2026",
       "21",
+      "360",
+      "50",
+      "500",
       "58",
       "atas",
       "atau",
-      "belum",
+      "audit",
       "berlaku",
+      "bruto",
+      "categories",
       "daily",
       "dan",
+      "dari",
       "dengan",
-      "ditranskripsi",
-      "diverifikasi",
+      "dipertahankan",
+      "direvisi",
+      "dokumen",
+      "dpp",
+      "drift",
       "efektif",
+      "entri",
       "final",
       "harian",
       "jasa",
+      "jo",
+      "json",
       "kegiatan",
       "kelas",
       "kerja",
+      "lalu",
+      "lama",
       "lampiran",
-      "lapisan",
-      "lengkap",
       "lepas",
       "mencakup",
       "menurut",
       "orang",
+      "pada",
       "pajak",
       "pasal",
+      "pasca",
       "pegawai",
       "pekerjaan",
       "pemotongan",
@@ -1326,22 +1346,31 @@
       "penghasilan",
       "penuh",
       "periode",
+      "pmk",
       "pp",
       "pph",
       "pribadi",
+      "primer",
       "ptkp",
       "rata",
+      "rp2",
+      "rp450",
       "rule",
       "sampai",
       "secondary",
+      "sehari",
       "sehubungan",
-      "tabel",
+      "selaras",
+      "skema",
+      "substansi",
       "tahunan",
+      "tanpa",
       "tarif",
       "tenaga",
       "ter",
       "tetap",
       "tidak",
+      "transkripsi",
       "untuk",
       "uu",
       "verify"
@@ -7205,9 +7234,10 @@
     ]
   },
   "entryCount": 67,
-  "generated": "2026-08-29T07:16:55.000Z",
+  "generated": "2026-09-05T23:07:01.000Z",
   "keywords": {
     "10": [
+      "rule-pph-21-ter-daily",
       "rule-pph-21-ter-monthly-a",
       "rule-pph-23-jasa-konsultan-with-npwp",
       "rule-pph-23-jasa-konsultan-without-npwp",
@@ -7588,6 +7618,7 @@
     ],
     "50": [
       "rule-pph-21-recipient-nonemployee-norma",
+      "rule-pph-21-ter-daily",
       "rule-pph-badan-article31e",
       "rule-pph-badan-base-22pct-hpp",
       "rule-pph-badan-base-22pct-uu2-2020",
@@ -7821,7 +7852,8 @@
     ],
     "168": [
       "rule-pph-21-final-period",
-      "rule-pph-21-recipient-pension-lumpsum"
+      "rule-pph-21-recipient-pension-lumpsum",
+      "rule-pph-21-ter-daily"
     ],
     "183": [
       "rule-pph-badan-article31e",
@@ -7855,11 +7887,17 @@
       "rule-pph-badan-listed-19pct-uu2-2020",
       "rule-pph-badan-listed-20pct-pre2020"
     ],
+    "360": [
+      "rule-pph-21-ter-daily"
+    ],
     "400": [
       "rule-pph-21-ter-monthly-a"
     ],
     "403": [
       "rule-pph-23-scope-rent-land-building"
+    ],
+    "500": [
+      "rule-pph-21-ter-daily"
     ],
     "600": [
       "rule-pph-21-ter-monthly-c"
@@ -8164,6 +8202,7 @@
       "rule-ppn-luxury-retail-jan-2025"
     ],
     "2026": [
+      "rule-pph-21-ter-daily",
       "rule-pph-final-construction-besar-kualifikasi",
       "rule-pph-final-construction-kecil-kualifikasi",
       "rule-pph-final-rent-land-building",
@@ -8230,6 +8269,7 @@
     "000": [
       "rule-pph-21-article17-annual-hpp",
       "rule-pph-21-recipient-pension-lumpsum",
+      "rule-pph-21-ter-daily",
       "rule-pph-21-ter-monthly-a",
       "rule-pph-21-ter-monthly-b",
       "rule-pph-21-ter-monthly-c",
@@ -8313,6 +8353,7 @@
       "rule-ppn-domestic-supply-2025-nonluxury-dpp-factor"
     ],
     "05": [
+      "rule-pph-21-ter-daily",
       "rule-pph-badan-listed-19pct-uu2-2020",
       "rule-pph-badan-listed-20pct-pre2020"
     ],
@@ -8322,6 +8363,9 @@
       "rule-ppn-foreign-utilization-2025",
       "rule-ppn-import-2025-luxury",
       "rule-ppn-import-2025-nonluxury"
+    ],
+    "09": [
+      "rule-pph-21-ter-daily"
     ],
     "0pct": [
       "rule-ppn-export-0pct"
@@ -8826,6 +8870,9 @@
       "rule-pph-final-umkm-pp46",
       "rule-pph-final-umkm-pp55"
     ],
+    "audit": [
+      "rule-pph-21-ter-daily"
+    ],
     "authoritative": [
       "rule-pph-21-nonresident-treaty"
     ],
@@ -9010,7 +9057,6 @@
     ],
     "belum": [
       "rule-pph-21-ptkp-2016-current",
-      "rule-pph-21-ter-daily",
       "rule-pph-23-jasa-konsultan-without-npwp",
       "rule-pph-23-jasa-teknik-without-npwp"
     ],
@@ -9303,6 +9349,7 @@
       "rule-pph-21-recipient-activity-participant",
       "rule-pph-21-recipient-commissioner",
       "rule-pph-21-recipient-nonemployee-norma",
+      "rule-pph-21-ter-daily",
       "rule-pph-21-ter-monthly-a",
       "rule-pph-21-ter-monthly-b",
       "rule-pph-21-ter-monthly-c",
@@ -9485,6 +9532,9 @@
       "rule-pph-badan-listed-19pct-hpp",
       "rule-pph-badan-listed-19pct-uu2-2020",
       "rule-pph-badan-listed-20pct-pre2020"
+    ],
+    "categories": [
+      "rule-pph-21-ter-daily"
     ],
     "category": [
       "rule-pph-21-ter-monthly-a",
@@ -9690,6 +9740,7 @@
       "rule-pph-21-nonresident-treaty",
       "rule-pph-21-pre2024-permanent-regime",
       "rule-pph-21-recipient-nonemployee-norma",
+      "rule-pph-21-ter-daily",
       "rule-pph-21-ter-monthly-a",
       "rule-pph-21-ter-monthly-b",
       "rule-pph-21-ter-monthly-c",
@@ -10109,6 +10160,9 @@
     "diperlakukan": [
       "rule-pph-21-shu-koperasi-final0"
     ],
+    "dipertahankan": [
+      "rule-pph-21-ter-daily"
+    ],
     "dipisahkan": [
       "rule-pph-15-special",
       "rule-pph-final-construction-besar-kualifikasi",
@@ -10139,6 +10193,9 @@
       "rule-pph-21-ter-monthly-a",
       "rule-pph-21-ter-monthly-b",
       "rule-pph-21-ter-monthly-c"
+    ],
+    "direvisi": [
+      "rule-pph-21-ter-daily"
     ],
     "dirinci": [
       "rule-pph-21-shu-koperasi-final0"
@@ -10182,9 +10239,6 @@
       "rule-pph-21-ter-monthly-b",
       "rule-pph-21-ter-monthly-c"
     ],
-    "ditranskripsi": [
-      "rule-pph-21-ter-daily"
-    ],
     "ditunda": [
       "rule-pph-badan-article31e",
       "rule-pph-badan-base-22pct-hpp",
@@ -10208,7 +10262,6 @@
       "rule-ppn-domestic-supply-10pct-pre-hpp"
     ],
     "diverifikasi": [
-      "rule-pph-21-ter-daily",
       "rule-pph-badan-ikn"
     ],
     "dividen": [
@@ -10220,6 +10273,9 @@
     "dokter": [
       "rule-pph-21-recipient-nonemployee-norma"
     ],
+    "dokumen": [
+      "rule-pph-21-ter-daily"
+    ],
     "domestic": [
       "rule-ppn-domestic-supply-10pct-pre-hpp",
       "rule-ppn-domestic-supply-11pct",
@@ -10228,6 +10284,7 @@
       "rule-ppn-domestic-supply-2025-nonluxury-dpp-factor"
     ],
     "dpp": [
+      "rule-pph-21-ter-daily",
       "rule-ppn-domestic-supply-10pct-pre-hpp",
       "rule-ppn-domestic-supply-11pct",
       "rule-ppn-domestic-supply-2025-luxury",
@@ -10241,6 +10298,9 @@
       "rule-ppn-luxury-retail-dpp-11-12-jan-2025",
       "rule-ppn-luxury-retail-feb-2025",
       "rule-ppn-luxury-retail-jan-2025"
+    ],
+    "drift": [
+      "rule-pph-21-ter-daily"
     ],
     "dsb": [
       "rule-pph-15-special"
@@ -10380,6 +10440,9 @@
     "entitas": [
       "rule-pph-final-umkm-pp23",
       "rule-pph-final-umkm-pp55"
+    ],
+    "entri": [
+      "rule-pph-21-ter-daily"
     ],
     "era": [
       "rule-pph-21-recipient-pension-lumpsum"
@@ -11103,6 +11166,7 @@
       "rule-ppn-luxury-retail-jan-2025"
     ],
     "jo": [
+      "rule-pph-21-ter-daily",
       "rule-pph-badan-article31e",
       "rule-pph-badan-base-22pct-hpp",
       "rule-pph-badan-base-22pct-uu2-2020",
@@ -11111,6 +11175,9 @@
       "rule-pph-badan-listed-19pct-hpp",
       "rule-pph-badan-listed-19pct-uu2-2020",
       "rule-pph-badan-listed-20pct-pre2020"
+    ],
+    "json": [
+      "rule-pph-21-ter-daily"
     ],
     "juga": [
       "rule-pph-badan-base-22pct-uu2-2020",
@@ -11762,9 +11829,13 @@
       "rule-ppn-luxury-retail-jan-2025"
     ],
     "lalu": [
+      "rule-pph-21-ter-daily",
       "rule-pph-badan-base-22pct-hpp",
       "rule-pph-badan-base-22pct-uu2-2020",
       "rule-pph-badan-base-25pct-pre2020"
+    ],
+    "lama": [
+      "rule-pph-21-ter-daily"
     ],
     "lampiran": [
       "rule-pph-21-ter-daily",
@@ -11794,7 +11865,6 @@
     "lapisan": [
       "rule-pph-21-article17-annual-hpp",
       "rule-pph-21-pre2024-permanent-regime",
-      "rule-pph-21-ter-daily",
       "rule-pph-21-ter-monthly-a",
       "rule-pph-21-ter-monthly-b",
       "rule-pph-21-ter-monthly-c"
@@ -11816,8 +11886,7 @@
       "rule-pph-23-jasa-teknik-without-npwp"
     ],
     "lengkap": [
-      "rule-pph-21-natura-summary",
-      "rule-pph-21-ter-daily"
+      "rule-pph-21-natura-summary"
     ],
     "lepas": [
       "rule-pph-21-ter-daily"
@@ -12810,6 +12879,7 @@
       "rule-pph-21-ptkp-2013-2014",
       "rule-pph-21-ptkp-2015",
       "rule-pph-21-ptkp-2016-current",
+      "rule-pph-21-ter-daily",
       "rule-pph-23-jasa-pmk141-lain-without-npwp",
       "rule-pph-23-scope-rent-land-building",
       "rule-pph-badan-ikn",
@@ -12985,6 +13055,7 @@
       "rule-ppn-luxury-retail-jan-2025"
     ],
     "pasca": [
+      "rule-pph-21-ter-daily",
       "rule-pph-final-umkm-pp20-2026"
     ],
     "pegang": [
@@ -13746,6 +13817,7 @@
       "rule-pph-21-ptkp-2015",
       "rule-pph-21-ptkp-2016-current",
       "rule-pph-21-recipient-pension-lumpsum",
+      "rule-pph-21-ter-daily",
       "rule-pph-23-jasa-konsultan-with-npwp",
       "rule-pph-23-jasa-konsultan-without-npwp",
       "rule-pph-23-jasa-manajemen-with-npwp",
@@ -14019,6 +14091,7 @@
       "rule-pph-21-natura-summary",
       "rule-pph-21-pre2024-permanent-regime",
       "rule-pph-21-recipient-pension-lumpsum",
+      "rule-pph-21-ter-daily",
       "rule-pph-21-ter-monthly-a",
       "rule-pph-21-ter-monthly-b",
       "rule-pph-21-ter-monthly-c",
@@ -14283,6 +14356,9 @@
       "rule-pph-final-construction-kecil-kualifikasi",
       "rule-pph-final-rent-land-building"
     ],
+    "rp2": [
+      "rule-pph-21-ter-daily"
+    ],
     "rp24": [
       "rule-pph-21-ptkp-2013-2014",
       "rule-pph-21-ptkp-2015",
@@ -14312,6 +14388,9 @@
       "rule-pph-final-umkm-pp23",
       "rule-pph-final-umkm-pp46",
       "rule-pph-final-umkm-pp55"
+    ],
+    "rp450": [
+      "rule-pph-21-ter-daily"
     ],
     "rp50": [
       "rule-pph-badan-article31e",
@@ -14635,6 +14714,9 @@
       "rule-pph-final-transfer-permukiman",
       "rule-pph-final-transfer-sederhana"
     ],
+    "sehari": [
+      "rule-pph-21-ter-daily"
+    ],
     "sehingga": [
       "rule-pph-21-natura-summary",
       "rule-ppn-domestic-supply-10pct-pre-hpp",
@@ -14780,6 +14862,9 @@
     "selama": [
       "rule-pph-23-jasa-konsultan-without-npwp"
     ],
+    "selaras": [
+      "rule-pph-21-ter-daily"
+    ],
     "seluruh": [
       "rule-pph-15-special",
       "rule-pph-21-pre2024-permanent-regime",
@@ -14910,6 +14995,7 @@
       "rule-pph-badan-article31e"
     ],
     "skema": [
+      "rule-pph-21-ter-daily",
       "rule-ppn-domestic-supply-10pct-pre-hpp",
       "rule-ppn-domestic-supply-11pct",
       "rule-ppn-domestic-supply-2025-luxury",
@@ -14968,6 +15054,9 @@
     "suara": [
       "rule-pph-23-jasa-pmk141-lain-with-npwp",
       "rule-pph-23-jasa-pmk141-lain-without-npwp"
+    ],
+    "substansi": [
+      "rule-pph-21-ter-daily"
     ],
     "sudah": [
       "rule-pph-21-final-period",
@@ -15038,9 +15127,6 @@
       "rule-illustrative-flat-new",
       "rule-illustrative-flat-old",
       "rule-illustrative-progressive"
-    ],
-    "tabel": [
-      "rule-pph-21-ter-daily"
     ],
     "tahun": [
       "rule-pph-21-article17-annual-hpp",
@@ -15142,6 +15228,7 @@
     "tanpa": [
       "rule-pph-21-natura-summary",
       "rule-pph-21-recipient-activity-participant",
+      "rule-pph-21-ter-daily",
       "rule-pph-23-jasa-konsultan-with-npwp",
       "rule-pph-23-jasa-konsultan-without-npwp",
       "rule-pph-23-jasa-manajemen-with-npwp",
@@ -15631,6 +15718,9 @@
       "rule-ppn-luxury-retail-dpp-11-12-jan-2025",
       "rule-ppn-luxury-retail-feb-2025",
       "rule-ppn-luxury-retail-jan-2025"
+    ],
+    "transkripsi": [
+      "rule-pph-21-ter-daily"
     ],
     "treaty": [
       "rule-pph-21-nonresident-default",

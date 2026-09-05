@@ -1,7 +1,7 @@
 {
   "api": "tarif-pajak-id",
   "version": "v1",
-  "generated": "2026-08-29T07:16:55.000Z",
+  "generated": "2026-09-05T23:07:01.000Z",
   "data": {
     "category": "Pajak Daerah",
     "taxType": "Pajak Daerah",
@@ -10,8 +10,8 @@
     "entries": [
       {
         "id": "pajak-daerah-hotel",
-        "transactionType": "Pajak Hotel",
-        "rate": "10%",
+        "transactionType": "PBJT Makanan/Minuman yang Disajikan di Hotel (eks Pajak Hotel)",
+        "rate": "0.5%–10%",
         "status": "berlaku",
         "effectiveFrom": "2022-01-01",
         "effectiveTo": null
@@ -27,7 +27,7 @@
       {
         "id": "pajak-daerah-hiburan",
         "transactionType": "Pajak Hiburan",
-        "rate": "0%–10%",
+        "rate": "0.5%–10%",
         "status": "berlaku",
         "effectiveFrom": "2022-01-01",
         "effectiveTo": null
@@ -35,7 +35,7 @@
       {
         "id": "pajak-daerah-reklame",
         "transactionType": "Pajak Reklame",
-        "rate": "5%–25%",
+        "rate": "25%",
         "status": "berlaku",
         "effectiveFrom": "2022-01-01",
         "effectiveTo": null
@@ -58,8 +58,8 @@
       },
       {
         "id": "pajak-daerah-parkir",
-        "transactionType": "Pajak Parkir",
-        "rate": "5%–20%",
+        "transactionType": "PBJT Jasa Parkir (eks Pajak Parkir)",
+        "rate": "10%",
         "status": "berlaku",
         "effectiveFrom": "2022-01-01",
         "effectiveTo": null
@@ -67,7 +67,7 @@
       {
         "id": "pajak-daerah-air-tanah",
         "transactionType": "Pajak Air Tanah/Permukaan",
-        "rate": "5%–20%",
+        "rate": "20%",
         "status": "berlaku",
         "effectiveFrom": "2022-01-01",
         "effectiveTo": null

@@ -1,7 +1,7 @@
 {
   "api": "tarif-pajak-id",
   "version": "v1",
-  "generated": "2026-08-29T07:16:55.000Z",
+  "generated": "2026-09-05T23:07:01.000Z",
   "data": {
     "id": "pph-22-pembelian-barang-2024",
     "category": "PPh",
@@ -21,9 +21,14 @@
     "status": "berlaku",
     "legalBasis": [
       {
-        "regulation": "PP 60/2023",
-        "article": "Pasal 3",
-        "sourceUrl": "https://peraturan.go.id/id/pp-no-60-tahun-2023"
+        "regulation": "UU 7/2021 (HPP)",
+        "article": "Pasal 22",
+        "sourceUrl": "https://peraturan.bpk.go.id/Details/185162/uu-no-7-tahun-2021"
+      },
+      {
+        "regulation": "PMK 51/2025",
+        "article": "Pemungutan atas pembelian barang/bahan untuk kegiatan usaha (daftar PMK)",
+        "sourceUrl": "https://jdih.kemenkeu.go.id/dok/pmk-51-tahun-2025"
       }
     ],
     "supersedes": [],

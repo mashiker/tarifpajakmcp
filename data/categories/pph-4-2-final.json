@@ -34,7 +34,7 @@
       ],
       "supersedes": [],
       "supersededBy": [],
-      "notes": "Bunga tabungan dan deposito bank umum dan BPR dikenakan PPh final 20%. Bebas pajak untuk bunga simpanan di bank perwakilan negara P3B.",
+      "notes": "Bunga tabungan dan deposito bank umum dan BPR dikenakan PPh final 20%. Bebas pajak untuk bunga simpanan di bank perwakilan negara P3B. Catatan: kode 28-404-02 s.d. 28-404-08 (bunga deposito bersumber DHE, tarif 0-10%) merupakan skema insentif DHE (PMK 78/PMK.010/2010) yang sudah tidak berlaku — HISTORIS.",
       "tags": [
         "pph-final",
         "bunga",
@@ -172,22 +172,12 @@
         "bangunan",
         "berlaku"
       ],
-      "lastVerified": "2026-05-26",
+      "lastVerified": "2026-09-05",
       "bppuKode": [
         {
-          "kode": "28-402-01",
-          "nama": "Pengalihan Hak atas Tanah dan/atau Bangunan",
-          "tarif": 2.5
-        },
-        {
-          "kode": "28-402-02",
-          "nama": "Pengalihan Rumah Sederhana dan Rumah Susun Sederhana yang Dilakukan oleh WP yang Usaha Pokoknya Mengalihkan Hak atas Tanah dan/atau Bangunan",
-          "tarif": 1.0
-        },
-        {
-          "kode": "28-402-03",
-          "nama": "Pengalihan Hak atas Tanah dan/atau Bangunan kepada Pemerintah, BUMN yang Mendapat Penugasan Khusus dari Pemerintah, atau BUMD yang Mendapat Penugasan Khusus dari Kepala Daerah, sesuai UU mengenai Pengadaan Tanah bagi Pembangunan untuk Kepentingan Umum",
-          "tarif": 0.0
+          "kode": "28-403-02",
+          "nama": "Persewaan Tanah dan/atau Bangunan",
+          "tarif": 10.0
         }
       ],
       "examples": [
@@ -343,7 +333,7 @@
       ],
       "supersedes": [],
       "supersededBy": [],
-      "notes": "Struktur 7 tarif final konstruksi diatur PP 9/2022 (perubahan kedua atas PP 51/2008), pelaksana UU 7/2021 Pasal 40; berlaku sejak masa pajak April 2022. Sektor jasa konstruksinya sendiri (kualifikasi usaha, sertifikat) diatur PP 22/2020 jo. PP 14/2021. Kode objek pajak BPPU aktif 7 kode: 28-409-22 s.d. 28-409-28 dengan tarif 1,75% (kualifikasi kecil/perseorangan bersertifikat), 2,65% (selain kecil bersertifikat dan konstruksi terintegrasi bersertifikat), 3,5% (konsultansi bersertifikat), 4% (tanpa sertifikat badan usaha), dan 6% (konsultansi tanpa sertifikat). Kode lama era PP 51/2008 jo. PP 40/2009 (28-409-08 s.d. 28-409-14: perencanaan 4%/6%, pelaksanaan 2%/3%/4%, pengawasan 4%/6%) HISTORIS dan tidak dipakai lagi.",
+      "notes": "Struktur 7 kode objek pajak final konstruksi dengan 5 nilai tarif (1,75%, 2,65%, 3,5%, 4%, 6%) diatur PP 9/2022 (perubahan kedua atas PP 51/2008), pelaksana UU 7/2021 Pasal 40; berlaku sejak masa pajak April 2022. Sektor jasa konstruksinya sendiri (kualifikasi usaha, sertifikat) diatur PP 22/2020 jo. PP 14/2021. Kode objek pajak BPPU aktif 7 kode: 28-409-22 s.d. 28-409-28 dengan tarif 1,75% (kualifikasi kecil/perseorangan bersertifikat), 2,65% (selain kecil bersertifikat dan konstruksi terintegrasi bersertifikat), 3,5% (konsultansi bersertifikat), 4% (tanpa sertifikat badan usaha), dan 6% (konsultansi tanpa sertifikat). Kode lama era PP 51/2008 jo. PP 40/2009 (28-409-08 s.d. 28-409-14: perencanaan 4%/6%, pelaksanaan 2%/3%/4%, pengawasan 4%/6%) HISTORIS dan tidak dipakai lagi.",
       "examples": [
         {
           "scenario": "Pekerjaan Konstruksi Rp 100.000.000 oleh penyedia jasa kualifikasi kecil bersertifikat",
@@ -419,10 +409,6 @@
           "regulation": "UU 7/2021 (HPP)",
           "article": "Pasal 4 ayat (2)",
           "sourceUrl": "https://peraturan.bpk.go.id/Details/185162/uu-no-7-tahun-2021"
-        },
-        {
-          "regulation": "PP 60/2023",
-          "article": "Pasal 2"
         }
       ],
       "supersedes": [],
@@ -616,10 +602,6 @@
           "regulation": "UU 7/2021 (HPP)",
           "article": "Pasal 4 ayat (2)",
           "sourceUrl": "https://peraturan.bpk.go.id/Details/185162/uu-no-7-tahun-2021"
-        },
-        {
-          "regulation": "PP 60/2023",
-          "article": "Pasal 3"
         }
       ],
       "supersedes": [],
@@ -794,16 +776,16 @@
     },
     {
       "id": "pph-15-penerbangan-domestik",
-      "category": "PPh",
+      "category": "PPh 15",
       "taxType": "PPh 15",
       "transactionType": "Penerbangan Dalam Negeri",
-      "description": "PPh deemed profit atas usaha penerbangan domestik.",
+      "description": "PPh Pasal 15 atas usaha penerbangan domestik dengan metode deemed profit: PPh = norma penghasilan neto 6% × peredaran bruto × tarif Pasal 17 22% (efektif 1,32% atas peredaran bruto).",
       "rate": {
-        "type": "percentage",
-        "value": 22
+        "type": "formula",
+        "value": "6% × peredaran bruto × 22%"
       },
-      "taxBase": "Deemed profit (norma laba netto × peredaran bruto)",
-      "payer": "WP Badan / WP Luar Negeri",
+      "taxBase": "Deemed profit (norma penghasilan neto 6% × peredaran bruto) × tarif Pasal 17 22%",
+      "payer": "Perusahaan penerbangan domestik",
       "recipient": "Negara",
       "withholder": null,
       "effectiveFrom": "1984-01-01",
@@ -811,19 +793,23 @@
       "status": "berlaku",
       "legalBasis": [
         {
-          "regulation": "UU 7/1983",
-          "article": "Pasal 15 ayat (1) huruf a",
-          "sourceUrl": "https://peraturan.bpk.go.id/Details/43983/uu-no-7-tahun-1983"
+          "regulation": "UU 7/2021 (HPP)",
+          "article": "Pasal 15 ayat (1) dan ayat (2)",
+          "sourceUrl": "https://peraturan.bpk.go.id/Details/185162/uu-no-7-tahun-2021"
+        },
+        {
+          "regulation": "PP 51/2008",
+          "article": "Pelaksanaan PPh Pasal 15"
         }
       ],
       "supersedes": [],
       "supersededBy": [],
-      "notes": "PPh Pasal 15: PPh deemed profit atas usaha penerbangan domestik. Tarif 22%.",
+      "notes": "PPh Pasal 15 (bukan PPh 4(2) final): PPh = norma penghasilan neto 6% × peredaran bruto × tarif Pasal 17 22% = efektif 1,32% atas peredaran bruto (sebelum UU HPP: 6% × 30% = 1,8%). Catatan rezim: sejak UU 7/2021 (HPP) imbalan pengangkutan/penerbangan domestik dapat dikenai PPh final 1,2%/1,8% sesuai Pasal 4(2) huruf p — lihat entri pph-final-transportasi; gunakan entri ini sesuai konteks rezim yang berlaku. Enri PPh 15 dimuat di file PPh 4(2) Final untuk sementara karena belum ada file kategori PPh 15 tersendiri.",
       "examples": [
         {
           "scenario": "Penerbangan Dalam Negeri bruto Rp 10 miliar",
-          "calculation": "Norma laba netto × 22%",
-          "result": "PPh 15 = deemed profit × 22%"
+          "calculation": "Norma 6% × 10 miliar = 600jt (deemed profit); PPh = 22% × 600jt",
+          "result": "PPh 15 = Rp 132.000.000 (efektif 1,32% × peredaran bruto)"
         }
       ],
       "tags": [
@@ -831,20 +817,20 @@
         "deemed-profit",
         "berlaku"
       ],
-      "lastVerified": "2026-05-28"
+      "lastVerified": "2026-09-05"
     },
     {
       "id": "pph-15-pelayaran-domestik",
-      "category": "PPh",
+      "category": "PPh 15",
       "taxType": "PPh 15",
       "transactionType": "Pelayaran Dalam Negeri",
-      "description": "PPh deemed profit atas usaha pelayaran domestik.",
+      "description": "PPh Pasal 15 atas usaha pelayaran domestik dengan metode deemed profit: PPh = norma penghasilan neto 6% × peredaran bruto × tarif Pasal 17 22% (efektif 1,32% atas peredaran bruto).",
       "rate": {
-        "type": "percentage",
-        "value": 22
+        "type": "formula",
+        "value": "6% × peredaran bruto × 22%"
       },
-      "taxBase": "Deemed profit (norma laba netto × peredaran bruto)",
-      "payer": "WP Badan / WP Luar Negeri",
+      "taxBase": "Deemed profit (norma penghasilan neto 6% × peredaran bruto) × tarif Pasal 17 22%",
+      "payer": "Perusahaan pelayaran domestik",
       "recipient": "Negara",
       "withholder": null,
       "effectiveFrom": "1984-01-01",
@@ -852,19 +838,23 @@
       "status": "berlaku",
       "legalBasis": [
         {
-          "regulation": "UU 7/1983",
-          "article": "Pasal 15 ayat (1) huruf b",
-          "sourceUrl": "https://peraturan.bpk.go.id/Details/43983/uu-no-7-tahun-1983"
+          "regulation": "UU 7/2021 (HPP)",
+          "article": "Pasal 15 ayat (1) dan ayat (2)",
+          "sourceUrl": "https://peraturan.bpk.go.id/Details/185162/uu-no-7-tahun-2021"
+        },
+        {
+          "regulation": "PP 51/2008",
+          "article": "Pelaksanaan PPh Pasal 15"
         }
       ],
       "supersedes": [],
       "supersededBy": [],
-      "notes": "PPh Pasal 15: PPh deemed profit atas usaha pelayaran domestik. Tarif 22%.",
+      "notes": "PPh Pasal 15 (bukan PPh 4(2) final): PPh = norma penghasilan neto 6% × peredaran bruto × tarif Pasal 17 22% = efektif 1,32% atas peredaran bruto (sebelum UU HPP: 6% × 30% = 1,8%). Catatan rezim: sejak UU 7/2021 (HPP) imbalan pengangkutan/pelayaran domestik dapat dikenai PPh final 1,2% sesuai Pasal 4(2) huruf p — lihat entri pph-final-transportasi; gunakan entri ini sesuai konteks rezim yang berlaku. Enri PPh 15 dimuat di file PPh 4(2) Final untuk sementara karena belum ada file kategori PPh 15 tersendiri.",
       "examples": [
         {
           "scenario": "Pelayaran Dalam Negeri bruto Rp 10 miliar",
-          "calculation": "Norma laba netto × 22%",
-          "result": "PPh 15 = deemed profit × 22%"
+          "calculation": "Norma 6% × 10 miliar = 600jt (deemed profit); PPh = 22% × 600jt",
+          "result": "PPh 15 = Rp 132.000.000 (efektif 1,32% × peredaran bruto)"
         }
       ],
       "tags": [
@@ -872,20 +862,20 @@
         "deemed-profit",
         "berlaku"
       ],
-      "lastVerified": "2026-05-28"
+      "lastVerified": "2026-09-05"
     },
     {
       "id": "pph-15-perusahaan-asuransi",
-      "category": "PPh",
+      "category": "PPh 15",
       "taxType": "PPh 15",
       "transactionType": "Perusahaan Asuransi Dalam Negeri",
-      "description": "PPh deemed profit atas usaha asuransi/reasuransi dalam negeri.",
+      "description": "PPh Pasal 15 atas usaha asuransi/reasuransi dalam negeri dengan metode deemed profit: PPh = norma penghasilan neto 6% × peredaran bruto × tarif Pasal 17 22% (efektif 1,32% atas peredaran bruto).",
       "rate": {
-        "type": "percentage",
-        "value": 22
+        "type": "formula",
+        "value": "6% × peredaran bruto × 22%"
       },
-      "taxBase": "Deemed profit (norma laba netto × peredaran bruto)",
-      "payer": "WP Badan / WP Luar Negeri",
+      "taxBase": "Deemed profit (norma penghasilan neto 6% × peredaran bruto) × tarif Pasal 17 22%",
+      "payer": "Perusahaan asuransi/reasuransi domestik",
       "recipient": "Negara",
       "withholder": null,
       "effectiveFrom": "1984-01-01",
@@ -893,19 +883,23 @@
       "status": "berlaku",
       "legalBasis": [
         {
-          "regulation": "UU 7/1983",
+          "regulation": "UU 7/2021 (HPP)",
           "article": "Pasal 15 ayat (1) huruf c",
-          "sourceUrl": "https://peraturan.bpk.go.id/Details/43983/uu-no-7-tahun-1983"
+          "sourceUrl": "https://peraturan.bpk.go.id/Details/185162/uu-no-7-tahun-2021"
+        },
+        {
+          "regulation": "PP 51/2008",
+          "article": "Pelaksanaan PPh Pasal 15"
         }
       ],
       "supersedes": [],
       "supersededBy": [],
-      "notes": "PPh Pasal 15: PPh deemed profit atas usaha asuransi/reasuransi dalam negeri. Tarif 22%.",
+      "notes": "PPh Pasal 15 (bukan PPh 4(2) final): PPh = norma penghasilan neto 6% × peredaran bruto × tarif Pasal 17 22% = efektif 1,32% atas peredaran bruto. Enri PPh 15 dimuat di file PPh 4(2) Final untuk sementara karena belum ada file kategori PPh 15 tersendiri.",
       "examples": [
         {
           "scenario": "Perusahaan Asuransi Dalam Negeri bruto Rp 10 miliar",
-          "calculation": "Norma laba netto × 22%",
-          "result": "PPh 15 = deemed profit × 22%"
+          "calculation": "Norma 6% × 10 miliar = 600jt (deemed profit); PPh = 22% × 600jt",
+          "result": "PPh 15 = Rp 132.000.000 (efektif 1,32% × peredaran bruto)"
         }
       ],
       "tags": [
@@ -913,20 +907,20 @@
         "deemed-profit",
         "berlaku"
       ],
-      "lastVerified": "2026-05-28"
+      "lastVerified": "2026-09-05"
     },
     {
       "id": "pph-15-buta-charter",
-      "category": "PPh",
+      "category": "PPh 15",
       "taxType": "PPh 15",
       "transactionType": "Penyewaan Pesawat/Kapal dari Luar Negeri",
-      "description": "PPh deemed profit atas penyewaan pesawat/kapal dari luar negeri (bareboat charter).",
+      "description": "PPh Pasal 15 atas penyewaan pesawat/kapal dari luar negeri (bareboat charter): norma penghasilan neto 6% × 106% = 6,36% dari peredaran bruto (tambahan 6% karena charter dari luar negeri), dikalikan tarif Pasal 17 22%.",
       "rate": {
-        "type": "percentage",
-        "value": 6.36
+        "type": "formula",
+        "value": "6% × 106% × peredaran bruto × 22%"
       },
-      "taxBase": "Deemed profit (norma laba netto × peredaran bruto)",
-      "payer": "WP Badan / WP Luar Negeri",
+      "taxBase": "Deemed profit (norma penghasilan neto 6,36% × peredaran bruto) × tarif Pasal 17 22%",
+      "payer": "Perusahaan pelayaran/penerbangan luar negeri (charter)",
       "recipient": "Negara",
       "withholder": null,
       "effectiveFrom": "1984-01-01",
@@ -934,19 +928,23 @@
       "status": "berlaku",
       "legalBasis": [
         {
-          "regulation": "UU 7/1983",
-          "article": "Pasal 15 ayat (2)",
-          "sourceUrl": "https://peraturan.bpk.go.id/Details/43983/uu-no-7-tahun-1983"
+          "regulation": "UU 7/2021 (HPP)",
+          "article": "Pasal 15 ayat (2) dan ayat (3)",
+          "sourceUrl": "https://peraturan.bpk.go.id/Details/185162/uu-no-7-tahun-2021"
+        },
+        {
+          "regulation": "PP 51/2008",
+          "article": "Pelaksanaan PPh Pasal 15"
         }
       ],
       "supersedes": [],
       "supersededBy": [],
-      "notes": "PPh Pasal 15: PPh deemed profit atas penyewaan pesawat/kapal dari luar negeri (bareboat charter). Tarif 6.36%.",
+      "notes": "PPh Pasal 15 (bukan PPh 4(2) final): angka 6,36% adalah NORMA penghasilan neto atas peredaran bruto = 6% × 106% (tambahan 6% untuk pengangkutan dengan kapal laut/pesawat udara yang disewa dari luar negeri sesuai Pasal 15 ayat (2)) — PPh sesungguhnya = norma 6,36% × peredaran bruto × tarif Pasal 17 22%. Enri PPh 15 dimuat di file PPh 4(2) Final untuk sementara karena belum ada file kategori PPh 15 tersendiri.",
       "examples": [
         {
           "scenario": "Penyewaan Pesawat/Kapal dari Luar Negeri bruto Rp 10 miliar",
-          "calculation": "Norma laba netto × 6.36%",
-          "result": "PPh 15 = deemed profit × 6.36%"
+          "calculation": "Norma 6,36% × 10 miliar = 636jt (deemed profit); PPh = 22% × 636jt",
+          "result": "PPh 15 = Rp 139.920.000"
         }
       ],
       "tags": [
@@ -954,25 +952,25 @@
         "deemed-profit",
         "berlaku"
       ],
-      "lastVerified": "2026-05-28"
+      "lastVerified": "2026-09-05"
     },
     {
       "id": "pph-15-pma-opec",
-      "category": "PPh",
+      "category": "PPh 15",
       "taxType": "PPh 15",
-      "transactionType": "Perusahaan Minyak Asing (PMA)",
-      "description": "PPh deemed profit atas penghasilan badan usaha migas asing (PSC). Tarif 48%.",
+      "transactionType": "Perusahaan Minyak Asing (PMA) - HISTORIS",
+      "description": "ENRI HISTORIS (tidak berlaku lagi): PPh deemed profit 48% atas penghasilan badan usaha migas asing (PSC) pada rezim UU 7/1983 Pasal 15 ayat (4). Rezim ini sudah lama tidak berlaku.",
       "rate": {
         "type": "percentage",
         "value": 48
       },
       "taxBase": "Deemed profit (norma laba netto × peredaran bruto)",
-      "payer": "WP Badan / WP Luar Negeri",
+      "payer": "Badan usaha migas asing (PSC era UU 7/1983)",
       "recipient": "Negara",
       "withholder": null,
       "effectiveFrom": "1984-01-01",
       "effectiveTo": null,
-      "status": "berlaku",
+      "status": "dicabut",
       "legalBasis": [
         {
           "regulation": "UU 7/1983",
@@ -982,33 +980,34 @@
       ],
       "supersedes": [],
       "supersededBy": [],
-      "notes": "PPh Pasal 15: PPh deemed profit atas penghasilan badan usaha migas asing (PSC). Tarif 48%. Tarif 48%.",
+      "notes": "HISTORIS: tarif 48% adalah rezim UU 7/1983 Pasal 15 ayat (4) untuk badan usaha yang mendapat perlakuan khusus perusahaan minyak/gas bumi. Rezim ini sudah lama tidak berlaku — kontraktor KK/PKP2B saat ini dikenai tarif umum PPh badan (kini 22% sejak UU HPP). Tanggal berakhir rezim ini tidak dipastikan dalam sumber, sehingga effectiveTo dibiarkan null meski statusnya dicabut. Enri PPh 15 dimuat di file PPh 4(2) Final untuk sementara karena belum ada file kategori PPh 15 tersendiri.",
       "examples": [
         {
-          "scenario": "Perusahaan Minyak Asing (PMA) bruto Rp 10 miliar",
+          "scenario": "Perusahaan Minyak Asing (PMA) bruto Rp 10 miliar (rezim historis UU 7/1983)",
           "calculation": "Norma laba netto × 48%",
-          "result": "PPh 15 = deemed profit × 48%"
+          "result": "PPh 15 (historis) = deemed profit × 48% - TIDAK BERLAKU LAGI"
         }
       ],
       "tags": [
         "pph-15",
         "deemed-profit",
-        "berlaku"
+        "historis",
+        "uu-7-1983"
       ],
-      "lastVerified": "2026-05-28"
+      "lastVerified": "2026-09-05"
     },
     {
       "id": "pph-15-perusahaan-kontraktor",
-      "category": "PPh",
+      "category": "PPh 15",
       "taxType": "PPh 15",
       "transactionType": "Kontraktor/Operator Tambang",
-      "description": "PPh deemed profit atas penghasilan kontraktor pertambangan.",
+      "description": "PPh Pasal 15 atas penghasilan kontraktor pertambangan (selain migas) dengan metode deemed profit: PPh = norma penghasilan neto 6% × peredaran bruto × tarif Pasal 17 22% (efektif 1,32% atas peredaran bruto).",
       "rate": {
-        "type": "percentage",
-        "value": 22
+        "type": "formula",
+        "value": "6% × peredaran bruto × 22%"
       },
-      "taxBase": "Deemed profit (norma laba netto × peredaran bruto)",
-      "payer": "WP Badan / WP Luar Negeri",
+      "taxBase": "Deemed profit (norma penghasilan neto 6% × peredaran bruto) × tarif Pasal 17 22%",
+      "payer": "Kontraktor/operator pertambangan (selain migas)",
       "recipient": "Negara",
       "withholder": null,
       "effectiveFrom": "1984-01-01",
@@ -1016,19 +1015,23 @@
       "status": "berlaku",
       "legalBasis": [
         {
-          "regulation": "UU 7/1983",
+          "regulation": "UU 7/2021 (HPP)",
           "article": "Pasal 15 ayat (1) huruf d",
-          "sourceUrl": "https://peraturan.bpk.go.id/Details/43983/uu-no-7-tahun-1983"
+          "sourceUrl": "https://peraturan.bpk.go.id/Details/185162/uu-no-7-tahun-2021"
+        },
+        {
+          "regulation": "PP 51/2008",
+          "article": "Pelaksanaan PPh Pasal 15"
         }
       ],
       "supersedes": [],
       "supersededBy": [],
-      "notes": "PPh Pasal 15: PPh deemed profit atas penghasilan kontraktor pertambangan. Tarif 22%.",
+      "notes": "PPh Pasal 15 (bukan PPh 4(2) final): PPh = norma penghasilan neto 6% × peredaran bruto × tarif Pasal 17 22% = efektif 1,32% atas peredaran bruto (jangan dihitung 22% × peredaran bruto). Enri PPh 15 dimuat di file PPh 4(2) Final untuk sementara karena belum ada file kategori PPh 15 tersendiri.",
       "examples": [
         {
           "scenario": "Kontraktor/Operator Tambang bruto Rp 10 miliar",
-          "calculation": "Norma laba netto × 22%",
-          "result": "PPh 15 = deemed profit × 22%"
+          "calculation": "Norma 6% × 10 miliar = 600jt (deemed profit); PPh = 22% × 600jt",
+          "result": "PPh 15 = Rp 132.000.000 (efektif 1,32% × peredaran bruto)"
         }
       ],
       "tags": [
@@ -1036,7 +1039,7 @@
         "deemed-profit",
         "berlaku"
       ],
-      "lastVerified": "2026-05-28"
+      "lastVerified": "2026-09-05"
     }
   ]
 }

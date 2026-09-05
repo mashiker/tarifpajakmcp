@@ -1,7 +1,7 @@
 {
   "api": "tarif-pajak-id",
   "version": "v1",
-  "generated": "2026-08-29T07:16:55.000Z",
+  "generated": "2026-09-05T23:07:01.000Z",
   "data": {
     "category": "PPh",
     "taxType": "PPh 4(2) Final",
@@ -107,7 +107,7 @@
       {
         "id": "pph-15-penerbangan-domestik",
         "transactionType": "Penerbangan Dalam Negeri",
-        "rate": "22%",
+        "rate": "6% × peredaran bruto × 22%",
         "status": "berlaku",
         "effectiveFrom": "1984-01-01",
         "effectiveTo": null
@@ -115,7 +115,7 @@
       {
         "id": "pph-15-pelayaran-domestik",
         "transactionType": "Pelayaran Dalam Negeri",
-        "rate": "22%",
+        "rate": "6% × peredaran bruto × 22%",
         "status": "berlaku",
         "effectiveFrom": "1984-01-01",
         "effectiveTo": null
@@ -123,7 +123,7 @@
       {
         "id": "pph-15-perusahaan-asuransi",
         "transactionType": "Perusahaan Asuransi Dalam Negeri",
-        "rate": "22%",
+        "rate": "6% × peredaran bruto × 22%",
         "status": "berlaku",
         "effectiveFrom": "1984-01-01",
         "effectiveTo": null
@@ -131,23 +131,23 @@
       {
         "id": "pph-15-buta-charter",
         "transactionType": "Penyewaan Pesawat/Kapal dari Luar Negeri",
-        "rate": "6.36%",
+        "rate": "6% × 106% × peredaran bruto × 22%",
         "status": "berlaku",
         "effectiveFrom": "1984-01-01",
         "effectiveTo": null
       },
       {
         "id": "pph-15-pma-opec",
-        "transactionType": "Perusahaan Minyak Asing (PMA)",
+        "transactionType": "Perusahaan Minyak Asing (PMA) - HISTORIS",
         "rate": "48%",
-        "status": "berlaku",
+        "status": "dicabut",
         "effectiveFrom": "1984-01-01",
         "effectiveTo": null
       },
       {
         "id": "pph-15-perusahaan-kontraktor",
         "transactionType": "Kontraktor/Operator Tambang",
-        "rate": "22%",
+        "rate": "6% × peredaran bruto × 22%",
         "status": "berlaku",
         "effectiveFrom": "1984-01-01",
         "effectiveTo": null

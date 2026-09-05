@@ -1,7 +1,7 @@
 {
   "api": "tarif-pajak-id",
   "version": "v1",
-  "generated": "2026-08-29T07:16:55.000Z",
+  "generated": "2026-09-05T23:07:01.000Z",
   "data": {
     "id": "ppn-jkpt-industri",
     "category": "PPN",
@@ -29,11 +29,16 @@
         "regulation": "UU 42/2009",
         "article": "Pasal 16B",
         "sourceUrl": "https://peraturan.bpk.go.id/Details/45861/uu-no-42-tahun-2009"
+      },
+      {
+        "regulation": "PP 49/2022",
+        "article": "Impor dan/atau Penyerahan BKP Tertentu atau Pemanfaatan JKP Tertentu yang Tidak Dipungut PPN",
+        "sourceUrl": "https://peraturan.bpk.go.id/Details/232943/pp-no-49-tahun-2022"
       }
     ],
     "supersedes": [],
     "supersededBy": [],
-    "notes": "Fasilitas PPN tidak dipungut diberikan antara lain untuk: mesin dan peralatan industri tertentu, kapal, pesawat, kereta api, BKP untuk keperluan pendidikan/penelitian, BKP untuk perwakilan diplomatik, dll.",
+    "notes": "Fasilitas PPN tidak dipungut diberikan antara lain untuk: mesin dan peralatan industri tertentu, kapal, pesawat, kereta api, BKP untuk keperluan pendidikan/penelitian, BKP untuk perwakilan diplomatik, dll. Pelaksana fasilitas PPN tidak dipungut untuk BKP/JKP strategis diatur dalam PP 49/2022 (implementasi Pasal 16B UU HPP) beserta peraturan menteri turunannya.",
     "tags": [
       "ppn",
       "fasilitas",

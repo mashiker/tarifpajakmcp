@@ -1,10 +1,10 @@
 {
   "api": "tarif-pajak-id",
   "version": "v1",
-  "generated": "2026-08-29T07:16:55.000Z",
+  "generated": "2026-09-05T23:07:01.000Z",
   "data": {
     "year": 2026,
-    "count": 110,
+    "count": 111,
     "entries": [
       {
         "id": "bea-masuk-umum-mf",
@@ -12,7 +12,7 @@
         "transactionType": "Bea Masuk Umum (MFN)",
         "rate": "0%–40%",
         "status": "berlaku",
-        "effectiveFrom": "1984-04-01",
+        "effectiveFrom": "1995-12-30",
         "effectiveTo": null
       },
       {
@@ -21,25 +21,25 @@
         "transactionType": "Bea Masuk ASEAN (ATIGA)",
         "rate": "0%",
         "status": "berlaku",
-        "effectiveFrom": "2010-01-01",
+        "effectiveFrom": "2010-05-17",
         "effectiveTo": null
       },
       {
         "id": "bea-masuk-bmt",
         "taxType": "Bea Masuk",
-        "transactionType": "Bea Masuk Tinggi (BMT) — Barang Mewah",
-        "rate": "40%–150%",
+        "transactionType": "Bea Masuk Tinggi — Barang Tertentu (Rokok/Alkohol/Barang Mewah)",
+        "rate": "Sesuai BTKI berlaku per pos HS (lihat PMK sistem tarif/BTKI); dapat jauh di atas 40% untuk barang tertentu",
         "status": "berlaku",
-        "effectiveFrom": "1984-04-01",
+        "effectiveFrom": "1995-12-30",
         "effectiveTo": null
       },
       {
         "id": "bea-masuk-anti-dumping",
         "taxType": "Bea Masuk",
         "transactionType": "Bea Masuk Anti-Dumping (BMAD)",
-        "rate": "5%–100%",
+        "rate": "Setinggi-tingginya selisih antara nilai normal dan harga ekspor (Pasal 19 UU 10/1995); besaran konkret ditetapkan per hasil penyelidikan",
         "status": "berlaku",
-        "effectiveFrom": "1996-01-01",
+        "effectiveFrom": "1995-12-30",
         "effectiveTo": null
       },
       {
@@ -82,7 +82,7 @@
         "id": "bea-meterai-nota-kredit",
         "taxType": "Bea Meterai",
         "transactionType": "Nota Kredit dan Dokumen Pengganti",
-        "rate": "Rp 10.000 per lembar",
+        "rate": "Rp 10.000 per lembar, apapun nilai uangnya",
         "status": "berlaku",
         "effectiveFrom": "2021-01-01",
         "effectiveTo": null
@@ -153,8 +153,8 @@
       {
         "id": "pajak-daerah-hotel",
         "taxType": "Pajak Daerah",
-        "transactionType": "Pajak Hotel",
-        "rate": "10%",
+        "transactionType": "PBJT Makanan/Minuman yang Disajikan di Hotel (eks Pajak Hotel)",
+        "rate": "0.5%–10%",
         "status": "berlaku",
         "effectiveFrom": "2022-01-01",
         "effectiveTo": null
@@ -172,7 +172,7 @@
         "id": "pajak-daerah-hiburan",
         "taxType": "Pajak Daerah",
         "transactionType": "Pajak Hiburan",
-        "rate": "0%–10%",
+        "rate": "0.5%–10%",
         "status": "berlaku",
         "effectiveFrom": "2022-01-01",
         "effectiveTo": null
@@ -181,7 +181,7 @@
         "id": "pajak-daerah-reklame",
         "taxType": "Pajak Daerah",
         "transactionType": "Pajak Reklame",
-        "rate": "5%–25%",
+        "rate": "25%",
         "status": "berlaku",
         "effectiveFrom": "2022-01-01",
         "effectiveTo": null
@@ -207,8 +207,8 @@
       {
         "id": "pajak-daerah-parkir",
         "taxType": "Pajak Daerah",
-        "transactionType": "Pajak Parkir",
-        "rate": "5%–20%",
+        "transactionType": "PBJT Jasa Parkir (eks Pajak Parkir)",
+        "rate": "10%",
         "status": "berlaku",
         "effectiveFrom": "2022-01-01",
         "effectiveTo": null
@@ -217,7 +217,7 @@
         "id": "pajak-daerah-air-tanah",
         "taxType": "Pajak Daerah",
         "transactionType": "Pajak Air Tanah/Permukaan",
-        "rate": "5%–20%",
+        "rate": "20%",
         "status": "berlaku",
         "effectiveFrom": "2022-01-01",
         "effectiveTo": null
@@ -235,7 +235,7 @@
         "id": "pbb-perkebunan",
         "taxType": "PBB",
         "transactionType": "PBB Perkebunan (PBB-P3)",
-        "rate": "0.05%",
+        "rate": "0.5%",
         "status": "berlaku",
         "effectiveFrom": "2022-01-01",
         "effectiveTo": null
@@ -244,7 +244,7 @@
         "id": "pbb-kehutanan",
         "taxType": "PBB",
         "transactionType": "PBB Kehutanan (PBB-P3)",
-        "rate": "0.05%",
+        "rate": "0.5%",
         "status": "berlaku",
         "effectiveFrom": "2022-01-01",
         "effectiveTo": null
@@ -253,7 +253,7 @@
         "id": "pbb-pertambangan",
         "taxType": "PBB",
         "transactionType": "PBB Pertambangan (PBB-P3)",
-        "rate": "0.05%",
+        "rate": "0.5%",
         "status": "berlaku",
         "effectiveFrom": "2022-01-01",
         "effectiveTo": null
@@ -433,7 +433,7 @@
         "id": "pph-21-norma-pengusaha-kecil",
         "taxType": "PPh 21",
         "transactionType": "Norma - Pengusaha Kecil Lainnya",
-        "rate": "10%",
+        "rate": "25%",
         "status": "berlaku",
         "effectiveFrom": "2002-01-01",
         "effectiveTo": null
@@ -469,7 +469,7 @@
         "id": "pph-22-penjualan-barang-2024",
         "taxType": "PPh 22",
         "transactionType": "Penjualan Barang Tertentu oleh Badan Usaha Industri Tertentu",
-        "rate": "0.5%",
+        "rate": "0.1%–5%",
         "status": "berlaku",
         "effectiveFrom": "2024-01-01",
         "effectiveTo": null
@@ -532,9 +532,9 @@
         "id": "pph-22-kripto",
         "taxType": "PPh 22",
         "transactionType": "Transaksi Aset Kripto",
-        "rate": "0.1%–0.2%",
+        "rate": "0.21%",
         "status": "berlaku",
-        "effectiveFrom": "2024-01-01",
+        "effectiveFrom": "2025-08-01",
         "effectiveTo": null
       },
       {
@@ -631,7 +631,7 @@
         "id": "pph-26-but",
         "taxType": "PPh 26",
         "transactionType": "Penghasilan BUT (Bentuk Usaha Tetap)",
-        "rate": "Progresif",
+        "rate": "22%",
         "status": "berlaku",
         "effectiveFrom": "2022-01-01",
         "effectiveTo": null
@@ -739,7 +739,7 @@
         "id": "pph-15-penerbangan-domestik",
         "taxType": "PPh 15",
         "transactionType": "Penerbangan Dalam Negeri",
-        "rate": "22%",
+        "rate": "6% × peredaran bruto × 22%",
         "status": "berlaku",
         "effectiveFrom": "1984-01-01",
         "effectiveTo": null
@@ -748,7 +748,7 @@
         "id": "pph-15-pelayaran-domestik",
         "taxType": "PPh 15",
         "transactionType": "Pelayaran Dalam Negeri",
-        "rate": "22%",
+        "rate": "6% × peredaran bruto × 22%",
         "status": "berlaku",
         "effectiveFrom": "1984-01-01",
         "effectiveTo": null
@@ -757,7 +757,7 @@
         "id": "pph-15-perusahaan-asuransi",
         "taxType": "PPh 15",
         "transactionType": "Perusahaan Asuransi Dalam Negeri",
-        "rate": "22%",
+        "rate": "6% × peredaran bruto × 22%",
         "status": "berlaku",
         "effectiveFrom": "1984-01-01",
         "effectiveTo": null
@@ -766,7 +766,7 @@
         "id": "pph-15-buta-charter",
         "taxType": "PPh 15",
         "transactionType": "Penyewaan Pesawat/Kapal dari Luar Negeri",
-        "rate": "6.36%",
+        "rate": "6% × 106% × peredaran bruto × 22%",
         "status": "berlaku",
         "effectiveFrom": "1984-01-01",
         "effectiveTo": null
@@ -774,9 +774,9 @@
       {
         "id": "pph-15-pma-opec",
         "taxType": "PPh 15",
-        "transactionType": "Perusahaan Minyak Asing (PMA)",
+        "transactionType": "Perusahaan Minyak Asing (PMA) - HISTORIS",
         "rate": "48%",
-        "status": "berlaku",
+        "status": "dicabut",
         "effectiveFrom": "1984-01-01",
         "effectiveTo": null
       },
@@ -784,7 +784,7 @@
         "id": "pph-15-perusahaan-kontraktor",
         "taxType": "PPh 15",
         "transactionType": "Kontraktor/Operator Tambang",
-        "rate": "22%",
+        "rate": "6% × peredaran bruto × 22%",
         "status": "berlaku",
         "effectiveFrom": "1984-01-01",
         "effectiveTo": null
@@ -819,7 +819,7 @@
       {
         "id": "pph-badan-ikn-0pct",
         "taxType": "PPh Badan",
-        "transactionType": "PPh Badan IKN (0%)",
+        "transactionType": "PPh Badan IKN Masa Fasilitas (Efektif 0%)",
         "rate": "0%",
         "status": "berlaku",
         "effectiveFrom": "2024-01-01",
@@ -828,8 +828,8 @@
       {
         "id": "pph-badan-ikn-10y",
         "taxType": "PPh Badan",
-        "transactionType": "PPh Badan IKN 10 Tahun (10%)",
-        "rate": "10%",
+        "transactionType": "PPh Badan IKN Pasca-Masa Fasilitas (Efektif 11%)",
+        "rate": "11%",
         "status": "berlaku",
         "effectiveFrom": "2024-01-01",
         "effectiveTo": null
@@ -840,8 +840,8 @@
         "transactionType": "Penghasilan Usaha (Peredaran Bruto s.d. Rp 4,8 miliar) - Era PP 55/2022",
         "rate": "0.5%",
         "status": "diubah",
-        "effectiveFrom": "2023-01-01",
-        "effectiveTo": "2026-04-21"
+        "effectiveFrom": "2022-01-01",
+        "effectiveTo": null
       },
       {
         "id": "pph-umkm-05pct-op-pp20-2026",
@@ -850,6 +850,15 @@
         "rate": "0.5%",
         "status": "berlaku",
         "effectiveFrom": "2026-04-22",
+        "effectiveTo": null
+      },
+      {
+        "id": "pph-umkm-0pct-500jt",
+        "taxType": "PPh UMKM",
+        "transactionType": "Penghasilan Usaha WP OP (Omzet s.d. Rp 500 juta/tahun) - PPh Final 0%",
+        "rate": "0%",
+        "status": "berlaku",
+        "effectiveFrom": "2022-01-01",
         "effectiveTo": null
       },
       {
@@ -939,7 +948,7 @@
         "transactionType": "Jasa Kegiatan Usaha Persewaan (JKP)",
         "rate": "11%",
         "status": "berlaku",
-        "effectiveFrom": "1984-04-01",
+        "effectiveFrom": "2025-01-01",
         "effectiveTo": null
       },
       {
@@ -948,7 +957,7 @@
         "transactionType": "Dasar Pengenaan Pajak (DPP) PPN",
         "rate": "11%",
         "status": "berlaku",
-        "effectiveFrom": "1984-04-01",
+        "effectiveFrom": "2025-01-01",
         "effectiveTo": null
       },
       {

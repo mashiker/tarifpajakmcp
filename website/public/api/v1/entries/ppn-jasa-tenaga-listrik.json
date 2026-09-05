@@ -1,7 +1,7 @@
 {
   "api": "tarif-pajak-id",
   "version": "v1",
-  "generated": "2026-08-29T07:16:55.000Z",
+  "generated": "2026-09-05T23:07:01.000Z",
   "data": {
     "id": "ppn-jasa-tenaga-listrik",
     "category": "PPN",
@@ -34,14 +34,14 @@
     ],
     "supersedes": [],
     "supersededBy": [],
-    "notes": "Penyerahan jasa tenaga listrik di atas 6.600 VA (rumah tangga) dikenakan PPN. Di bawah 6.600 VA: tidak dipungut PPN (subtansi bukan JKP).",
+    "notes": "Penyerahan jasa tenaga listrik di atas 6.600 VA (rumah tangga) dikenakan PPN. Untuk daya sampai dengan 6.600 VA: penyerahan tetap JKP tetapi PPN tidak dipungut (fasilitas).",
     "tags": [
       "ppn",
       "listrik",
       "pln",
       "berlaku"
     ],
-    "lastVerified": "2026-05-27",
+    "lastVerified": "2026-09-05",
     "examples": [
       {
         "scenario": "Penyerahan Jasa Tenaga Listrik Rp 100.000.000",

@@ -30,9 +30,9 @@
   {
     "id": "concept-pph-21-ter-daily",
     "categoryId": "cat-pph-21",
-    "name": "Pemotongan harian TER PPh 21",
+    "name": "Pemotongan harian PPh 21 pegawai tidak tetap",
     "slug": "pph-21-ter-daily",
-    "description": "Tarif Efektif Rata-rata harian menurut PP 58/2023 Lampiran D untuk pegawai tidak tetap/tenaga kerja lepas. Berlaku 2024-01-01."
+    "description": "Tarif pemotongan harian untuk pegawai tidak tetap/tenaga kerja lepas menurut PP 58/2023 Pasal 5 jo. PMK 168/2023 Pasal 8-10: 0% (bruto sehari <= Rp450.000), 0,5% (> Rp450.000 s.d. Rp2.500.000), lalu tarif Pasal 17 UU PPh atas DPP 50% × bruto sehari (> Rp2.500.000). Tanpa PTKP harian. Berlaku 2024-01-01."
   },
   {
     "id": "concept-pph-21-article17-annual",

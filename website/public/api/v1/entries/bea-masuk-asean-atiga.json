@@ -1,13 +1,13 @@
 {
   "api": "tarif-pajak-id",
   "version": "v1",
-  "generated": "2026-08-29T07:16:55.000Z",
+  "generated": "2026-09-05T23:07:01.000Z",
   "data": {
     "id": "bea-masuk-asean-atiga",
     "category": "Bea Masuk",
     "taxType": "Bea Masuk",
     "transactionType": "Bea Masuk ASEAN (ATIGA)",
-    "description": "Tarif BM 0% untuk impor dari negara ASEAN berdasarkan ATIGA.",
+    "description": "Tarif BM 0% (hampir semua barang) untuk impor dari negara ASEAN berdasarkan ATIGA dengan bukti asal Form D. ATIGA menggantikan skema AFTA CEPT sejak berlaku 17 Mei 2010.",
     "rate": {
       "type": "percentage",
       "value": 0
@@ -16,19 +16,19 @@
     "payer": "Importir dari negara ASEAN",
     "recipient": "Negara",
     "withholder": null,
-    "effectiveFrom": "2010-01-01",
+    "effectiveFrom": "2010-05-17",
     "effectiveTo": null,
     "status": "berlaku",
     "legalBasis": [
       {
-        "regulation": "Perpres 55/2013",
-        "article": "Lampiran",
-        "sourceUrl": "https://peraturan.bpk.go.id/Details/53611/perpres-no-55-tahun-2013"
+        "regulation": "Perpres 2/2010",
+        "article": "Pengesahan ATIGA (ASEAN Trade in Goods Agreement)",
+        "sourceUrl": "https://peraturan.bpk.go.id/Details/38633/perpres-no-2-tahun-2010"
       }
     ],
     "supersedes": [],
     "supersededBy": [],
-    "notes": "ATIGA: tarif 0% untuk barang ASEAN dengan Form D. 6 founding + 4 CLMV (bertahap).",
+    "notes": "ATIGA (ASEAN Trade in Goods Agreement) berlaku 17 Mei 2010, menggabungkan/menggantikan skema AFTA CEPT lama. Di Indonesia ATIGA disahkan dengan Perpres 2/2010 (ditetapkan 21 Jan 2010) — bukan Perpres 55/2013 (itu Perubahan Keempat Perpres 47/2009 tentang organisasi Kemenko). Tarif preferensi 0% berlaku hampir untuk seluruh barang yang memenuhi rules of origin ASEAN dengan Form D (terdapat pengecualian kecil pada Sensitive/Highly Sensitive List).",
     "examples": [
       {
         "scenario": "Impor dari Thailand Form D USD 5.000",
@@ -42,7 +42,7 @@
       "atiga",
       "berlaku"
     ],
-    "lastVerified": "2026-05-28",
+    "lastVerified": "2026-09-05",
     "relatedEntries": {
       "sameCategory": [
         "bea-masuk-umum-mf",

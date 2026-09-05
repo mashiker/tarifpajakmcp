@@ -230,23 +230,29 @@
       "status": "berlaku",
       "legalBasis": [
         {
-          "regulation": "PMK 122/2015",
+          "regulation": "PMK 101/PMK.010/2016",
           "article": "Pasal 1",
-          "sourceUrl": "https://peraturan.bpk.go.id/Details/51529/pmk-no-122-tahun-2015"
+          "sourceUrl": "https://klikpajak.id/wp-content/uploads/2021/04/PMK-Nomor-101-Tahun-2016.pdf"
+        },
+        {
+          "regulation": "UU 7/2021 (HPP)",
+          "article": "Pasal 7 ayat (1)",
+          "sourceUrl": "https://peraturan.bpk.go.id/Details/185162/uu-no-7-tahun-2021",
+          "pasalUrl": "https://pasal.id/peraturan/uu/uu-no-7-tahun-2021"
         }
       ],
       "supersedes": [
         "pph-21-ptkp-2009"
       ],
       "supersededBy": [],
-      "notes": "PTKP: TK/0 = Rp 54.000.000; K/0 = Rp 58.500.000; K/1 = Rp 63.000.000; K/2 = Rp 67.500.000; K/3 = Rp 72.000.000. Belum ada perubahan sejak PMK 122/2015.",
+      "notes": "PTKP: TK/0 = Rp 54.000.000; K/0 = Rp 58.500.000; K/1 = Rp 63.000.000; K/2 = Rp 67.500.000; K/3 = Rp 72.000.000. PTKP Rp 54 juta (TK/0) ditetapkan PMK 101/PMK.010/2016 (YA 2016; PMK 122/2015 hanya menetapkan PTKP Rp 36 juta untuk YA 2015) — dan pasca UU HPP angka PTKP ini juga tertanam dalam UU 7/2021 Pasal 7 ayat (1). Belum ada perubahan angka sejak 2016.",
       "tags": [
         "pph-21",
         "ptkp",
         "pengurang",
         "berlaku"
       ],
-      "lastVerified": "2026-05-26",
+      "lastVerified": "2026-09-05",
       "examples": [
         {
           "scenario": "PTKP (Penghasilan Tidak Kena Pajak)",
@@ -411,15 +417,11 @@
           "regulation": "UU 7/2021 (HPP)",
           "article": "Pasal 4 ayat (3) huruf f",
           "sourceUrl": "https://peraturan.bpk.go.id/Details/185162/uu-no-7-tahun-2021"
-        },
-        {
-          "regulation": "PP 60/2023",
-          "article": "Pasal 6"
         }
       ],
       "supersedes": [],
       "supersededBy": [],
-      "notes": "SHU koperasi yang dibayarkan kepada anggota WP OP dikenakan PPh final 0% (bebas pajak). Fasilitas ini diberikan untuk mendukung perkembangan koperasi.",
+      "notes": "SHU koperasi yang dibayarkan kepada anggota WP OP dikenakan PPh final 0% (bebas pajak, dikecualikan dari objek). Fasilitas ini diberikan untuk mendukung perkembangan koperasi.",
       "tags": [
         "pph-21",
         "shu",
@@ -1799,7 +1801,7 @@
       "category": "PPh",
       "taxType": "PPh 21",
       "transactionType": "Norma - Dokter/Dokter Gigi",
-      "description": "Norma penghitungan penghasilan neto 50% dari bruto untuk pekerjaan bebas. Dasar: PMK 523/2002 jo. PMK 43/2022.",
+      "description": "Norma penghitungan penghasilan neto 50% dari bruto untuk pekerjaan bebas. Dasar: PP 16/2009 Pasal 17.",
       "rate": {
         "type": "percentage",
         "value": 50
@@ -1813,14 +1815,14 @@
       "status": "berlaku",
       "legalBasis": [
         {
-          "regulation": "PMK 523/KMK.04/2002",
-          "article": "Lampiran",
-          "sourceUrl": "https://peraturan.bpk.go.id/Details/47898/pmk-no-523kmk042002"
+          "regulation": "PP 16/2009",
+          "article": "Pasal 17",
+          "sourceUrl": "https://peraturan.bpk.go.id/Details/50297/pp-no-16-tahun-2009"
         },
         {
-          "regulation": "PMK 43/2022",
-          "article": "Lampiran",
-          "sourceUrl": "https://peraturan.bpk.go.id/Details/195814/pmk-no-43-tahun-2022"
+          "regulation": "UU 7/2021 (HPP)",
+          "article": "Pasal 17 ayat (1) huruf a",
+          "sourceUrl": "https://peraturan.bpk.go.id/Details/185162/uu-no-7-tahun-2021"
         }
       ],
       "supersedes": [],
@@ -1845,7 +1847,7 @@
       "category": "PPh",
       "taxType": "PPh 21",
       "transactionType": "Norma - Pengacara/Advokat",
-      "description": "Norma penghitungan penghasilan neto 50% dari bruto untuk pekerjaan bebas. Dasar: PMK 523/2002 jo. PMK 43/2022.",
+      "description": "Norma penghitungan penghasilan neto 50% dari bruto untuk pekerjaan bebas. Dasar: PP 16/2009 Pasal 17.",
       "rate": {
         "type": "percentage",
         "value": 50
@@ -1859,14 +1861,14 @@
       "status": "berlaku",
       "legalBasis": [
         {
-          "regulation": "PMK 523/KMK.04/2002",
-          "article": "Lampiran",
-          "sourceUrl": "https://peraturan.bpk.go.id/Details/47898/pmk-no-523kmk042002"
+          "regulation": "PP 16/2009",
+          "article": "Pasal 17",
+          "sourceUrl": "https://peraturan.bpk.go.id/Details/50297/pp-no-16-tahun-2009"
         },
         {
-          "regulation": "PMK 43/2022",
-          "article": "Lampiran",
-          "sourceUrl": "https://peraturan.bpk.go.id/Details/195814/pmk-no-43-tahun-2022"
+          "regulation": "UU 7/2021 (HPP)",
+          "article": "Pasal 17 ayat (1) huruf a",
+          "sourceUrl": "https://peraturan.bpk.go.id/Details/185162/uu-no-7-tahun-2021"
         }
       ],
       "supersedes": [],
@@ -1891,7 +1893,7 @@
       "category": "PPh",
       "taxType": "PPh 21",
       "transactionType": "Norma - Akuntan",
-      "description": "Norma penghitungan penghasilan neto 50% dari bruto untuk pekerjaan bebas. Dasar: PMK 523/2002 jo. PMK 43/2022.",
+      "description": "Norma penghitungan penghasilan neto 50% dari bruto untuk pekerjaan bebas. Dasar: PP 16/2009 Pasal 17.",
       "rate": {
         "type": "percentage",
         "value": 50
@@ -1905,14 +1907,14 @@
       "status": "berlaku",
       "legalBasis": [
         {
-          "regulation": "PMK 523/KMK.04/2002",
-          "article": "Lampiran",
-          "sourceUrl": "https://peraturan.bpk.go.id/Details/47898/pmk-no-523kmk042002"
+          "regulation": "PP 16/2009",
+          "article": "Pasal 17",
+          "sourceUrl": "https://peraturan.bpk.go.id/Details/50297/pp-no-16-tahun-2009"
         },
         {
-          "regulation": "PMK 43/2022",
-          "article": "Lampiran",
-          "sourceUrl": "https://peraturan.bpk.go.id/Details/195814/pmk-no-43-tahun-2022"
+          "regulation": "UU 7/2021 (HPP)",
+          "article": "Pasal 17 ayat (1) huruf a",
+          "sourceUrl": "https://peraturan.bpk.go.id/Details/185162/uu-no-7-tahun-2021"
         }
       ],
       "supersedes": [],
@@ -1937,7 +1939,7 @@
       "category": "PPh",
       "taxType": "PPh 21",
       "transactionType": "Norma - Arsitek",
-      "description": "Norma penghitungan penghasilan neto 50% dari bruto untuk pekerjaan bebas. Dasar: PMK 523/2002 jo. PMK 43/2022.",
+      "description": "Norma penghitungan penghasilan neto 50% dari bruto untuk pekerjaan bebas. Dasar: PP 16/2009 Pasal 17.",
       "rate": {
         "type": "percentage",
         "value": 50
@@ -1951,14 +1953,14 @@
       "status": "berlaku",
       "legalBasis": [
         {
-          "regulation": "PMK 523/KMK.04/2002",
-          "article": "Lampiran",
-          "sourceUrl": "https://peraturan.bpk.go.id/Details/47898/pmk-no-523kmk042002"
+          "regulation": "PP 16/2009",
+          "article": "Pasal 17",
+          "sourceUrl": "https://peraturan.bpk.go.id/Details/50297/pp-no-16-tahun-2009"
         },
         {
-          "regulation": "PMK 43/2022",
-          "article": "Lampiran",
-          "sourceUrl": "https://peraturan.bpk.go.id/Details/195814/pmk-no-43-tahun-2022"
+          "regulation": "UU 7/2021 (HPP)",
+          "article": "Pasal 17 ayat (1) huruf a",
+          "sourceUrl": "https://peraturan.bpk.go.id/Details/185162/uu-no-7-tahun-2021"
         }
       ],
       "supersedes": [],
@@ -1983,7 +1985,7 @@
       "category": "PPh",
       "taxType": "PPh 21",
       "transactionType": "Norma - Notaris/PPAT",
-      "description": "Norma penghitungan penghasilan neto 50% dari bruto untuk pekerjaan bebas. Dasar: PMK 523/2002 jo. PMK 43/2022.",
+      "description": "Norma penghitungan penghasilan neto 50% dari bruto untuk pekerjaan bebas. Dasar: PP 16/2009 Pasal 17.",
       "rate": {
         "type": "percentage",
         "value": 50
@@ -1997,14 +1999,14 @@
       "status": "berlaku",
       "legalBasis": [
         {
-          "regulation": "PMK 523/KMK.04/2002",
-          "article": "Lampiran",
-          "sourceUrl": "https://peraturan.bpk.go.id/Details/47898/pmk-no-523kmk042002"
+          "regulation": "PP 16/2009",
+          "article": "Pasal 17",
+          "sourceUrl": "https://peraturan.bpk.go.id/Details/50297/pp-no-16-tahun-2009"
         },
         {
-          "regulation": "PMK 43/2022",
-          "article": "Lampiran",
-          "sourceUrl": "https://peraturan.bpk.go.id/Details/195814/pmk-no-43-tahun-2022"
+          "regulation": "UU 7/2021 (HPP)",
+          "article": "Pasal 17 ayat (1) huruf a",
+          "sourceUrl": "https://peraturan.bpk.go.id/Details/185162/uu-no-7-tahun-2021"
         }
       ],
       "supersedes": [],
@@ -2029,7 +2031,7 @@
       "category": "PPh",
       "taxType": "PPh 21",
       "transactionType": "Norma - Konsultan",
-      "description": "Norma penghitungan penghasilan neto 50% dari bruto untuk pekerjaan bebas. Dasar: PMK 523/2002 jo. PMK 43/2022.",
+      "description": "Norma penghitungan penghasilan neto 50% dari bruto untuk pekerjaan bebas. Dasar: PP 16/2009 Pasal 17.",
       "rate": {
         "type": "percentage",
         "value": 50
@@ -2043,14 +2045,14 @@
       "status": "berlaku",
       "legalBasis": [
         {
-          "regulation": "PMK 523/KMK.04/2002",
-          "article": "Lampiran",
-          "sourceUrl": "https://peraturan.bpk.go.id/Details/47898/pmk-no-523kmk042002"
+          "regulation": "PP 16/2009",
+          "article": "Pasal 17",
+          "sourceUrl": "https://peraturan.bpk.go.id/Details/50297/pp-no-16-tahun-2009"
         },
         {
-          "regulation": "PMK 43/2022",
-          "article": "Lampiran",
-          "sourceUrl": "https://peraturan.bpk.go.id/Details/195814/pmk-no-43-tahun-2022"
+          "regulation": "UU 7/2021 (HPP)",
+          "article": "Pasal 17 ayat (1) huruf a",
+          "sourceUrl": "https://peraturan.bpk.go.id/Details/185162/uu-no-7-tahun-2021"
         }
       ],
       "supersedes": [],
@@ -2075,13 +2077,13 @@
       "category": "PPh",
       "taxType": "PPh 21",
       "transactionType": "Norma - Pedagang",
-      "description": "Norma penghitungan penghasilan neto 20% dari bruto untuk usaha perdagangan. Dasar: PMK 523/2002 jo. PMK 43/2022.",
+      "description": "Norma penghitungan penghasilan neto 20% dari bruto untuk usaha perdagangan. Nilai representatif; NPPN (Norma Penghitungan Penghasilan Neto) yang berlaku bervariasi per jenis usaha/KLU dan wilayah.",
       "rate": {
         "type": "percentage",
         "value": 20
       },
-      "taxBase": "20% × penghasilan bruto (norma penghitungan)",
-      "payer": "WP OP pelaku pekerjaan bebas",
+      "taxBase": "20% × penghasilan bruto (norma penghitungan, nilai representatif)",
+      "payer": "WP OP pelaku usaha perdagangan",
       "recipient": "Negara",
       "withholder": null,
       "effectiveFrom": "2002-01-01",
@@ -2089,24 +2091,23 @@
       "status": "berlaku",
       "legalBasis": [
         {
-          "regulation": "PMK 523/KMK.04/2002",
-          "article": "Lampiran",
-          "sourceUrl": "https://peraturan.bpk.go.id/Details/47898/pmk-no-523kmk042002"
+          "regulation": "PMK 168/2023",
+          "article": "Ketentuan PPh 21 terkini (kerangka NPPN)",
+          "sourceUrl": "https://peraturan.go.id/id/pmk-no-168-tahun-2023"
         },
         {
-          "regulation": "PMK 43/2022",
-          "article": "Lampiran",
-          "sourceUrl": "https://peraturan.bpk.go.id/Details/195814/pmk-no-43-tahun-2022"
+          "regulation": "PER-17/PJ/2015",
+          "article": "Daftar NPPN per jenis usaha (KLU) dan wilayah"
         }
       ],
       "supersedes": [],
       "supersededBy": [],
-      "notes": "Norma penghitungan 15% dari bruto. Berlaku jika WP tidak menyelenggarakan pembukuan.",
+      "notes": "Angka 20% adalah nilai representatif historis (era KMK 523/KMK.04/2002 jo. PMK 43/PMK.03/2012). NPPN yang berlaku kini bervariasi per jenis usaha (KLU) dan wilayah — daftar NPPN memakai PER-17/PJ/2015 yang pemutakhirannya terintegrasi dengan regulasi PPh 21 terkini (PMK 168/2023 jo. PMK 81/2024). Berlaku jika WP tidak menyelenggarakan pembukuan.",
       "examples": [
         {
-          "scenario": "Pedagang omzet Rp 500.000.000/tahun",
-          "calculation": "Neto=15%×500jt=75jt. PKP=75jt-54jt=21jt",
-          "result": "PPh=5%×21jt=R1.050.000"
+          "scenario": "Pedagang omzet Rp 500.000.000/tahun (asumsi norma 20%)",
+          "calculation": "Neto=20%×500jt=100jt. PKP=100jt-54jt=46jt",
+          "result": "PPh=5%×46jt=R2.300.000"
         }
       ],
       "tags": [
@@ -2121,13 +2122,13 @@
       "category": "PPh",
       "taxType": "PPh 21",
       "transactionType": "Norma - Petani/Peternak",
-      "description": "Norma penghitungan penghasilan neto 10% dari bruto untuk usaha pertanian/peternakan. Dasar: PMK 523/2002 jo. PMK 43/2022.",
+      "description": "Norma penghitungan penghasilan neto 10% dari bruto untuk usaha pertanian/peternakan. Nilai representatif; NPPN (Norma Penghitungan Penghasilan Neto) yang berlaku bervariasi per jenis usaha/KLU dan wilayah.",
       "rate": {
         "type": "percentage",
         "value": 10
       },
-      "taxBase": "10% × penghasilan bruto (norma penghitungan)",
-      "payer": "WP OP pelaku pekerjaan bebas",
+      "taxBase": "10% × penghasilan bruto (norma penghitungan, nilai representatif)",
+      "payer": "WP OP pelaku usaha pertanian/peternakan",
       "recipient": "Negara",
       "withholder": null,
       "effectiveFrom": "2002-01-01",
@@ -2135,24 +2136,23 @@
       "status": "berlaku",
       "legalBasis": [
         {
-          "regulation": "PMK 523/KMK.04/2002",
-          "article": "Lampiran",
-          "sourceUrl": "https://peraturan.bpk.go.id/Details/47898/pmk-no-523kmk042002"
+          "regulation": "PMK 168/2023",
+          "article": "Ketentuan PPh 21 terkini (kerangka NPPN)",
+          "sourceUrl": "https://peraturan.go.id/id/pmk-no-168-tahun-2023"
         },
         {
-          "regulation": "PMK 43/2022",
-          "article": "Lampiran",
-          "sourceUrl": "https://peraturan.bpk.go.id/Details/195814/pmk-no-43-tahun-2022"
+          "regulation": "PER-17/PJ/2015",
+          "article": "Daftar NPPN per jenis usaha (KLU) dan wilayah"
         }
       ],
       "supersedes": [],
       "supersededBy": [],
-      "notes": "Norma penghitungan 25% dari bruto. Berlaku jika WP tidak menyelenggarakan pembukuan.",
+      "notes": "Angka 10% adalah nilai representatif historis (era KMK 523/KMK.04/2002 jo. PMK 43/PMK.03/2012). NPPN yang berlaku kini bervariasi per jenis usaha (KLU) dan wilayah — daftar NPPN memakai PER-17/PJ/2015 yang pemutakhirannya terintegrasi dengan regulasi PPh 21 terkini (PMK 168/2023 jo. PMK 81/2024). Berlaku jika WP tidak menyelenggarakan pembukuan.",
       "examples": [
         {
-          "scenario": "Petani omzet Rp 300.000.000/tahun",
-          "calculation": "Neto=25%×300jt=75jt. PKP=75jt-54jt=21jt",
-          "result": "PPh=5%×21jt=R1.050.000"
+          "scenario": "Petani omzet Rp 300.000.000/tahun (asumsi norma 10%)",
+          "calculation": "Neto=10%×300jt=30jt. PKP=30jt-54jt=negatif",
+          "result": "PPh=R0 (tidak terutang)"
         }
       ],
       "tags": [
@@ -2167,13 +2167,13 @@
       "category": "PPh",
       "taxType": "PPh 21",
       "transactionType": "Norma - Pengusaha Kecil Lainnya",
-      "description": "Norma penghitungan penghasilan neto 25% dari bruto untuk pekerjaan bebas. Dasar: PMK 523/2002 jo. PMK 43/2022.",
+      "description": "Norma penghitungan penghasilan neto 25% dari bruto untuk usaha kecil lainnya. Nilai representatif; NPPN (Norma Penghitungan Penghasilan Neto) yang berlaku bervariasi per jenis usaha/KLU dan wilayah.",
       "rate": {
         "type": "percentage",
-        "value": 10
+        "value": 25
       },
-      "taxBase": "10% × penghasilan bruto (norma penghitungan)",
-      "payer": "WP OP pelaku pekerjaan bebas",
+      "taxBase": "25% × penghasilan bruto (norma penghitungan, nilai representatif)",
+      "payer": "WP OP pelaku usaha kecil lainnya",
       "recipient": "Negara",
       "withholder": null,
       "effectiveFrom": "2002-01-01",
@@ -2181,24 +2181,23 @@
       "status": "berlaku",
       "legalBasis": [
         {
-          "regulation": "PMK 523/KMK.04/2002",
-          "article": "Lampiran",
-          "sourceUrl": "https://peraturan.bpk.go.id/Details/47898/pmk-no-523kmk042002"
+          "regulation": "PMK 168/2023",
+          "article": "Ketentuan PPh 21 terkini (kerangka NPPN)",
+          "sourceUrl": "https://peraturan.go.id/id/pmk-no-168-tahun-2023"
         },
         {
-          "regulation": "PMK 43/2022",
-          "article": "Lampiran",
-          "sourceUrl": "https://peraturan.bpk.go.id/Details/195814/pmk-no-43-tahun-2022"
+          "regulation": "PER-17/PJ/2015",
+          "article": "Daftar NPPN per jenis usaha (KLU) dan wilayah"
         }
       ],
       "supersedes": [],
       "supersededBy": [],
-      "notes": "Norma penghitungan 25% dari bruto. Berlaku jika WP tidak menyelenggarakan pembukuan.",
+      "notes": "Angka 25% adalah nilai representatif historis (era KMK 523/KMK.04/2002 jo. PMK 43/PMK.03/2012). NPPN yang berlaku kini bervariasi per jenis usaha (KLU) dan wilayah — daftar NPPN memakai PER-17/PJ/2015 yang pemutakhirannya terintegrasi dengan regulasi PPh 21 terkini (PMK 168/2023 jo. PMK 81/2024). Berlaku jika WP tidak menyelenggarakan pembukuan.",
       "examples": [
         {
-          "scenario": "Pengusaha kecil omzet Rp 200.000.000/tahun",
+          "scenario": "Pengusaha kecil omzet Rp 200.000.000/tahun (asumsi norma 25%)",
           "calculation": "Neto=25%×200jt=50jt. PKP=50jt-54jt=negatif",
-          "result": "PPh=R0"
+          "result": "PPh=R0 (tidak terutang)"
         }
       ],
       "tags": [

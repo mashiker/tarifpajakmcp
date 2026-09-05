@@ -1,7 +1,7 @@
 {
   "api": "tarif-pajak-id",
   "version": "v1",
-  "generated": "2026-08-29T07:16:55.000Z",
+  "generated": "2026-09-05T23:07:01.000Z",
   "data": {
     "id": "pp-14-2021",
     "number": "14",
@@ -20,6 +20,9 @@
       "pp-40-2009"
     ],
     "referencingEntries": [
+      "pbb-perkebunan",
+      "pbb-kehutanan",
+      "pbb-pertambangan",
       "pph-23-jasa-lain-2pct",
       "pph-23-jasa-lain-4pct",
       "pph-23-jasa-katering-2pct"

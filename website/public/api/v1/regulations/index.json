@@ -1,7 +1,7 @@
 {
   "api": "tarif-pajak-id",
   "version": "v1",
-  "generated": "2026-08-29T07:16:55.000Z",
+  "generated": "2026-09-05T23:07:01.000Z",
   "data": {
     "count": 47,
     "regulations": [
@@ -110,7 +110,7 @@
         "year": 2009,
         "title": "Undang-Undang tentang Pajak Daerah dan Retribusi Daerah",
         "type": "UU",
-        "status": "dicabut_sebagian",
+        "status": "dicabut",
         "sourceUrl": "https://peraturan.bpk.go.id/Details/44213/uu-no-28-tahun-2009"
       },
       {
@@ -130,15 +130,6 @@
         "type": "PP",
         "status": "berlaku",
         "sourceUrl": "https://jdih.kemenkeu.go.id/dok/pp-58-tahun-2023"
-      },
-      {
-        "id": "pp-60-2023",
-        "number": "60",
-        "year": 2023,
-        "title": "PP tentang Tarif Pemotongan Pajak Penghasilan Pasal 22, Pasal 23, dan Pasal 26",
-        "type": "PP",
-        "status": "berlaku",
-        "sourceUrl": "https://peraturan.go.id/id/pp-no-60-tahun-2023"
       },
       {
         "id": "pp-16-2009",
@@ -227,7 +218,7 @@
         "year": 2018,
         "title": "PP tentang Pajak Penghasilan atas Penghasilan dari Usaha yang Diterima atau Diperoleh Wajib Pajak yang Memiliki Peredaran Bruto Tertentu",
         "type": "PP",
-        "status": "dicabut_sebagian",
+        "status": "dicabut",
         "sourceUrl": "https://peraturan.bpk.go.id/Details/65898/pp-no-23-tahun-2018"
       },
       {
@@ -246,7 +237,7 @@
         "title": "PP tentang Penyesuaian Pengaturan di Bidang Pajak Penghasilan",
         "type": "PP",
         "status": "diubah_sebagian",
-        "sourceUrl": "https://peraturan.bpk.go.id/Details/194769/pp-no-55-tahun-2022"
+        "sourceUrl": "https://peraturan.bpk.go.id/Details/233488/pp-no-55-tahun-2022"
       },
       {
         "id": "pp-20-2026",
@@ -411,13 +402,13 @@
         "sourceUrl": "https://jdih.kemenkoinfra.go.id/id/peraturan-pemerintah-republik-indonesia-no-14-tahun-2021"
       },
       {
-        "id": "perpres-55-2013",
-        "number": "55",
-        "year": 2013,
-        "title": "Perpres tentang Ratifikasi ASEAN Agreement on Trade in Goods (ATIGA)",
+        "id": "perpres-2-2010",
+        "number": "2",
+        "year": 2010,
+        "title": "Perpres tentang Pengesahan ASEAN Trade in Goods Agreement (ATIGA)",
         "type": "Perpres",
         "status": "berlaku",
-        "sourceUrl": "https://peraturan.bpk.go.id/Details/44947/perpres-no-55-tahun-2013"
+        "sourceUrl": "https://peraturan.bpk.go.id/Details/38633/perpres-no-2-tahun-2010"
       },
       {
         "id": "pp-9-2022",
@@ -427,6 +418,15 @@
         "type": "PP",
         "status": "berlaku",
         "sourceUrl": "https://jdih.kemenkoinfra.go.id/id/peraturan-pemerintah-republik-indonesia-no-14-tahun-2021"
+      },
+      {
+        "id": "perpres-8-2023",
+        "number": "8",
+        "year": 2023,
+        "title": "Peraturan Pemerintah yang Berlaku sebagai Peraturan Daerah Nomor 8 Tahun 2023 tentang Penetapan Peraturan Daerah Hubungan Keuangan antara Pemerintah Pusat dan Pemerintahan Daerah",
+        "type": "Perda",
+        "status": "berlaku",
+        "sourceUrl": "https://peraturan.go.id/id/files/perpresno8tahun2023-181223115218.pdf"
       }
     ]
   }

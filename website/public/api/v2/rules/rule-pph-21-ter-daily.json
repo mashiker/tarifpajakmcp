@@ -2,23 +2,23 @@
   "api": "tarif-pajak-id",
   "version": "v2",
   "release": {
-    "generatedAt": "2026-08-29T07:16:55.000Z",
-    "sourceDateEpoch": 1787987815,
-    "sourceHash": "ca945dce06e5a02561cb265033c18fa8c545dc8f88de43fb8de6a5f0b211bc4e",
-    "gitCommit": "ccb0caac060f017830bd03761da06a4fb1c71df6",
+    "generatedAt": "2026-09-05T23:07:01.000Z",
+    "sourceDateEpoch": 1788649621,
+    "sourceHash": "d562c4c7a8c0fb1733f87d94bcc230e1e39c22cf518eda17c81d2d454a1d3990",
+    "gitCommit": "54ebd65cb4a509c153027d9a77b30fe06240b8c4",
     "version": "0.1.0"
   },
   "data": {
     "id": "rule-pph-21-ter-daily",
     "conceptId": "concept-pph-21-ter-daily",
-    "conceptName": "Pemotongan harian TER PPh 21",
+    "conceptName": "Pemotongan harian PPh 21 pegawai tidak tetap",
     "categoryId": "cat-pph-21",
     "categoryName": "Pajak Penghasilan Pasal 21",
     "validFrom": "2024-01-01",
     "validToExclusive": null,
     "rate": {
       "type": "formula",
-      "expression": "TER harian (Lampiran D PP 58/2023) × penghasilan bruto harian; per kelas PTKP, dengan PTKP harian = PTKP tahunan × 1/360"
+      "expression": "Tarif efektif harian (PP 58/2023 Pasal 5): 0% untuk penghasilan bruto sehari <= Rp450.000; 0,5% untuk > Rp450.000 s.d. Rp2.500.000; di atas Rp2.500.000 sehari memakai tarif Pasal 17 ayat (1) huruf a UU PPh yang ditentukan dengan annualisasi, dikenakan atas DPP = 50% × penghasilan bruto sehari. TANPA PTKP harian (komponen 'PTKP harian = PTKP tahunan × 1/360' adalah skema era PER-16/PJ/2016 yang sudah tidak berlaku pasca-PMK 168/2023)"
     },
     "conditions": {
       "op": "exists",
@@ -34,7 +34,7 @@
         {
           "claim": "rate",
           "sourceId": "src-pp-58-2023",
-          "locator": "Lampiran D (tabel TER harian)"
+          "locator": "Pasal 5: 0% untuk bruto sehari <= Rp450.000; 0,5% untuk > Rp450.000 s.d. Rp2.500.000; > Rp2.500.000 dipotong tarif Pasal 17 atas DPP 50% × bruto sehari"
         },
         {
           "claim": "interval",
@@ -44,15 +44,15 @@
         {
           "claim": "condition",
           "sourceId": "src-pmk-168-2023",
-          "locator": "Pasal 8-10 (PTKP harian, pegawai tidak tetap)"
+          "locator": "Pasal 8-10 (pegawai tidak tetap/tenaga kerja lepas: upah mingguan, satuan, atau borongan dihitung rata-rata sehari; tanpa annualisasi PTKP harian)"
         }
       ],
-      "verifiedAt": "2026-08-06"
+      "verifiedAt": "2026-09-05"
     },
     "exclusiveGroup": "pph-21-ter-daily",
     "supersedes": [],
     "supersededBy": [],
-    "notes": "Tabel TER harian Lampiran D PP 58/2023. Lapisan lengkap belum ditranskripsi penuh; verify_secondary sampai tabel harian lengkap diverifikasi.",
+    "notes": "Skema harian pegawai tidak tetap pasca-PMK 168/2023 (Pasal 8-10): tarif efektif harian 0%/0,5%/Pasal 17 (DPP 50% bruto sehari) selaras dengan categories/pph-21.json entri 'Penghasilan Pegawai Tidak Tetap / Tenaga Kerja Lepas'. Direvisi dari skema lama 'TER harian Lampiran D × PTKP tahunan × 1/360' pada audit 2026-09-05 (drift substansi H-5). verify_secondary dipertahankan sampai transkripsi penuh Pasal 5 PP 58/2023 dari dokumen primer.",
     "conflicts": []
   }
 }

@@ -1,10 +1,10 @@
 {
   "api": "tarif-pajak-id",
   "version": "v1",
-  "generated": "2026-08-29T07:16:55.000Z",
+  "generated": "2026-09-05T23:07:01.000Z",
   "data": {
     "id": "pbb-perkotaan",
-    "category": "Pajak Daerah",
+    "category": "PBB",
     "taxType": "PBB",
     "transactionType": "PBB Perkotaan dan Perdesaan (PBB-P2)",
     "description": "Pajak Bumi dan Bangunan Perkotaan dan Perdesaan (PBB-P2) yang dikelola oleh Pemerintah Daerah sejak UU HKPD berlaku. Tarif ditetapkan Perda, paling tinggi 0,5%, berupa tarif progresif wajib dengan jumlah jenjang paling sedikit 3 dan paling banyak 10.",
@@ -26,7 +26,7 @@
       {
         "regulation": "UU 1/2022 (HKPD)",
         "article": "Pasal 39-46 (tarif: Pasal 41)",
-        "sourceUrl": "https://peraturan.bpk.go.id/Details/189054/uu-no-1-tahun-2022"
+        "sourceUrl": "https://peraturan.bpk.go.id/Details/195696/uu-no-1-tahun-2022"
       }
     ],
     "supersedes": [],

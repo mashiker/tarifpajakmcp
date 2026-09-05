@@ -1,21 +1,19 @@
 {
   "api": "tarif-pajak-id",
   "version": "v1",
-  "generated": "2026-08-29T07:16:55.000Z",
+  "generated": "2026-09-05T23:07:01.000Z",
   "data": {
     "id": "pajak-daerah-reklame",
     "category": "Pajak Daerah",
     "taxType": "Pajak Daerah",
     "transactionType": "Pajak Reklame",
-    "description": "Pajak atas penyelenggaraan reklame.",
+    "description": "Pajak atas penyelenggaraan reklame. UU 1/2022 hanya menetapkan tarif maksimum 25% (Pasal 63 ayat (1)); besaran pastinya ditetapkan Perda.",
     "rate": {
-      "type": "range",
-      "value": [
-        5,
-        25
-      ]
+      "type": "percentage",
+      "value": 25,
+      "effectiveRate": "Tarif paling tinggi 25% dari NSR (Pasal 63 ayat (1) UU 1/2022); besaran pastinya ditetapkan Perda"
     },
-    "taxBase": "NJOR / nilai sewa reklame",
+    "taxBase": "NSR (Nilai Sewa Reklame)",
     "payer": "WP Daerah",
     "recipient": "Pemerintah Daerah",
     "withholder": null,
@@ -25,25 +23,25 @@
     "legalBasis": [
       {
         "regulation": "UU 1/2022 (HKPD)",
-        "article": "Pasal 60",
-        "sourceUrl": "https://peraturan.bpk.go.id/Details/189054/uu-no-1-tahun-2022"
+        "article": "Pasal 60 (objek); Pasal 63 ayat (1) (tarif maksimum)",
+        "sourceUrl": "https://peraturan.bpk.go.id/Details/195696/uu-no-1-tahun-2022"
       }
     ],
     "supersedes": [],
     "supersededBy": [],
-    "notes": "Tarif 5-25% dari NJOR.",
+    "notes": "Tarif paling tinggi 25% dari NSR (Nilai Sewa Reklame) — istilah UU 1/2022, menggantikan NJOR era UU 28/2009. UU tidak menetapkan tarif minimum; minimum tertentu hanya praktik beberapa Perda.",
     "examples": [
       {
-        "scenario": "Reklame NJOR Rp 20.000.000/tahun",
+        "scenario": "Reklame NSR Rp 20.000.000/tahun (tarif maksimum)",
         "calculation": "25%×20jt",
-        "result": "Pajak=R5.000.000"
+        "result": "Pajak = Rp 5.000.000"
       }
     ],
     "tags": [
       "pajak-daerah",
       "reklame"
     ],
-    "lastVerified": "2026-05-28",
+    "lastVerified": "2026-09-05",
     "relatedEntries": {
       "sameCategory": [
         "pajak-daerah-hotel",

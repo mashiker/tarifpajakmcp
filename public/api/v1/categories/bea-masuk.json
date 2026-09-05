@@ -1,7 +1,7 @@
 {
   "api": "tarif-pajak-id",
   "version": "v1",
-  "generated": "2026-08-29T07:16:55.000Z",
+  "generated": "2026-09-05T23:07:01.000Z",
   "data": {
     "category": "Bea Masuk",
     "taxType": "Bea Masuk",
@@ -13,7 +13,7 @@
         "transactionType": "Bea Masuk Umum (MFN)",
         "rate": "0%–40%",
         "status": "berlaku",
-        "effectiveFrom": "1984-04-01",
+        "effectiveFrom": "1995-12-30",
         "effectiveTo": null
       },
       {
@@ -21,23 +21,23 @@
         "transactionType": "Bea Masuk ASEAN (ATIGA)",
         "rate": "0%",
         "status": "berlaku",
-        "effectiveFrom": "2010-01-01",
+        "effectiveFrom": "2010-05-17",
         "effectiveTo": null
       },
       {
         "id": "bea-masuk-bmt",
-        "transactionType": "Bea Masuk Tinggi (BMT) — Barang Mewah",
-        "rate": "40%–150%",
+        "transactionType": "Bea Masuk Tinggi — Barang Tertentu (Rokok/Alkohol/Barang Mewah)",
+        "rate": "Sesuai BTKI berlaku per pos HS (lihat PMK sistem tarif/BTKI); dapat jauh di atas 40% untuk barang tertentu",
         "status": "berlaku",
-        "effectiveFrom": "1984-04-01",
+        "effectiveFrom": "1995-12-30",
         "effectiveTo": null
       },
       {
         "id": "bea-masuk-anti-dumping",
         "transactionType": "Bea Masuk Anti-Dumping (BMAD)",
-        "rate": "5%–100%",
+        "rate": "Setinggi-tingginya selisih antara nilai normal dan harga ekspor (Pasal 19 UU 10/1995); besaran konkret ditetapkan per hasil penyelidikan",
         "status": "berlaku",
-        "effectiveFrom": "1996-01-01",
+        "effectiveFrom": "1995-12-30",
         "effectiveTo": null
       }
     ]

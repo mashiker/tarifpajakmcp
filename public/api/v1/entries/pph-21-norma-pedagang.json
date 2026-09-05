@@ -1,19 +1,19 @@
 {
   "api": "tarif-pajak-id",
   "version": "v1",
-  "generated": "2026-08-29T07:16:55.000Z",
+  "generated": "2026-09-05T23:07:01.000Z",
   "data": {
     "id": "pph-21-norma-pedagang",
     "category": "PPh",
     "taxType": "PPh 21",
     "transactionType": "Norma - Pedagang",
-    "description": "Norma penghitungan penghasilan neto 20% dari bruto untuk usaha perdagangan. Dasar: PMK 523/2002 jo. PMK 43/2022.",
+    "description": "Norma penghitungan penghasilan neto 20% dari bruto untuk usaha perdagangan. Nilai representatif; NPPN (Norma Penghitungan Penghasilan Neto) yang berlaku bervariasi per jenis usaha/KLU dan wilayah.",
     "rate": {
       "type": "percentage",
       "value": 20
     },
-    "taxBase": "20% × penghasilan bruto (norma penghitungan)",
-    "payer": "WP OP pelaku pekerjaan bebas",
+    "taxBase": "20% × penghasilan bruto (norma penghitungan, nilai representatif)",
+    "payer": "WP OP pelaku usaha perdagangan",
     "recipient": "Negara",
     "withholder": null,
     "effectiveFrom": "2002-01-01",
@@ -21,24 +21,23 @@
     "status": "berlaku",
     "legalBasis": [
       {
-        "regulation": "PMK 523/KMK.04/2002",
-        "article": "Lampiran",
-        "sourceUrl": "https://peraturan.bpk.go.id/Details/47898/pmk-no-523kmk042002"
+        "regulation": "PMK 168/2023",
+        "article": "Ketentuan PPh 21 terkini (kerangka NPPN)",
+        "sourceUrl": "https://peraturan.go.id/id/pmk-no-168-tahun-2023"
       },
       {
-        "regulation": "PMK 43/2022",
-        "article": "Lampiran",
-        "sourceUrl": "https://peraturan.bpk.go.id/Details/195814/pmk-no-43-tahun-2022"
+        "regulation": "PER-17/PJ/2015",
+        "article": "Daftar NPPN per jenis usaha (KLU) dan wilayah"
       }
     ],
     "supersedes": [],
     "supersededBy": [],
-    "notes": "Norma penghitungan 15% dari bruto. Berlaku jika WP tidak menyelenggarakan pembukuan.",
+    "notes": "Angka 20% adalah nilai representatif historis (era KMK 523/KMK.04/2002 jo. PMK 43/PMK.03/2012). NPPN yang berlaku kini bervariasi per jenis usaha (KLU) dan wilayah — daftar NPPN memakai PER-17/PJ/2015 yang pemutakhirannya terintegrasi dengan regulasi PPh 21 terkini (PMK 168/2023 jo. PMK 81/2024). Berlaku jika WP tidak menyelenggarakan pembukuan.",
     "examples": [
       {
-        "scenario": "Pedagang omzet Rp 500.000.000/tahun",
-        "calculation": "Neto=15%×500jt=75jt. PKP=75jt-54jt=21jt",
-        "result": "PPh=5%×21jt=R1.050.000"
+        "scenario": "Pedagang omzet Rp 500.000.000/tahun (asumsi norma 20%)",
+        "calculation": "Neto=20%×500jt=100jt. PKP=100jt-54jt=46jt",
+        "result": "PPh=5%×46jt=R2.300.000"
       }
     ],
     "tags": [

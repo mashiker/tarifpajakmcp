@@ -1,7 +1,7 @@
 {
   "api": "tarif-pajak-id",
   "version": "v1",
-  "generated": "2026-08-29T07:16:55.000Z",
+  "generated": "2026-09-05T23:07:01.000Z",
   "data": {
     "id": "pph-final-bunga-deposito",
     "category": "PPh",
@@ -33,7 +33,7 @@
     ],
     "supersedes": [],
     "supersededBy": [],
-    "notes": "Bunga tabungan dan deposito bank umum dan BPR dikenakan PPh final 20%. Bebas pajak untuk bunga simpanan di bank perwakilan negara P3B.",
+    "notes": "Bunga tabungan dan deposito bank umum dan BPR dikenakan PPh final 20%. Bebas pajak untuk bunga simpanan di bank perwakilan negara P3B. Catatan: kode 28-404-02 s.d. 28-404-08 (bunga deposito bersumber DHE, tarif 0-10%) merupakan skema insentif DHE (PMK 78/PMK.010/2010) yang sudah tidak berlaku — HISTORIS.",
     "tags": [
       "pph-final",
       "bunga",

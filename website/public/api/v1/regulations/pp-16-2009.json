@@ -1,7 +1,7 @@
 {
   "api": "tarif-pajak-id",
   "version": "v1",
-  "generated": "2026-08-29T07:16:55.000Z",
+  "generated": "2026-09-05T23:07:01.000Z",
   "data": {
     "id": "pp-16-2009",
     "number": "16",
@@ -21,6 +21,7 @@
     "referencingEntries": [
       "cukai-eti-alkohol",
       "pph-21-ter-monthly-2024",
+      "pph-21-non-taxable-income",
       "pph-21-honorarium-bukan-pegawai",
       "pph-21-pegawai-tidak-tetap",
       "pph-21-natura-kenikmatan",
@@ -29,7 +30,16 @@
       "pph-21-ptkp-2009",
       "pph-21-ter-a-detail",
       "pph-21-ter-b-detail",
-      "pph-21-ter-c-detail"
+      "pph-21-ter-c-detail",
+      "pph-21-norma-dokter",
+      "pph-21-norma-pengacara",
+      "pph-21-norma-akuntan",
+      "pph-21-norma-arsitek",
+      "pph-21-norma-notaris",
+      "pph-21-norma-konsultan",
+      "pph-21-norma-pedagang",
+      "pph-21-norma-petani",
+      "pph-21-norma-pengusaha-kecil"
     ]
   }
 }

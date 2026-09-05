@@ -1,11 +1,11 @@
 kode_objek_pajak,jenis_transaksi,tarif,jenis_pajak,dasar_aturan,status_berlaku,tanggal_berlaku,tanggal_dicabut,keterangan
-"PPh PASAL 22 — IMPOR",,,,,,,,,,,
+"PPh PASAL 22 — IMPOR",,,,,,,,
 23-100-01,"Impor yang dipungut Ditjen Bea dan Cukai (tarif 10%)","10%","PPh Pasal 22","UU 7/1983 jo. UU 36/2008 Pasal 22; PMK 17/2024",Berlaku,2024-03-01,,"Tarif 10% atas nilai pabean CIF"
 23-100-02,"Impor yang dipungut Ditjen Bea dan Cukai (tarif 7,5%)","7,5%","PPh Pasal 22","UU 7/1983 jo. UU 36/2008 Pasal 22; PMK 17/2024",Berlaku,2024-03-01,,"Tarif 7,5%"
 23-100-03,"Impor yang dipungut Ditjen Bea dan Cukai (tarif 0,5%)","0,5%","PPh Pasal 22","UU 7/1983 jo. UU 36/2008 Pasal 22; PMK 17/2024",Berlaku,2024-03-01,,"Tarif 0,5%"
 23-100-04,"Impor atas importir/pemilik barang yang memiliki API","Sesuai tarif","PPh Pasal 22","UU 7/1983 jo. UU 36/2008 Pasal 22; PMK 17/2024",Berlaku,2024-03-01,,"Tarif sesuai jenis barang"
 23-100-05,"Impor atas importir/pemilik barang yang tidak memiliki API","Sesuai tarif","PPh Pasal 22","UU 7/1983 jo. UU 36/2008 Pasal 22; PMK 17/2024",Berlaku,2024-03-01,,"Tarif sesuai jenis barang"
-"PPh PASAL 22 — PENJUALAN DALAM NEGERI",,,,,,,,,,,
+"PPh PASAL 22 — PENJUALAN DALAM NEGERI",,,,,,,,
 22-100-07,"Penjualan hasil produksi kepada distributor (Industri Semen)","0,25%","PPh Pasal 22","UU 7/1983 jo. UU 36/2008 Pasal 22; PMK 17/2024",Berlaku,2024-03-01,,"Tidak final"
 22-100-08,"Penjualan hasil produksi kepada distributor (Industri Baja)","0,25%","PPh Pasal 22","UU 7/1983 jo. UU 36/2008 Pasal 22; PMK 17/2024",Berlaku,2024-03-01,,"Tidak final"
 22-100-09,"Penjualan hasil produksi kepada distributor (Industri Otomotif)","0,25%","PPh Pasal 22","UU 7/1983 jo. UU 36/2008 Pasal 22; PMK 17/2024",Berlaku,2024-03-01,,"Tidak final"
@@ -24,26 +24,26 @@ kode_objek_pajak,jenis_transaksi,tarif,jenis_pajak,dasar_aturan,status_berlaku,t
 22-100-22,"Penjualan pelumas oleh importir/produsen","Sesuai tarif","PPh Pasal 22","UU 7/1983 jo. UU 36/2008 Pasal 22; PMK 17/2024",Berlaku,2024-03-01,,
 22-100-23,"Penjualan pulsa dan kartu perdana oleh penyelenggara distribusi tingkat kedua","Sesuai tarif","PPh Pasal 22","UU 7/1983 jo. UU 36/2008 Pasal 22; PMK 17/2024",Berlaku,2024-03-01,,
 22-100-24,"Penjualan BBG oleh produsen/importir kepada selain SPBU/Agen/Penyalur","Sesuai tarif","PPh Pasal 22","UU 7/1983 jo. UU 36/2008 Pasal 22; PMK 17/2024",Berlaku,2024-03-01,,"Tidak final"
-"PPh PASAL 22 — PENJUALAN DALAM NEGERI (FINAL)",,,,,,,,,,,
+"PPh PASAL 22 — PENJUALAN DALAM NEGERI (FINAL)",,,,,,,,
 22-401-01,"Penjualan BBM oleh Pertamina kepada SPBU/Agen/Penyalur","Sesuai tarif","PPh Pasal 22","UU 7/1983 jo. UU 36/2008 Pasal 22; PMK 17/2024",Berlaku,2024-03-01,,"FINAL"
 22-401-02,"Penjualan BBM oleh selain Pertamina kepada SPBU/Agen/Penyalur","Sesuai tarif","PPh Pasal 22","UU 7/1983 jo. UU 36/2008 Pasal 22; PMK 17/2024",Berlaku,2024-03-01,,"FINAL"
 22-401-03,"Penjualan BBG oleh produsen/importir kepada SPBU/Agen/Penyalur","Sesuai tarif","PPh Pasal 22","UU 7/1983 jo. UU 36/2008 Pasal 22; PMK 17/2024",Berlaku,2024-03-01,,"FINAL"
 22-403-01,"Penjualan barang tergolong sangat mewah (selain rumah)","5%","PPh Pasal 22","UU 7/1983 jo. UU 36/2008 Pasal 22; PMK 17/2024",Berlaku,2024-03-01,,"FINAL"
 22-403-02,"Penjualan barang tergolong sangat mewah (rumah beserta tanah, apartemen, kondominium)","5%","PPh Pasal 22","UU 7/1983 jo. UU 36/2008 Pasal 22; PMK 17/2024",Berlaku,2024-03-01,,"FINAL"
 22-404-01,"Ekspor komoditas tambang batubara, mineral logam & bukan logam","Sesuai tarif","PPh Pasal 22","UU 7/1983 jo. UU 36/2008 Pasal 22; PMK 17/2024",Berlaku,2024-03-01,,"Kecuali WP terikat PKP2B dan KK"
-"PPh PASAL 22 — PEMBELIAN OLEH INSTANSI/BUMN",,,,,,,,,,,
+"PPh PASAL 22 — PEMBELIAN OLEH INSTANSI/BUMN",,,,,,,,
 22-900-01,"Pembelian barang oleh BUMN/Badan Usaha tertentu","1,5%","PPh Pasal 22","UU 7/1983 jo. UU 36/2008 Pasal 22; PMK 17/2024",Berlaku,2024-03-01,,"Tidak final"
 22-910-01,"Pembelian barang oleh Instansi Pemerintah Pusat (APBN)","1,5%","PPh Pasal 22","UU 7/1983 jo. UU 36/2008 Pasal 22; PMK 17/2024",Berlaku,2024-03-01,,"Tidak final"
 22-920-01,"Pembelian barang oleh Instansi Pemerintah Daerah (APBD)","1,5%","PPh Pasal 22","UU 7/1983 jo. UU 36/2008 Pasal 22; PMK 17/2024",Berlaku,2024-03-01,,"Tidak final"
 22-930-01,"Pembelian barang oleh Instansi Pemerintah Desa (Dana Desa)","1,5%","PPh Pasal 22","UU 7/1983 jo. UU 36/2008 Pasal 22; PMK 17/2024",Berlaku,2024-03-01,,"Tidak final"
-"PPh PASAL 23 — HASIL/KEUANGAN",,,,,,,,,,,
-24-101-01,"Dividen","15%","PPh Pasal 23","UU 7/1983 jo. UU 36/2008 Pasal 23; PMK 141/2015",Berlaku,2015-12-31,,"Tidak final"
-24-102-01,"Bunga selain yang dikenakan PPh 4(2)","15%","PPh Pasal 23","UU 7/1983 jo. UU 36/2008 Pasal 23; PMK 141/2015",Berlaku,2015-12-31,,"Tidak final"
-24-103-01,"Royalti","15%","PPh Pasal 23","UU 7/1983 jo. UU 36/2008 Pasal 23; PMK 141/2015",Berlaku,2015-12-31,,"Tidak final"
-24-100-01,"Hadiah, penghargaan, bonus dan lainnya selain yang dipotong PPh 21(1)e","15%","PPh Pasal 23","UU 7/1983 jo. UU 36/2008 Pasal 23; PMK 141/2015",Berlaku,2015-12-31,,"Tidak final"
-24-100-02,"Sewa dan penghasilan lain sehubungan penggunaan harta (kecuali sewa tanah/bangunan yang telah dikenai PPh 4(2))","15%","PPh Pasal 23","UU 7/1983 jo. UU 36/2008 Pasal 23; PMK 141/2015",Berlaku,2015-12-31,,"Tidak final"
+"PPh PASAL 23 — HASIL/KEUANGAN",,,,,,,,
+24-101-01,"Dividen","15%","PPh Pasal 23","UU 7/1983 jo. UU 36/2008 Pasal 23; PMK 141/2015",Historis,2015-12-31,2022-01-01,"Tidak final; HISTORIS — pasca-UU HPP (efektif 2022) dividen bukan objek PPh 23; dividen dalam negeri kena PPh 4(2) final 10% dengan syarat investasi"
+24-102-01,"Bunga selain yang dikenakan PPh 4(2)","15%","PPh Pasal 23","UU 7/1983 jo. UU 36/2008 Pasal 23; PMK 141/2015",Historis,2015-12-31,2022-01-01,"Tidak final; HISTORIS — pasca-UU HPP (efektif 2022) imbalan bunga dari debitor dalam negeri bukan objek PPh 23"
+24-103-01,"Royalti","15%","PPh Pasal 23","UU 7/1983 jo. UU 36/2008 Pasal 23; PMK 141/2015",Historis,2015-12-31,2022-01-01,"Tidak final; HISTORIS — pasca-UU HPP (efektif 2022) royalti tidak lagi termasuk objek pemotongan PPh 23"
+24-100-01,"Hadiah, penghargaan, bonus dan lainnya selain yang dipotong PPh 21(1)e","25%","PPh Pasal 23","UU 7/1983 jo. UU 7/2021 (HPP) Pasal 23(1)(c); PMK 141/2015",Berlaku,2022-01-01,,"Tidak final. Tarif naik 15%->25% sejak UU HPP (YA 2022)"
+24-100-02,"Sewa dan penghasilan lain sehubungan penggunaan harta (kecuali sewa tanah/bangunan yang telah dikenai PPh 4(2))","2%","PPh Pasal 23","UU 7/1983 jo. UU 36/2008 Pasal 23 ayat (1) huruf c angka 2; PMK 141/2015; KEP-143/PJ/2022",Berlaku,2022-02-21,,"Tidak final; 4% tanpa NPWP (pengali Pasal 23 ayat (1a)); tarif 15% sebelumnya adalah tarif umum era UU 7/1983 — dikoreksi audit 2026-09-05"
 24-105-01,"Bunga pinjaman via fintech/P2P lending yang diterima pemberi pinjaman","15%","PPh Pasal 23","UU 7/1983 jo. UU 36/2008 Pasal 23; PMK 141/2015; PMK 84/2022",Berlaku,2022-06-06,,"Tidak final"
-"PPh PASAL 23 — JASA LAINNYA (TARIF 2%)",,,,,,,,,,,
+"PPh PASAL 23 — JASA LAINNYA (TARIF 2%)",,,,,,,,
 24-104-01,"Jasa Teknik","2%","PPh Pasal 23","UU 7/1983 jo. UU 36/2008 Pasal 23 ayat (1) huruf c; PMK 141/2015; KEP-143/PJ/2022",Berlaku,2022-02-21,,"Tidak final"
 24-104-02,"Jasa Manajemen","2%","PPh Pasal 23","UU 7/1983 jo. UU 36/2008 Pasal 23 ayat (1) huruf c; PMK 141/2015; KEP-143/PJ/2022",Berlaku,2022-02-21,,"Tidak final"
 24-104-03,"Jasa Konsultan","2%","PPh Pasal 23","UU 7/1983 jo. UU 36/2008 Pasal 23 ayat (1) huruf c; PMK 141/2015; KEP-143/PJ/2022",Berlaku,2022-02-21,,"Termasuk konsultan pajak, manajemen, dll"
@@ -113,10 +113,10 @@ kode_objek_pajak,jenis_transaksi,tarif,jenis_pajak,dasar_aturan,status_berlaku,t
 24-104-67,"Jasa pemasaran dengan media Voucer oleh Penyelenggara Voucer","2%","PPh Pasal 23","UU 7/1983 jo. UU 36/2008 Pasal 23 ayat (1) huruf c; PMK 141/2015; KEP-143/PJ/2022",Berlaku,2022-02-21,,"Tidak final"
 24-104-68,"Jasa layanan transaksi pembayaran distribusi Voucer","2%","PPh Pasal 23","UU 7/1983 jo. UU 36/2008 Pasal 23 ayat (1) huruf c; PMK 141/2015; KEP-143/PJ/2022",Berlaku,2022-02-21,,"Tidak final"
 24-104-69,"Jasa program loyalitas/penghargaan pelanggan (Consumer Loyalty/Reward Program) oleh Penyelenggara Voucer","2%","PPh Pasal 23","UU 7/1983 jo. UU 36/2008 Pasal 23 ayat (1) huruf c; PMK 141/2015; KEP-143/PJ/2022",Berlaku,2022-02-21,,"Tidak final"
-"PPh PASAL 4(2) — PAJAK FINAL",,,,,,,,,,,
+"PPh PASAL 4(2) — PAJAK FINAL",,,,,,,,
 28-403-01,"Persewaan Tanah dan/atau Bangunan","10%","PPh Pasal 4(2)","UU 7/1983 jo. UU 36/2008 Pasal 4(2); PP 8/2024",Berlaku,2024-03-01,,"FINAL; objek mengandung unsur tanah"
 28-403-02,"Persewaan Tanah dan/atau Bangunan","10%","PPh Pasal 4(2)","UU 7/1983 jo. UU 36/2008 Pasal 4(2); PP 8/2024",Berlaku,2024-03-01,,"FINAL"
-28-402-01,"Pengalihan Hak atas Tanah dan/atau Bangunan","5%","PPh Pasal 4(2)","UU 7/1983 jo. UU 36/2008 Pasal 4(2); PP 8/2024",Berlaku,2024-03-01,,"FINAL"
+28-402-01,"Pengalihan Hak atas Tanah dan/atau Bangunan","2,5%","PPh Pasal 4(2)","UU 7/1983 jo. UU 36/2008 Pasal 4(2); PP 34/2016 jo. PP 8/2024",Berlaku,2024-03-01,,"FINAL. Tarif 2,5% sejak PP 34/2016 (5% era lama PP 29/1996 telah diubah)"
 28-402-02,"Pengalihan rumah sederhana/rusun oleh WP pengembang","1%","PPh Pasal 4(2)","UU 7/1983 jo. UU 36/2008 Pasal 4(2); PP 8/2024",Berlaku,2024-03-01,,"FINAL; usaha pokok mengalihkan hak"
 28-402-03,"Pengalihan hak untuk kepentingan umum (pemerintah/BUMN/BUMD)","0%","PPh Pasal 4(2)","UU 7/1983 jo. UU 36/2008 Pasal 4(2); PP 8/2024",Berlaku,2024-03-01,,"FINAL; pengadaan tanah untuk kepentingan umum"
 28-409-01,"Perencanaan Konstruksi (Dengan Kualifikasi Usaha) — disetor sendiri","4%","PPh Pasal 4(2)","UU 7/1983 jo. UU 36/2008 Pasal 4(2); PP 8/2024",Berlaku,2024-03-01,,"FINAL"
@@ -172,7 +172,7 @@ kode_objek_pajak,jenis_transaksi,tarif,jenis_pajak,dasar_aturan,status_berlaku,t
 28-421-05,"Participating Interest Eksploitasi Hulu Migas (variasi)","Sesuai tarif","PPh Pasal 4(2)","UU 7/1983 jo. UU 36/2008 Pasal 4(2); PP 8/2024",Berlaku,2024-03-01,,"FINAL"
 28-499-01,"Jasa Maklon Internasional (Produksi Mainan Anak)","Sesuai tarif","PPh Pasal 4(2)","UU 7/1983 jo. UU 36/2008 Pasal 4(2); PP 8/2024",Berlaku,2024-03-01,,"FINAL"
 28-499-02,"Penghasilan sehubungan dengan kerja sama dengan Lembaga Pengelola Investasi (LPI)","Sesuai tarif","PPh Pasal 4(2)","UU 7/1983 jo. UU 36/2008 Pasal 4(2); PP 8/2024",Berlaku,2024-03-01,,"FINAL"
-"PPh PASAL 26 — WP LUAR NEGERI",,,,,,,,,,,
+"PPh PASAL 26 — WP LUAR NEGERI",,,,,,,,
 27-101-01,"Dividen (PPh Pasal 26)","20% (atau sesuai P3B/SKD)","PPh Pasal 26","UU 7/1983 jo. UU 36/2008 Pasal 26",Berlaku,2008-10-08,,"Tidak final; tarif bisa lebih rendah sesuai P3B"
 27-102-01,"Bunga selain Bunga Obligasi (PPh Pasal 26)","20% (atau sesuai P3B/SKD)","PPh Pasal 26","UU 7/1983 jo. UU 36/2008 Pasal 26",Berlaku,2008-10-08,,"Tidak final"
 27-102-02,"Premi Swap dan Transaksi Lindung Nilai Lainnya (PPh Pasal 26)","20%","PPh Pasal 26","UU 7/1983 jo. UU 36/2008 Pasal 26",Berlaku,2008-10-08,,"Tidak final"
@@ -186,11 +186,11 @@ kode_objek_pajak,jenis_transaksi,tarif,jenis_pajak,dasar_aturan,status_berlaku,t
 27-100-06,"Premi Asuransi/Reasuransi (PPh Pasal 26)","20%","PPh Pasal 26","UU 7/1983 jo. UU 36/2008 Pasal 26",Berlaku,2008-10-08,,"Tidak final"
 27-105-01,"Penghasilan Kena Pajak BUT setelah Pajak (PPh Pasal 26)","20%","PPh Pasal 26","UU 7/1983 jo. UU 36/2008 Pasal 26",Berlaku,2008-10-08,,"Tidak final"
 27-107-01,"Bunga pinjaman via fintech/P2P lending WP LN (PPh Pasal 26)","20%","PPh Pasal 26","UU 7/1983 jo. UU 36/2008 Pasal 26; PMK 84/2022",Berlaku,2022-06-06,,"Tidak final"
-"PPh PASAL 15 — SEKTOR TERTENTU",,,,,,,,,,,
+"PPh PASAL 15 — SEKTOR TERTENTU",,,,,,,,
 28-410-01,"Imbalan pengangkutan orang/barang oleh perusahaan pelayaran DN","Sesuai tarif","PPh Pasal 15","UU 7/1983 jo. UU 36/2008 Pasal 15",Berlaku,2008-10-08,,"Final/tidak final sesuai ketentuan"
 28-410-02,"Imbalan yang dibayarkan/terutang kepada perusahaan pelayaran DN","Sesuai tarif","PPh Pasal 15","UU 7/1983 jo. UU 36/2008 Pasal 15",Berlaku,2008-10-08,,
 28-411-01,"Imbalan kepada perusahaan pelayaran/penerbangan LN (selain charter)","2,64% / 4,8%","PPh Pasal 15","UU 7/1983 jo. UU 36/2008 Pasal 15",Berlaku,2008-10-08,,"Final"
 28-411-02,"Imbalan charter kapal/pesawat ke perusahaan LN melalui BUT","Sesuai tarif","PPh Pasal 15","UU 7/1983 jo. UU 36/2008 Pasal 15",Berlaku,2008-10-08,,
 28-413-01,"Penghasilan WP LN yang punya kantor perwakilan dagang di Indonesia","Sesuai tarif","PPh Pasal 15","UU 7/1983 jo. UU 36/2008 Pasal 15",Berlaku,2008-10-08,,
-28-499-01,"Jasa Maklon Internasional (Produksi Mainak Anak)","Sesuai tarif","PPh Pasal 15","UU 7/1983 jo. UU 36/2008 Pasal 15",Berlaku,2008-10-08,,
+28-499-01,"Jasa Maklon Internasional (Produksi Mainan Anak)","Sesuai tarif","PPh Pasal 15","UU 7/1983 jo. UU 36/2008 Pasal 15",Dicabut,2008-10-08,2024-03-01,"Rezim lama PPh 15; sejak 2024-03-01 kode yang sama dipakai rezim PPh 4(2) FINAL (PP 8/2024) — lihat baris 28-499-01 PPh Pasal 4(2)"
 29-101-01,"Imbalan charter pesawat UD yang dibayarkan kepada perusahaan penerbangan DN oleh pemotong pajak","Sesuai tarif","PPh Pasal 15","UU 7/1983 jo. UU 36/2008 Pasal 15",Berlaku,2008-10-08,,

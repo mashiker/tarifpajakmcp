@@ -1,10 +1,10 @@
 {
   "api": "tarif-pajak-id",
   "version": "v1",
-  "generated": "2026-08-29T07:16:55.000Z",
+  "generated": "2026-09-05T23:07:01.000Z",
   "data": {
     "id": "bphtb-pengalihan-dinkes",
-    "category": "Pajak Daerah",
+    "category": "BPHTB",
     "taxType": "BPHTB",
     "transactionType": "Pengalihan Hak untuk Kepentingan Umum",
     "description": "BPHTB yang tidak dipungut atas pengalihan hak atas tanah dan/atau bangunan untuk kepentingan umum yang dilakukan oleh pemerintah.",
@@ -23,7 +23,7 @@
       {
         "regulation": "UU 1/2022 (HKPD)",
         "article": "Pasal 84",
-        "sourceUrl": "https://peraturan.bpk.go.id/Details/186730/uu-no-1-tahun-2022"
+        "sourceUrl": "https://peraturan.bpk.go.id/Details/195696/uu-no-1-tahun-2022"
       }
     ],
     "supersedes": [],

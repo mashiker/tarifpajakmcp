@@ -1,7 +1,7 @@
 {
   "api": "tarif-pajak-id",
   "version": "v1",
-  "generated": "2026-08-29T07:16:55.000Z",
+  "generated": "2026-09-05T23:07:01.000Z",
   "data": {
     "id": "pp-94-2010",
     "number": "94",
@@ -13,15 +13,17 @@
     "effectiveDate": "2011-01-01",
     "sourceUrl": "https://peraturan.bpk.go.id/Details/44269/pp-no-94-tahun-2010",
     "status": "dicabut",
-    "description": "PP lama mengatur PPh 22. Digantikan oleh PP 60/2023 sejak 1 Januari 2024.",
+    "description": "PP lama mengatur perhitungan PPh 22 dan pemungut PPh 22. Implementasi pemungutan PPh 22 saat ini tidak lagi pada tingkat PP: tarif dan tata cara pemungutannya diatur dengan Peraturan Menteri Keuangan berdasarkan UU PPh Pasal 22 — kini PMK 51/PMK.010/2025 (penerus PMK 34/PMK.010/2017 jo. PMK 41/PMK.010/2022 yang dicabut sejak 2025). Catatan audit 2026-09-05: referensi lama 'digantikan PP 60/2023' adalah regulasi fiktif — PP 60/2023 sebenarnya tentang penambahan penyertaan modal negara ke PT Bahana Pembinaan Usaha Indonesia (Persero), bukan peraturan PPh.",
     "relevantArticles": "Pasal 2, 3, 4",
     "relatedRegulations": [
-      "pp-60-2023"
+      "pmk-51-2025"
     ],
     "referencingEntries": [
+      "pbb-perkebunan",
+      "pbb-kehutanan",
+      "pbb-pertambangan",
       "pph-21-progressive-uulama1994",
-      "pph-21-ptkp-1995",
-      "pph-22-pre2024"
+      "pph-21-ptkp-1995"
     ]
   }
 }

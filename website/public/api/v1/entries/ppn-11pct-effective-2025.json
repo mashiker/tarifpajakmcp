@@ -1,7 +1,7 @@
 {
   "api": "tarif-pajak-id",
   "version": "v1",
-  "generated": "2026-08-29T07:16:55.000Z",
+  "generated": "2026-09-05T23:07:01.000Z",
   "data": {
     "id": "ppn-11pct-effective-2025",
     "category": "PPN",
@@ -32,6 +32,11 @@
         "sourceUrl": "https://peraturan.bpk.go.id/Details/313574"
       },
       {
+        "regulation": "PMK 53/2025",
+        "article": "Perubahan atas PMK 11/2025 (Ketentuan Nilai Lain sebagai DPP dan Besaran Tertentu PPN)",
+        "sourceUrl": "https://peraturan.bpk.go.id/Details/326338/pmk-no-53-tahun-2025"
+      },
+      {
         "regulation": "UU 7/2021 (HPP)",
         "article": "Pasal 7 ayat (1)",
         "sourceUrl": "https://peraturan.bpk.go.id/Details/185162/uu-no-7-tahun-2021"
@@ -42,7 +47,7 @@
       "ppn-10pct"
     ],
     "supersededBy": [],
-    "notes": "UU HPP menaikkan tarif PPN dari 10% menjadi 11% (2022) lalu 12% (2025+). PMK 131/2024 menetapkan: BKP mewah (terutang PPnBM — kapal pesiar/pesiar pribadi, pesawat udara pribadi, rumah HJE > Rp 30 Miliar pada penyerahan pertama kali) dikenai 12% atas DPP penuh; selain barang mewah DPP nilai lain 11/12 sehingga efektif 11%. PMK 11/2025 (ditetapkan & diundangkan 4 Februari 2025, diubah PMK 53/2025) menegaskan skema DPP Nilai Lain dan Besaran Tertentu PPN sebagai penerus PMK 121/2015. Ekspor tetap 0%.",
+    "notes": "UU HPP menaikkan tarif PPN dari 10% menjadi 11% (2022) lalu 12% (2025+). PMK 131/2024 menetapkan: BKP mewah (terutang PPnBM — kapal pesiar/pesiar pribadi, pesawat udara pribadi, rumah HJE > Rp 30 Miliar pada penyerahan pertama kali) dikenai 12% atas DPP penuh; selain barang mewah DPP nilai lain 11/12 sehingga efektif 11%. PMK 11/2025 (ditetapkan & diundangkan 4 Februari 2025, diubah PMK 53/2025) menegaskan skema DPP Nilai Lain dan Besaran Tertentu PPN sebagai penerus PMK 121/2015. Untuk impor dan PMSE, PMK 131/2024 menambah kategori BKP mewah: antara lain mobil mewah, sepeda motor dengan kapasitas mesin 250 cc atau lebih, dan perhiasan/logam mulia dengan HJE Rp 5.000.000 atau lebih per lapak — dikenai 12% penuh atas harga penuh tanpa DPP nilai lain. Ekspor tetap 0%.",
     "examples": [
       {
         "scenario": "Penjualan BKP selain barang mewah Rp 1.200.000",
@@ -58,7 +63,7 @@
       "dpp-nilai-lain",
       "berlaku"
     ],
-    "lastVerified": "2026-08-28",
+    "lastVerified": "2026-09-05",
     "relatedEntries": {
       "supersedes": [
         "ppn-11pct-2022",

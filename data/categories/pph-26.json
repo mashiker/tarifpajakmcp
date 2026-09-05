@@ -96,10 +96,6 @@
           "sourceUrl": "https://peraturan.bpk.go.id/Details/185162/uu-no-7-tahun-2021"
         },
         {
-          "regulation": "PP 60/2023",
-          "article": "Pasal 5"
-        },
-        {
           "regulation": "PER-23/PJ/2020",
           "article": "Lampiran (kode objek pajak PPh Pasal 26)",
           "sourceUrl": "https://pajak.go.id/sites/default/files/2021-01/Lampiran%20PER23PJ2020.pdf"
@@ -107,7 +103,7 @@
       ],
       "supersedes": [],
       "supersededBy": [],
-      "notes": "Tarif P3B bervariasi: Singapura 15%, Jepang 15%, Belanda 10%, Mauritius 10%, dll. Tarif dapat lebih rendah jika WP luar negeri memenuhi syarat beneficial owner dan menyertakan Certificate of Residence (CoR). Kode objek pajak bukti potong PPh 26 atas dividen: 27-101-01 (kode 24-101-01 adalah kode PPh 23, bukan PPh 26).",
+      "notes": "Tarif P3B bervariasi: Singapura 10% (kepemilikan saham minimal 25% + beneficial owner) atau 15% (lainnya) menurut P3B terbaru yang efektif sejak 1 Januari 2022; Jepang 15%; Belanda 10%; Mauritius 10%; dll. Tarif dapat lebih rendah jika WP luar negeri memenuhi syarat beneficial owner dan menyertakan Certificate of Residence (CoR). Kode objek pajak bukti potong PPh 26 atas dividen: 27-101-01 (kode 24-101-01 adalah kode PPh 23, bukan PPh 26).",
       "tags": [
         "pph-26",
         "dividen",
@@ -155,10 +151,6 @@
           "sourceUrl": "https://peraturan.bpk.go.id/Details/185162/uu-no-7-tahun-2021"
         },
         {
-          "regulation": "PP 60/2023",
-          "article": "Pasal 5"
-        },
-        {
           "regulation": "PER-23/PJ/2020",
           "article": "Lampiran (kode objek pajak PPh Pasal 26)",
           "sourceUrl": "https://pajak.go.id/sites/default/files/2021-01/Lampiran%20PER23PJ2020.pdf"
@@ -166,7 +158,7 @@
       ],
       "supersedes": [],
       "supersededBy": [],
-      "notes": "Tarif P3B bervariasi untuk bunga: Singapura 15%, Jepang 10%, Belanda 10%, Hong Kong 10%. Bunga pinjaman luar negeri tertentu dapat dibebaskan berdasarkan P3B. Kode objek pajak bukti potong PPh 26 atas bunga: 27-102-01 (kode 24-102-01 adalah kode PPh 23, bukan PPh 26).",
+      "notes": "Tarif P3B bervariasi untuk bunga: Singapura 10% (P3B terbaru efektif 1 Januari 2022), Jepang 10%, Belanda 10%, Hong Kong 10%. Bunga pinjaman luar negeri tertentu dapat dibebaskan berdasarkan P3B. Kode objek pajak bukti potong PPh 26 atas bunga: 27-102-01 (kode 24-102-01 adalah kode PPh 23, bukan PPh 26).",
       "tags": [
         "pph-26",
         "bunga",
@@ -214,10 +206,6 @@
           "sourceUrl": "https://peraturan.bpk.go.id/Details/185162/uu-no-7-tahun-2021"
         },
         {
-          "regulation": "PP 60/2023",
-          "article": "Pasal 5"
-        },
-        {
           "regulation": "PER-23/PJ/2020",
           "article": "Lampiran (kode objek pajak PPh Pasal 26)",
           "sourceUrl": "https://pajak.go.id/sites/default/files/2021-01/Lampiran%20PER23PJ2020.pdf"
@@ -225,7 +213,7 @@
       ],
       "supersedes": [],
       "supersededBy": [],
-      "notes": "Tarif P3B bervariasi untuk royalti: Singapura 15%, Jepang 10%, Belanda 10%, Amerika 10%. Definisi royalti mencakup penggunaan hak cipta, paten, merek dagang, dll. Kode objek pajak bukti potong PPh 26 atas royalti: 27-103-01 (kode 24-103-01 adalah kode PPh 23, bukan PPh 26).",
+      "notes": "Tarif P3B bervariasi untuk royalti: Singapura 10%/8% (P3B terbaru efektif 1 Januari 2022), Jepang 10%, Belanda 10%, Amerika 10%. Definisi royalti mencakup penggunaan hak cipta, paten, merek dagang, dll. Kode objek pajak bukti potong PPh 26 atas royalti: 27-103-01 (kode 24-103-01 adalah kode PPh 23, bukan PPh 26).",
       "tags": [
         "pph-26",
         "royalti",
@@ -269,12 +257,8 @@
       "legalBasis": [
         {
           "regulation": "UU 7/2021 (HPP)",
-          "article": "Pasal 26 ayat (2)",
+          "article": "Pasal 26 ayat (1) huruf d (sewa) dan huruf e (jasa teknik, manajemen, konstruksi, konsultan)",
           "sourceUrl": "https://peraturan.bpk.go.id/Details/185162/uu-no-7-tahun-2021"
-        },
-        {
-          "regulation": "PP 60/2023",
-          "article": "Pasal 5"
         }
       ],
       "supersedes": [],
@@ -301,39 +285,12 @@
       "category": "PPh",
       "taxType": "PPh 26",
       "transactionType": "Penghasilan BUT (Bentuk Usaha Tetap)",
-      "description": "Pemotongan PPh atas penghasilan yang diterima atau diperoleh BUT dari WP luar negeri. BUT diperlakukan sebagai WP dalam negeri dan dikenakan tarif Pasal 17 ditambah pajak cabang (branch profit tax) 20%.",
+      "description": "PPh atas penghasilan yang diterima atau diperoleh BUT dari WP luar negeri. BUT diperlakukan sebagai WP dalam negeri dan dikenai PPh badan flat 22% atas PKP (Pasal 17 ayat (1) huruf b UU HPP), ditambah branch profit tax 20% atas laba setelah pajak yang dikirim ke kantor pusat (Pasal 17 ayat (1) huruf c), dengan pengecualian untuk laba yang diinvestasikan kembali di Indonesia.",
       "rate": {
-        "type": "progressive",
-        "value": "Tarif Pasal 17 + Branch Profit Tax 20%",
-        "brackets": [
-          {
-            "min": 0,
-            "max": 60000000,
-            "rate": 5
-          },
-          {
-            "min": 60000000,
-            "max": 250000000,
-            "rate": 15
-          },
-          {
-            "min": 250000000,
-            "max": 500000000,
-            "rate": 25
-          },
-          {
-            "min": 500000000,
-            "max": 5000000000,
-            "rate": 30
-          },
-          {
-            "min": 5000000000,
-            "max": null,
-            "rate": 35
-          }
-        ]
+        "type": "percentage",
+        "value": 22
       },
-      "taxBase": "PKP BUT + laba setelah pajak (untuk branch profit tax)",
+      "taxBase": "PKP BUT dikenai PPh badan 22%; ditambah branch profit tax 20% atas PKP setelah dikurangi PPh terutang yang diambil/dikirim ke kantor pusat",
       "payer": "BUT (perusahaan luar negeri yang beroperasi di Indonesia)",
       "recipient": "Negara",
       "withholder": null,
@@ -343,29 +300,33 @@
       "legalBasis": [
         {
           "regulation": "UU 7/2021 (HPP)",
-          "article": "Pasal 20 ayat (1)",
+          "article": "Pasal 17 ayat (1) huruf b",
           "sourceUrl": "https://peraturan.bpk.go.id/Details/185162/uu-no-7-tahun-2021"
         },
         {
-          "regulation": "PP 60/2023",
-          "article": "Pasal 5 ayat (3)"
+          "regulation": "UU 7/2021 (HPP)",
+          "article": "Pasal 17 ayat (1) huruf c (branch profit tax)"
+        },
+        {
+          "regulation": "UU 7/2021 (HPP)",
+          "article": "Pasal 26 ayat (1) huruf a (pemotongan atas pengiriman laba)"
         }
       ],
       "supersedes": [],
       "supersededBy": [],
-      "notes": "BUT dikenakan PPh normal (Pasal 17) atas laba usaha + Branch Profit Tax 20% atas laba setelah pajak yang dikirim ke kantor pusat. Beberapa P3B mengurangi atau menghapus branch profit tax. Tarif progresif mengikuti Pasal 17 ayat (1) huruf a pasca-UU HPP: 5% s.d. Rp 60 juta; 15% >60-250 juta; 25% >250-500 juta; 30% >500 juta-5 miliar; 35% >5 miliar.",
+      "notes": "BUT adalah WP badan sehingga dikenai PPh badan FLAT 22% (Pasal 17 ayat (1) huruf b UU HPP) atas PKP — BUKAN tarif progresif orang pribadi Pasal 17 ayat (1) huruf a. Selain itu dikenai branch profit tax (BPT) 20% atas PKP setelah dikurangi PPh terutang yang diambil/dikirim/dialihkan ke kantor pusat (Pasal 17 ayat (1) huruf c), dengan pengecualian bagi laba yang diinvestasikan kembali di Indonesia untuk kegiatan usaha, perdagangan, atau proyek. P3B dapat menurunkan tarif BPT (mis. P3B Indonesia-Singapura terbaru: BPT 10%).",
       "tags": [
         "pph-26",
         "but",
         "branch-profit-tax",
         "berlaku"
       ],
-      "lastVerified": "2026-08-28",
+      "lastVerified": "2026-09-05",
       "examples": [
         {
-          "scenario": "Penghasilan BUT (Bentuk Usaha Tetap) PKP Rp 100.000.000",
-          "calculation": "Hitung per lapisan progresif",
-          "result": "Pajak = jumlah dari setiap lapisan"
+          "scenario": "PKP BUT Rp 100.000.000, seluruh laba setelah pajak dikirim ke kantor pusat",
+          "calculation": "PPh badan: 22% × 100jt = 22jt. Laba setelah pajak = 78jt. BPT: 20% × 78jt",
+          "result": "PPh = Rp 22.000.000 + BPT Rp 15.600.000 = Rp 37.600.000 (kecuali laba diinvestasikan kembali di Indonesia)"
         }
       ]
     },
@@ -403,7 +364,7 @@
       ],
       "supersedes": [],
       "supersededBy": [],
-      "notes": "Tarif P3B bervariasi per negara. Contoh: Singapura 10-15%, Jepang 7-15%, Belanda 5-15%, Malaysia 10-15%, Australia 10-15%, UK 10-15%, US 10-15%, China 10%, India 10%, Korea 10-15%. Wajib disertai Certificate of Residence (CoR).",
+      "notes": "Tarif P3B bervariasi per negara. Contoh P3B Indonesia-Singapura terbaru (efektif 1 Januari 2022): dividen 10% (kepemilikan minimal 25%) atau 15%, bunga 10%, royalti 10%/8%, branch profit tax 10%. Contoh lain: Jepang 7-15%, Belanda 5-15%, Malaysia 10-15%, Australia 10-15%, UK 10-15%, US 10-15%, China 10%, India 10%, Korea 10-15%. Wajib disertai Certificate of Residence (CoR).",
       "examples": [
         {
           "scenario": "Dividen ke residen Singapura Rp 100.000.000",

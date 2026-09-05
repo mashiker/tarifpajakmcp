@@ -1,45 +1,18 @@
 {
   "api": "tarif-pajak-id",
   "version": "v1",
-  "generated": "2026-08-29T07:16:55.000Z",
+  "generated": "2026-09-05T23:07:01.000Z",
   "data": {
     "id": "pph-26-but",
     "category": "PPh",
     "taxType": "PPh 26",
     "transactionType": "Penghasilan BUT (Bentuk Usaha Tetap)",
-    "description": "Pemotongan PPh atas penghasilan yang diterima atau diperoleh BUT dari WP luar negeri. BUT diperlakukan sebagai WP dalam negeri dan dikenakan tarif Pasal 17 ditambah pajak cabang (branch profit tax) 20%.",
+    "description": "PPh atas penghasilan yang diterima atau diperoleh BUT dari WP luar negeri. BUT diperlakukan sebagai WP dalam negeri dan dikenai PPh badan flat 22% atas PKP (Pasal 17 ayat (1) huruf b UU HPP), ditambah branch profit tax 20% atas laba setelah pajak yang dikirim ke kantor pusat (Pasal 17 ayat (1) huruf c), dengan pengecualian untuk laba yang diinvestasikan kembali di Indonesia.",
     "rate": {
-      "type": "progressive",
-      "value": "Tarif Pasal 17 + Branch Profit Tax 20%",
-      "brackets": [
-        {
-          "min": 0,
-          "max": 60000000,
-          "rate": 5
-        },
-        {
-          "min": 60000000,
-          "max": 250000000,
-          "rate": 15
-        },
-        {
-          "min": 250000000,
-          "max": 500000000,
-          "rate": 25
-        },
-        {
-          "min": 500000000,
-          "max": 5000000000,
-          "rate": 30
-        },
-        {
-          "min": 5000000000,
-          "max": null,
-          "rate": 35
-        }
-      ]
+      "type": "percentage",
+      "value": 22
     },
-    "taxBase": "PKP BUT + laba setelah pajak (untuk branch profit tax)",
+    "taxBase": "PKP BUT dikenai PPh badan 22%; ditambah branch profit tax 20% atas PKP setelah dikurangi PPh terutang yang diambil/dikirim ke kantor pusat",
     "payer": "BUT (perusahaan luar negeri yang beroperasi di Indonesia)",
     "recipient": "Negara",
     "withholder": null,
@@ -49,29 +22,33 @@
     "legalBasis": [
       {
         "regulation": "UU 7/2021 (HPP)",
-        "article": "Pasal 20 ayat (1)",
+        "article": "Pasal 17 ayat (1) huruf b",
         "sourceUrl": "https://peraturan.bpk.go.id/Details/185162/uu-no-7-tahun-2021"
       },
       {
-        "regulation": "PP 60/2023",
-        "article": "Pasal 5 ayat (3)"
+        "regulation": "UU 7/2021 (HPP)",
+        "article": "Pasal 17 ayat (1) huruf c (branch profit tax)"
+      },
+      {
+        "regulation": "UU 7/2021 (HPP)",
+        "article": "Pasal 26 ayat (1) huruf a (pemotongan atas pengiriman laba)"
       }
     ],
     "supersedes": [],
     "supersededBy": [],
-    "notes": "BUT dikenakan PPh normal (Pasal 17) atas laba usaha + Branch Profit Tax 20% atas laba setelah pajak yang dikirim ke kantor pusat. Beberapa P3B mengurangi atau menghapus branch profit tax. Tarif progresif mengikuti Pasal 17 ayat (1) huruf a pasca-UU HPP: 5% s.d. Rp 60 juta; 15% >60-250 juta; 25% >250-500 juta; 30% >500 juta-5 miliar; 35% >5 miliar.",
+    "notes": "BUT adalah WP badan sehingga dikenai PPh badan FLAT 22% (Pasal 17 ayat (1) huruf b UU HPP) atas PKP — BUKAN tarif progresif orang pribadi Pasal 17 ayat (1) huruf a. Selain itu dikenai branch profit tax (BPT) 20% atas PKP setelah dikurangi PPh terutang yang diambil/dikirim/dialihkan ke kantor pusat (Pasal 17 ayat (1) huruf c), dengan pengecualian bagi laba yang diinvestasikan kembali di Indonesia untuk kegiatan usaha, perdagangan, atau proyek. P3B dapat menurunkan tarif BPT (mis. P3B Indonesia-Singapura terbaru: BPT 10%).",
     "tags": [
       "pph-26",
       "but",
       "branch-profit-tax",
       "berlaku"
     ],
-    "lastVerified": "2026-08-28",
+    "lastVerified": "2026-09-05",
     "examples": [
       {
-        "scenario": "Penghasilan BUT (Bentuk Usaha Tetap) PKP Rp 100.000.000",
-        "calculation": "Hitung per lapisan progresif",
-        "result": "Pajak = jumlah dari setiap lapisan"
+        "scenario": "PKP BUT Rp 100.000.000, seluruh laba setelah pajak dikirim ke kantor pusat",
+        "calculation": "PPh badan: 22% × 100jt = 22jt. Laba setelah pajak = 78jt. BPT: 20% × 78jt",
+        "result": "PPh = Rp 22.000.000 + BPT Rp 15.600.000 = Rp 37.600.000 (kecuali laba diinvestasikan kembali di Indonesia)"
       }
     ],
     "relatedEntries": {

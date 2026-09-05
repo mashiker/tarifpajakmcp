@@ -1,7 +1,7 @@
 {
   "api": "tarif-pajak-id",
   "version": "v1",
-  "generated": "2026-08-29T07:16:55.000Z",
+  "generated": "2026-09-05T23:07:01.000Z",
   "data": {
     "id": "pmk-131-2024",
     "number": "131",
@@ -28,7 +28,8 @@
       "ppn-impor-bkp",
       "ppn-pmse",
       "ppn-jasa-tenaga-listrik",
-      "ppn-jasa-telekomunikasi"
+      "ppn-jasa-telekomunikasi",
+      "ppn-dpp-penghitungan"
     ]
   }
 }

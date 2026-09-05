@@ -1,7 +1,7 @@
 {
   "api": "tarif-pajak-id",
   "version": "v1",
-  "generated": "2026-08-29T07:16:55.000Z",
+  "generated": "2026-09-05T23:07:01.000Z",
   "data": {
     "id": "pph-21-shu-koperasi",
     "category": "PPh",
@@ -24,15 +24,11 @@
         "regulation": "UU 7/2021 (HPP)",
         "article": "Pasal 4 ayat (3) huruf f",
         "sourceUrl": "https://peraturan.bpk.go.id/Details/185162/uu-no-7-tahun-2021"
-      },
-      {
-        "regulation": "PP 60/2023",
-        "article": "Pasal 6"
       }
     ],
     "supersedes": [],
     "supersededBy": [],
-    "notes": "SHU koperasi yang dibayarkan kepada anggota WP OP dikenakan PPh final 0% (bebas pajak). Fasilitas ini diberikan untuk mendukung perkembangan koperasi.",
+    "notes": "SHU koperasi yang dibayarkan kepada anggota WP OP dikenakan PPh final 0% (bebas pajak, dikecualikan dari objek). Fasilitas ini diberikan untuk mendukung perkembangan koperasi.",
     "tags": [
       "pph-21",
       "shu",

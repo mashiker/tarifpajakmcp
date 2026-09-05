@@ -7,14 +7,17 @@
       "id": "pajak-daerah-hotel",
       "category": "Pajak Daerah",
       "taxType": "Pajak Daerah",
-      "transactionType": "Pajak Hotel",
-      "description": "Pajak atas pelayanan hotel. UU 1/2022 hanya menetapkan tarif maksimum 10% (tidak ada tarif minimum); besaran pastinya ditetapkan Perda.",
+      "transactionType": "PBJT Makanan/Minuman yang Disajikan di Hotel (eks Pajak Hotel)",
+      "description": "Sejak UU 1/2022 (HKPD) TIDAK ADA lagi pajak daerah atas penginapan/kamar hotel ('Pajak Hotel' era UU 28/2009 dihapus; penginapan tidak termasuk objek pajak daerah). Hotel hanya terkena PBJT atas makanan/minuman yang disajikan dalam kegiatan usaha hotelnya, dengan tarif paling rendah 0,5% dan paling tinggi 10% dari nilai konsumsi; besaran pastinya ditetapkan Perda.",
       "rate": {
-        "type": "percentage",
-        "value": 10,
-        "effectiveRate": "Tarif maksimum 10% (Pasal 58 UU 1/2022); Perda menetapkan s.d. 10%, umumnya 10% hotel berbintang"
+        "type": "range",
+        "value": [
+          0.5,
+          10
+        ],
+        "effectiveRate": "PBJT makanan/minuman yang disajikan: 0,5%-10% dari nilai konsumsi (Pasal 58 ayat (1) UU 1/2022); Perda menetapkan, umumnya 10%"
       },
-      "taxBase": "Penerimaan hotel",
+      "taxBase": "Nilai konsumsi (makanan/minuman yang disajikan di hotel)",
       "payer": "WP Daerah",
       "recipient": "Pemerintah Daerah",
       "withholder": null,
@@ -24,25 +27,27 @@
       "legalBasis": [
         {
           "regulation": "UU 1/2022 (HKPD)",
-          "article": "Pasal 58 ayat (1)",
-          "sourceUrl": "https://peraturan.bpk.go.id/Details/189054/uu-no-1-tahun-2022"
+          "article": "Pasal 50-51 dan Pasal 58 ayat (1)",
+          "sourceUrl": "https://peraturan.bpk.go.id/Details/195696/uu-no-1-tahun-2022"
         }
       ],
       "supersedes": [],
       "supersededBy": [],
-      "notes": "Tarif maksimum 10% dari penerimaan. UU 1/2022 tidak menetapkan minimum; tarif ditetapkan Perda dalam koridor maksimum tersebut. Ketentuan PBJT UU 1/2022 berlaku penuh sejak 5 Januari 2023.",
+      "notes": "Historis: 'Pajak Hotel' (paling tinggi 10% dari penerimaan pelayanan hotel) berlaku pada rezim UU 28/2009 dan berakhir saat ketentuan UU 1/2022 berlaku. Pada rezim HKPD tidak ada lagi pajak atas penginapan; jasa perhotelan (kamar) juga bukan objek PPN (Bukan JKP). Yang dapat dipungut di hotel adalah PBJT atas makanan/minuman yang disajikan. Ketentuan PBJT UU 1/2022 berlaku penuh sejak 5 Januari 2023.",
       "examples": [
         {
-          "scenario": "Hotel bintang 4 Rp 2.000.000/malam",
-          "calculation": "10%×2jt",
-          "result": "Pajak=R200.000"
+          "scenario": "Makan/minum di restoran hotel Rp 2.000.000 (tarif Perda 10%)",
+          "calculation": "10% × 2.000.000",
+          "result": "Pajak = Rp 200.000 (khusus makanan/minuman yang disajikan, bukan tarif atas kamar)"
         }
       ],
       "tags": [
         "pajak-daerah",
-        "hotel"
+        "pbjt",
+        "hotel",
+        "restoran"
       ],
-      "lastVerified": "2026-05-28"
+      "lastVerified": "2026-09-05"
     },
     {
       "id": "pajak-daerah-restoran",
@@ -66,7 +71,7 @@
         {
           "regulation": "UU 1/2022 (HKPD)",
           "article": "Pasal 58 ayat (1)",
-          "sourceUrl": "https://peraturan.bpk.go.id/Details/189054/uu-no-1-tahun-2022"
+          "sourceUrl": "https://peraturan.bpk.go.id/Details/195696/uu-no-1-tahun-2022"
         }
       ],
       "supersedes": [],
@@ -76,7 +81,7 @@
         {
           "scenario": "Makan di restoran Rp 500.000",
           "calculation": "10%×500rb",
-          "result": "Pajak=R50.000"
+          "result": "Pajak = Rp 50.000"
         }
       ],
       "tags": [
@@ -90,14 +95,14 @@
       "category": "Pajak Daerah",
       "taxType": "Pajak Daerah",
       "transactionType": "Pajak Hiburan",
-      "description": "Pajak atas jasa pertunjukan/hiburan (bioskop, karaoke, dll). Tarif paling tinggi 10%; khusus jasa hiburan tertentu (diskotek, karaoke, klab malam, bar, mandi uap/spa, dan sejenisnya) diberlakukan tarif paling rendah 40% dan paling tinggi 75% dari tarif maksimum tersebut (efektif 4%-7,5%).",
+      "description": "Pajak atas jasa pertunjukan/hiburan (bioskop, karaoke, dll). Tarif paling rendah 0,5% dan paling tinggi 10% dari nilai konsumsi; khusus jasa hiburan tertentu (diskotek, karaoke, klab malam, bar, dan sejenisnya) diberlakukan tarif paling rendah 40% dan paling tinggi 75% dari tarif maksimum tersebut (efektif 4%-7,5%).",
       "rate": {
         "type": "range",
         "value": [
-          0,
+          0.5,
           10
         ],
-        "effectiveRate": "Hiburan umum: maks 10%. Jasa hiburan tertentu (Pasal 58 ayat (2)): 40%-75% × tarif maksimum 10% = efektif 4%-7,5%"
+        "effectiveRate": "Hiburan umum: 0,5%-10% (maks 10%). Jasa hiburan tertentu (Pasal 58 ayat (2)): 40%-75% × tarif maksimum 10% = efektif 4%-7,5%"
       },
       "taxBase": "Penerimaan / nilai jasa hiburan",
       "payer": "WP Daerah",
@@ -110,39 +115,37 @@
         {
           "regulation": "UU 1/2022 (HKPD)",
           "article": "Pasal 58 ayat (1)-(2)",
-          "sourceUrl": "https://peraturan.bpk.go.id/Details/189054/uu-no-1-tahun-2022"
+          "sourceUrl": "https://peraturan.bpk.go.id/Details/195696/uu-no-1-tahun-2022"
         }
       ],
       "supersedes": [],
       "supersededBy": [],
-      "notes": "Tarif maksimum 10% untuk jasa pertunjukan/hiburan umum. Khusus jasa hiburan pada diskotek, karaoke, klab malam, bar, mandi uap/spa, dan sejenisnya: tarif paling rendah 40% dan paling tinggi 75% DARI tarif maksimum (efektif 4%-7,5%). Ketentuan 40%-75% ini pernah diuji di Mahkamah Konstitusi (kasus tarif pajak hiburan) namun tetap berlaku. Angka 35% (era UU 28/2009) tidak lagi berlaku.",
+      "notes": "Tarif maksimum 10% untuk jasa pertunjukan/hiburan umum (paling rendah 0,5%). Khusus jasa hiburan pada diskotek, karaoke, klab malam, bar, dan sejenisnya: tarif paling rendah 40% dan paling tinggi 75% DARI tarif maksimum (efektif 4%-7,5%). Mandi uap/spa TIDAK termasuk lagi jasa hiburan: Putusan MK No. 19/PUU-XXII/2024 (diucapkan 3 Januari 2025) menyatakan frasa 'dan mandi uap/spa' dalam Pasal 55 ayat (1) huruf l UU 1/2022 bertentangan dengan UUD 1945 secara bersyarat sepanjang tidak dimaknai sebagai bagian dari jasa pelayanan kesehatan tradisional; namun dalil bahwa tarif 40%-75% diskriminatif ditolak, sehingga Pasal 58 ayat (2) tetap berlaku untuk jasa hiburan tertentu lainnya. Angka 35% (era UU 28/2009) tidak lagi berlaku.",
       "examples": [
         {
           "scenario": "Tiket bioskop Rp 75.000 (hiburan umum, tarif Perda 10%)",
           "calculation": "10%×75rb",
-          "result": "Pajak=R7.500"
+          "result": "Pajak = Rp 7.500"
         }
       ],
       "tags": [
         "pajak-daerah",
         "hiburan"
       ],
-      "lastVerified": "2026-05-28"
+      "lastVerified": "2026-09-05"
     },
     {
       "id": "pajak-daerah-reklame",
       "category": "Pajak Daerah",
       "taxType": "Pajak Daerah",
       "transactionType": "Pajak Reklame",
-      "description": "Pajak atas penyelenggaraan reklame.",
+      "description": "Pajak atas penyelenggaraan reklame. UU 1/2022 hanya menetapkan tarif maksimum 25% (Pasal 63 ayat (1)); besaran pastinya ditetapkan Perda.",
       "rate": {
-        "type": "range",
-        "value": [
-          5,
-          25
-        ]
+        "type": "percentage",
+        "value": 25,
+        "effectiveRate": "Tarif paling tinggi 25% dari NSR (Pasal 63 ayat (1) UU 1/2022); besaran pastinya ditetapkan Perda"
       },
-      "taxBase": "NJOR / nilai sewa reklame",
+      "taxBase": "NSR (Nilai Sewa Reklame)",
       "payer": "WP Daerah",
       "recipient": "Pemerintah Daerah",
       "withholder": null,
@@ -152,36 +155,36 @@
       "legalBasis": [
         {
           "regulation": "UU 1/2022 (HKPD)",
-          "article": "Pasal 60",
-          "sourceUrl": "https://peraturan.bpk.go.id/Details/189054/uu-no-1-tahun-2022"
+          "article": "Pasal 60 (objek); Pasal 63 ayat (1) (tarif maksimum)",
+          "sourceUrl": "https://peraturan.bpk.go.id/Details/195696/uu-no-1-tahun-2022"
         }
       ],
       "supersedes": [],
       "supersededBy": [],
-      "notes": "Tarif 5-25% dari NJOR.",
+      "notes": "Tarif paling tinggi 25% dari NSR (Nilai Sewa Reklame) — istilah UU 1/2022, menggantikan NJOR era UU 28/2009. UU tidak menetapkan tarif minimum; minimum tertentu hanya praktik beberapa Perda.",
       "examples": [
         {
-          "scenario": "Reklame NJOR Rp 20.000.000/tahun",
+          "scenario": "Reklame NSR Rp 20.000.000/tahun (tarif maksimum)",
           "calculation": "25%×20jt",
-          "result": "Pajak=R5.000.000"
+          "result": "Pajak = Rp 5.000.000"
         }
       ],
       "tags": [
         "pajak-daerah",
         "reklame"
       ],
-      "lastVerified": "2026-05-28"
+      "lastVerified": "2026-09-05"
     },
     {
       "id": "pajak-daerah-penerangan-jalan",
       "category": "Pajak Daerah",
       "taxType": "Pajak Daerah",
       "transactionType": "Pajak Penerangan Jalan",
-      "description": "Pajak atas penggunaan listrik PJU. Tarif maksimum 10% dari nilai tenaga listrik (Pasal 58 UU 1/2022).",
+      "description": "Pajak atas penggunaan listrik PJU. Tarif maksimum 10% dari nilai tenaga listrik (Pasal 63 ayat (1) UU 1/2022).",
       "rate": {
         "type": "percentage",
         "value": 10,
-        "effectiveRate": "Tarif maksimum 10% (Pasal 58 UU 1/2022); besaran pastinya ditetapkan Perda"
+        "effectiveRate": "Tarif maksimum 10% (Pasal 63 ayat (1) UU 1/2022); besaran pastinya ditetapkan Perda"
       },
       "taxBase": "Nilai tenaga listrik",
       "payer": "WP Daerah",
@@ -193,36 +196,36 @@
       "legalBasis": [
         {
           "regulation": "UU 1/2022 (HKPD)",
-          "article": "Pasal 58 ayat (1)",
-          "sourceUrl": "https://peraturan.bpk.go.id/Details/189054/uu-no-1-tahun-2022"
+          "article": "Pasal 63 ayat (1)",
+          "sourceUrl": "https://peraturan.bpk.go.id/Details/195696/uu-no-1-tahun-2022"
         }
       ],
       "supersedes": [],
       "supersededBy": [],
-      "notes": "Tarif maksimum 10% dari nilai tenaga listrik yang digunakan (sebelumnya maks 5% era UU 28/2009). Ketentuan PBJT UU 1/2022 berlaku penuh sejak 5 Januari 2023.",
+      "notes": "Tarif maksimum 10% dari nilai tenaga listrik yang digunakan. Catatan historis: UU 28/2009 juga sudah menetapkan maksimum 10% (bukan 5%). Ketentuan PPJ UU 1/2022 berlaku penuh sejak 5 Januari 2023.",
       "examples": [
         {
           "scenario": "Listrik PJU Rp 5.000.000/bulan",
           "calculation": "5%×5jt",
-          "result": "PPJ=R250.000"
+          "result": "PPJ = Rp 250.000"
         }
       ],
       "tags": [
         "pajak-daerah",
         "ppj"
       ],
-      "lastVerified": "2026-05-28"
+      "lastVerified": "2026-09-05"
     },
     {
       "id": "pajak-daerah-mineral-air",
       "category": "Pajak Daerah",
       "taxType": "Pajak Daerah",
       "transactionType": "Pajak MBLB",
-      "description": "Pajak atas pengambilan/eksploitasi mineral bukan logam dan batuan. Tarif maksimum 20% dari nilai jual penghasilan (NJP) per Pasal 58 UU 1/2022.",
+      "description": "Pajak atas pengambilan/eksploitasi mineral bukan logam dan batuan. Tarif maksimum 20% dari nilai jual penghasilan (NJP) per Pasal 63 ayat (1) UU 1/2022.",
       "rate": {
         "type": "percentage",
         "value": 20,
-        "effectiveRate": "Tarif maksimum 20% (Pasal 58 UU 1/2022); besaran pastinya ditetapkan Perda"
+        "effectiveRate": "Tarif maksimum 20% (Pasal 63 ayat (1) UU 1/2022); besaran pastinya ditetapkan Perda"
       },
       "taxBase": "NJP (Nilai Jual Penghasilan)",
       "payer": "WP Daerah",
@@ -234,40 +237,38 @@
       "legalBasis": [
         {
           "regulation": "UU 1/2022 (HKPD)",
-          "article": "Pasal 58",
-          "sourceUrl": "https://peraturan.bpk.go.id/Details/189054/uu-no-1-tahun-2022"
+          "article": "Pasal 63 ayat (1)",
+          "sourceUrl": "https://peraturan.bpk.go.id/Details/195696/uu-no-1-tahun-2022"
         }
       ],
       "supersedes": [],
       "supersededBy": [],
-      "notes": "Tarif maksimum 20% dari NJP (sebelumnya maks 25% era UU 28/2009). Ketentuan PBJT UU 1/2022 berlaku penuh sejak 5 Januari 2023.",
+      "notes": "Tarif maksimum 20% dari NJP (sebelumnya maks 25% era UU 28/2009). Ketentuan MBLB UU 1/2022 berlaku penuh sejak 5 Januari 2023.",
       "examples": [
         {
           "scenario": "Penambangan pasir NJP Rp 100.000.000",
           "calculation": "10%×100jt",
-          "result": "Pajak=R10.000.000"
+          "result": "Pajak = Rp 10.000.000"
         }
       ],
       "tags": [
         "pajak-daerah",
         "mblb"
       ],
-      "lastVerified": "2026-05-28"
+      "lastVerified": "2026-09-05"
     },
     {
       "id": "pajak-daerah-parkir",
       "category": "Pajak Daerah",
       "taxType": "Pajak Daerah",
-      "transactionType": "Pajak Parkir",
-      "description": "Pajak atas penyelenggaraan tempat parkir.",
+      "transactionType": "PBJT Jasa Parkir (eks Pajak Parkir)",
+      "description": "Pajak Barang dan Jasa Tertentu (PBJT) atas jasa penyediaan tempat parkir. Sejak UU 1/2022, jasa parkir merupakan salah satu objek PBJT (bukan lagi 'Pajak Parkir' terpisah) dengan tarif paling tinggi 10% dari nilai konsumsi; besaran pastinya ditetapkan Perda dalam koridor maksimum 10%. Tarif s.d. 20% hanya sah pada rezim lama (PP 65/2001-UU 28/2009).",
       "rate": {
-        "type": "range",
-        "value": [
-          5,
-          20
-        ]
+        "type": "percentage",
+        "value": 10,
+        "effectiveRate": "Tarif paling tinggi 10% dari nilai konsumsi (Pasal 58 ayat (1) UU 1/2022); Perda menetapkan s.d. maksimum 10%"
       },
-      "taxBase": "Penerimaan parkir",
+      "taxBase": "Nilai konsumsi (penerimaan jasa parkir)",
       "payer": "WP Daerah",
       "recipient": "Pemerintah Daerah",
       "withholder": null,
@@ -277,40 +278,39 @@
       "legalBasis": [
         {
           "regulation": "UU 1/2022 (HKPD)",
-          "article": "Pasal 60",
-          "sourceUrl": "https://peraturan.bpk.go.id/Details/189054/uu-no-1-tahun-2022"
+          "article": "Pasal 58 ayat (1)",
+          "sourceUrl": "https://peraturan.bpk.go.id/Details/195696/uu-no-1-tahun-2022"
         }
       ],
       "supersedes": [],
       "supersededBy": [],
-      "notes": "Tarif 5-20%. Jakarta umumnya 15-20%.",
+      "notes": "Sejak UU 1/2022 (HKPD), pajak parkir dilebur ke PBJT Jasa Parkir dengan tarif paling tinggi 10% dari nilai konsumsi (Pasal 58 ayat (1)). Naik dari era UU 28/2009/PP 65/2001 yang membolehkan s.d. 20%. Ketentuan PBJT berlaku penuh sejak 5 Januari 2023; Perda daerah menyesuaikan dengan maksimum 10%.",
       "examples": [
         {
-          "scenario": "Parkir mall Rp 10.000",
-          "calculation": "20%×10rb",
-          "result": "Pajak=R2.000"
+          "scenario": "Parkir mall Rp 10.000 (tarif Perda 10%)",
+          "calculation": "10%×10rb",
+          "result": "Pajak = Rp 1.000"
         }
       ],
       "tags": [
         "pajak-daerah",
+        "pbjt",
         "parkir"
       ],
-      "lastVerified": "2026-05-28"
+      "lastVerified": "2026-09-05"
     },
     {
       "id": "pajak-daerah-air-tanah",
       "category": "Pajak Daerah",
       "taxType": "Pajak Daerah",
       "transactionType": "Pajak Air Tanah/Permukaan",
-      "description": "Pajak atas pengambilan air tanah/permukaan.",
+      "description": "Pajak atas pengambilan air tanah/permukaan. UU 1/2022 menetapkan tarif paling tinggi 20% (Pasal 63 ayat (1)); besaran pastinya ditetapkan Perda.",
       "rate": {
-        "type": "range",
-        "value": [
-          5,
-          20
-        ]
+        "type": "percentage",
+        "value": 20,
+        "effectiveRate": "Tarif paling tinggi 20% dari NPA (Pasal 63 ayat (1) UU 1/2022); besaran pastinya ditetapkan Perda"
       },
-      "taxBase": "NPA",
+      "taxBase": "NPA (Nilai Perolehan Air Tanah/Permukaan)",
       "payer": "WP Daerah",
       "recipient": "Pemerintah Daerah",
       "withholder": null,
@@ -320,25 +320,25 @@
       "legalBasis": [
         {
           "regulation": "UU 1/2022 (HKPD)",
-          "article": "Pasal 60",
-          "sourceUrl": "https://peraturan.bpk.go.id/Details/189054/uu-no-1-tahun-2022"
+          "article": "Pasal 63 ayat (1)",
+          "sourceUrl": "https://peraturan.bpk.go.id/Details/195696/uu-no-1-tahun-2022"
         }
       ],
       "supersedes": [],
       "supersededBy": [],
-      "notes": "Tarif 5-20% dari NPA.",
+      "notes": "Tarif paling tinggi 20% dari NPA (Pasal 63 ayat (1) UU 1/2022). UU tidak menetapkan tarif minimum; besaran ditetapkan Perda.",
       "examples": [
         {
           "scenario": "Industri air tanah NPA Rp 50.000.000/tahun",
           "calculation": "10%×50jt",
-          "result": "Pajak=R5.000.000"
+          "result": "Pajak = Rp 5.000.000"
         }
       ],
       "tags": [
         "pajak-daerah",
         "air-tanah"
       ],
-      "lastVerified": "2026-05-28"
+      "lastVerified": "2026-09-05"
     }
   ]
 }

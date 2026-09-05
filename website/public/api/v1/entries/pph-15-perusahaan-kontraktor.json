@@ -1,19 +1,19 @@
 {
   "api": "tarif-pajak-id",
   "version": "v1",
-  "generated": "2026-08-29T07:16:55.000Z",
+  "generated": "2026-09-05T23:07:01.000Z",
   "data": {
     "id": "pph-15-perusahaan-kontraktor",
-    "category": "PPh",
+    "category": "PPh 15",
     "taxType": "PPh 15",
     "transactionType": "Kontraktor/Operator Tambang",
-    "description": "PPh deemed profit atas penghasilan kontraktor pertambangan.",
+    "description": "PPh Pasal 15 atas penghasilan kontraktor pertambangan (selain migas) dengan metode deemed profit: PPh = norma penghasilan neto 6% × peredaran bruto × tarif Pasal 17 22% (efektif 1,32% atas peredaran bruto).",
     "rate": {
-      "type": "percentage",
-      "value": 22
+      "type": "formula",
+      "value": "6% × peredaran bruto × 22%"
     },
-    "taxBase": "Deemed profit (norma laba netto × peredaran bruto)",
-    "payer": "WP Badan / WP Luar Negeri",
+    "taxBase": "Deemed profit (norma penghasilan neto 6% × peredaran bruto) × tarif Pasal 17 22%",
+    "payer": "Kontraktor/operator pertambangan (selain migas)",
     "recipient": "Negara",
     "withholder": null,
     "effectiveFrom": "1984-01-01",
@@ -21,19 +21,23 @@
     "status": "berlaku",
     "legalBasis": [
       {
-        "regulation": "UU 7/1983",
+        "regulation": "UU 7/2021 (HPP)",
         "article": "Pasal 15 ayat (1) huruf d",
-        "sourceUrl": "https://peraturan.bpk.go.id/Details/43983/uu-no-7-tahun-1983"
+        "sourceUrl": "https://peraturan.bpk.go.id/Details/185162/uu-no-7-tahun-2021"
+      },
+      {
+        "regulation": "PP 51/2008",
+        "article": "Pelaksanaan PPh Pasal 15"
       }
     ],
     "supersedes": [],
     "supersededBy": [],
-    "notes": "PPh Pasal 15: PPh deemed profit atas penghasilan kontraktor pertambangan. Tarif 22%.",
+    "notes": "PPh Pasal 15 (bukan PPh 4(2) final): PPh = norma penghasilan neto 6% × peredaran bruto × tarif Pasal 17 22% = efektif 1,32% atas peredaran bruto (jangan dihitung 22% × peredaran bruto). Enri PPh 15 dimuat di file PPh 4(2) Final untuk sementara karena belum ada file kategori PPh 15 tersendiri.",
     "examples": [
       {
         "scenario": "Kontraktor/Operator Tambang bruto Rp 10 miliar",
-        "calculation": "Norma laba netto × 22%",
-        "result": "PPh 15 = deemed profit × 22%"
+        "calculation": "Norma 6% × 10 miliar = 600jt (deemed profit); PPh = 22% × 600jt",
+        "result": "PPh 15 = Rp 132.000.000 (efektif 1,32% × peredaran bruto)"
       }
     ],
     "tags": [
@@ -41,7 +45,7 @@
       "deemed-profit",
       "berlaku"
     ],
-    "lastVerified": "2026-05-28",
+    "lastVerified": "2026-09-05",
     "relatedEntries": {
       "sameCategory": []
     }

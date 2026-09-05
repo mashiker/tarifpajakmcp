@@ -1,7 +1,7 @@
 {
   "api": "tarif-pajak-id",
   "version": "v1",
-  "generated": "2026-08-29T07:16:55.000Z",
+  "generated": "2026-09-05T23:07:01.000Z",
   "data": {
     "id": "pph-umkm-05pct-2018",
     "category": "PPh",
@@ -17,7 +17,7 @@
     "recipient": "Negara",
     "withholder": null,
     "effectiveFrom": "2018-07-01",
-    "effectiveTo": "2022-12-31",
+    "effectiveTo": "2022-04-30",
     "status": "dicabut",
     "legalBasis": [
       {
@@ -32,7 +32,7 @@
     "supersededBy": [
       "pph-umkm-05pct-2023"
     ],
-    "notes": "Berlaku 3 tahun (bisa diperpanjang). Hanya untuk WP OP, bukan badan. Dicabut oleh PP 55/2022.",
+    "notes": "Berlaku 3 tahun (bisa diperpanjang), hanya untuk WP OP (bukan badan). Diperpanjang oleh UU HPP hingga masa pajak April 2022, dan digantikan PP 55/2022 yang berlaku sejak tahun pajak 2022 — effectiveTo disetel 30 April 2022 agar tidak tumpang tindih dengan era PP 55/2022.",
     "tags": [
       "pph-umkm",
       "final",
@@ -57,6 +57,7 @@
       "sameCategory": [
         "pph-umkm-05pct-2023",
         "pph-umkm-05pct-op-pp20-2026",
+        "pph-umkm-0pct-500jt",
         "pph-umkm-1pct-pp46"
       ]
     }

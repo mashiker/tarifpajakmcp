@@ -1,19 +1,22 @@
 {
   "api": "tarif-pajak-id",
   "version": "v1",
-  "generated": "2026-08-29T07:16:55.000Z",
+  "generated": "2026-09-05T23:07:01.000Z",
   "data": {
     "id": "pajak-daerah-hotel",
     "category": "Pajak Daerah",
     "taxType": "Pajak Daerah",
-    "transactionType": "Pajak Hotel",
-    "description": "Pajak atas pelayanan hotel. UU 1/2022 hanya menetapkan tarif maksimum 10% (tidak ada tarif minimum); besaran pastinya ditetapkan Perda.",
+    "transactionType": "PBJT Makanan/Minuman yang Disajikan di Hotel (eks Pajak Hotel)",
+    "description": "Sejak UU 1/2022 (HKPD) TIDAK ADA lagi pajak daerah atas penginapan/kamar hotel ('Pajak Hotel' era UU 28/2009 dihapus; penginapan tidak termasuk objek pajak daerah). Hotel hanya terkena PBJT atas makanan/minuman yang disajikan dalam kegiatan usaha hotelnya, dengan tarif paling rendah 0,5% dan paling tinggi 10% dari nilai konsumsi; besaran pastinya ditetapkan Perda.",
     "rate": {
-      "type": "percentage",
-      "value": 10,
-      "effectiveRate": "Tarif maksimum 10% (Pasal 58 UU 1/2022); Perda menetapkan s.d. 10%, umumnya 10% hotel berbintang"
+      "type": "range",
+      "value": [
+        0.5,
+        10
+      ],
+      "effectiveRate": "PBJT makanan/minuman yang disajikan: 0,5%-10% dari nilai konsumsi (Pasal 58 ayat (1) UU 1/2022); Perda menetapkan, umumnya 10%"
     },
-    "taxBase": "Penerimaan hotel",
+    "taxBase": "Nilai konsumsi (makanan/minuman yang disajikan di hotel)",
     "payer": "WP Daerah",
     "recipient": "Pemerintah Daerah",
     "withholder": null,
@@ -23,25 +26,27 @@
     "legalBasis": [
       {
         "regulation": "UU 1/2022 (HKPD)",
-        "article": "Pasal 58 ayat (1)",
-        "sourceUrl": "https://peraturan.bpk.go.id/Details/189054/uu-no-1-tahun-2022"
+        "article": "Pasal 50-51 dan Pasal 58 ayat (1)",
+        "sourceUrl": "https://peraturan.bpk.go.id/Details/195696/uu-no-1-tahun-2022"
       }
     ],
     "supersedes": [],
     "supersededBy": [],
-    "notes": "Tarif maksimum 10% dari penerimaan. UU 1/2022 tidak menetapkan minimum; tarif ditetapkan Perda dalam koridor maksimum tersebut. Ketentuan PBJT UU 1/2022 berlaku penuh sejak 5 Januari 2023.",
+    "notes": "Historis: 'Pajak Hotel' (paling tinggi 10% dari penerimaan pelayanan hotel) berlaku pada rezim UU 28/2009 dan berakhir saat ketentuan UU 1/2022 berlaku. Pada rezim HKPD tidak ada lagi pajak atas penginapan; jasa perhotelan (kamar) juga bukan objek PPN (Bukan JKP). Yang dapat dipungut di hotel adalah PBJT atas makanan/minuman yang disajikan. Ketentuan PBJT UU 1/2022 berlaku penuh sejak 5 Januari 2023.",
     "examples": [
       {
-        "scenario": "Hotel bintang 4 Rp 2.000.000/malam",
-        "calculation": "10%×2jt",
-        "result": "Pajak=R200.000"
+        "scenario": "Makan/minum di restoran hotel Rp 2.000.000 (tarif Perda 10%)",
+        "calculation": "10% × 2.000.000",
+        "result": "Pajak = Rp 200.000 (khusus makanan/minuman yang disajikan, bukan tarif atas kamar)"
       }
     ],
     "tags": [
       "pajak-daerah",
-      "hotel"
+      "pbjt",
+      "hotel",
+      "restoran"
     ],
-    "lastVerified": "2026-05-28",
+    "lastVerified": "2026-09-05",
     "relatedEntries": {
       "sameCategory": [
         "pajak-daerah-restoran",

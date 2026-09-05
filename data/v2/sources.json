@@ -101,7 +101,7 @@
   },
   {
     "id": "src-pmk-141-2015",
-    "name": "Peraturan Menteri Keuangan Nomor 141/PMK.03/2015 tentang Pemotongan Pajak Penghasilan Pasal 23 atas Sehubungan Tidak Jalanya Suatu Hubungan Pekerjaan, Jasa, atau Kegiatan Orang Pribadi (Daftar Jasa Lain dan Mekanika Jumlah Bruto)",
+    "name": "Peraturan Menteri Keuangan Nomor 141/PMK.03/2015 tentang Pemotongan Pajak Penghasilan Pasal 23 atas Pendapatan yang Diterima oleh Badan Usaha Penyedia Jasa Katering atau Tata Boga",
     "official": true,
     "role": "primary",
     "regulationId": "PMK/141/PMK.03/2015",
@@ -111,13 +111,13 @@
   },
   {
     "id": "src-pp-34-2017",
-    "name": "Peraturan Pemerintah Nomor 34 Tahun 2017 tentang Pajak Penghasilan atas Penghasilan dari Persewaan Tanah dan/atau Bangunan dan/atau Jasa Konstruksi serta Pajak Penghasilan Final atas Penghasilan dari Transfer Hak atas Tanah dan/atau Bangunan",
+    "name": "Peraturan Pemerintah Nomor 34 Tahun 2017 tentang Pajak Penghasilan atas Penghasilan dari Persewaan Tanah dan/atau Bangunan",
     "official": true,
     "role": "primary",
     "regulationId": "PP/34/2017",
-    "locator": "Pasal 2 dan Lampiran (PPh final 10% atas persewaan tanah dan/atau bangunan; menggantikan rezim PPh 23 final sebelumnya; efektif 2 Januari 2018). CATATAN: KOP CSV eBupot unifikasi mengaitkan kode 28-403-02 dengan 'PP 8/2024' (Coretax). PP 8/2024 adalah penggabungan tarif final PPh 4(2); PP 34/2017 tetap menjadi dasar hukum utama tarif 10% persewaan tanah/bangunan pasca-2018. Konflik atribusi ini dideklarasikan pada cat-pph-23.knownDiscrepancies.",
-    "url": "https://peraturan.bpk.go.id/Details/48328/pp-no-34-tahun-2017",
-    "accessedAt": "2026-08-06"
+    "locator": "Pasal 4 (PPh final 10% dari jumlah bruto nilai persewaan tanah dan/atau bangunan); Pasal 7 (berlaku 2 Januari 2018); Pasal 6 (mencabut PP 29/1996 sebagaimana diubah PP 5/2002). CATATAN: KOP CSV eBupot unifikasi mengaitkan kode 28-403-02 dengan 'PP 8/2024' (Coretax) — konflik atribusi dideklarasikan pada cat-pph-23.knownDiscrepancies. PP 34/2017 TIDAK mengatur PPh Pasal 22 (dipastikan via teks penuh saat audit 2026-09-05).",
+    "url": "https://peraturan.bpk.go.id/Details/64693/pp-no-34-tahun-2017",
+    "accessedAt": "2026-09-05"
   },
   {
     "id": "src-pmk-112-2022-nik",
@@ -251,13 +251,13 @@
   },
   {
     "id": "src-pp-55-2022-badan",
-    "name": "Peraturan Pemerintah Nomor 55 Tahun 2022 tentang Ketentuan Khusus Pajak Penghasilan atas Penghasilan Wajib Pajak Badan dalam Rangka Investasi (syarat perusahaan listed Pasal 64-65; mengatur pengurangan tarif badan listed)",
+    "name": "Peraturan Pemerintah Nomor 55 Tahun 2022 tentang Penyesuaian Pengaturan di Bidang Pajak Penghasilan (mengatur pengurangan tarif PPh badan listed; syarat Pasal 64-65)",
     "official": true,
     "role": "primary",
     "regulationId": "PP/55/2022",
     "locator": "Pasal 64-65 (syarat perusahaan listed untuk pengurangan tarif PPh Badan: minimal 40% saham diperdagangkan di bursa, minimal 300 pemegang saham, masing-masing <5%, dimiliki >=183 hari/tahun, kepatuhan pelaporan; pengurangan 3 persen poin dari tarif dasar 22% menjadi 19%). Menerapkan Pasal 17 ayat (2b) UU PPh. Diundangkan 20 Desember 2022.",
-    "url": "https://peraturan.bpk.go.id/Details/201266/pp-no-55-tahun-2022",
-    "accessedAt": "2026-08-06"
+    "url": "https://peraturan.bpk.go.id/Details/233488/pp-no-55-tahun-2022",
+    "accessedAt": "2026-09-05"
   },
   {
     "id": "src-pmk-40-2023-listed",
@@ -295,19 +295,19 @@
     "official": true,
     "role": "primary",
     "regulationId": "PP/23/2018",
-    "locator": "Pasal 4 ayat (1) (tarif final 0,5% atas peredaran bruto); Pasal 3 (OP, koperasi, CV, firma, PT yang memiliki peredaran bruto <= Rp4.800.000.000 setahun); Pasal 7 (batas durasi: WP OP 7 tahun pajak, koperasi/CV/firma 4 tahun pajak, PT 3 tahun pajak; tahun pajak parsial dihitung sebagai satu tahun pajak penuh); Pasal 10 (aturan transisi untuk WP yang eligible di PP 46/2013 tetapi tidak eligible di PP 23/2018); diundangkan 3 Juli 2018, berlaku 1 Juli 2018 sampai 19 Desember 2022 ketika digantikan PP 55/2022.",
+    "locator": "Pasal 4 ayat (1) (tarif final 0,5% atas peredaran bruto); Pasal 3 (OP, koperasi, CV, firma, PT yang memiliki peredaran bruto <= Rp4.800.000.000 setahun); Pasal 7 (batas durasi: WP OP 7 tahun pajak, koperasi/CV/firma 4 tahun pajak, PT 3 tahun pajak; tahun pajak parsial dihitung sebagai satu tahun pajak penuh); Pasal 10 (aturan transisi untuk WP yang eligible di PP 46/2013 tetapi tidak eligible di PP 23/2018); ditetapkan dan diundangkan 8 Juni 2018 (LN 2018 No. 89, TLN 6214), berlaku 1 Juli 2018 (Pasal 12) sampai dicabut oleh PP 55/2022 (diundangkan 20 Desember 2022).",
     "url": "https://peraturan.bpk.go.id/Details/55124/pp-no-23-tahun-2018",
     "accessedAt": "2026-08-06"
   },
   {
     "id": "src-pp-55-2022-umkm",
-    "name": "Peraturan Pemerintah Nomor 55 Tahun 2022 tentang Ketentuan Khusus Pajak Penghasilan bagi Wajib Pajak yang Memiliki Peredaran Bruto Tertentu (PPh Final UMKM 0,5%, penerus PP 23/2018)",
+    "name": "Peraturan Pemerintah Nomor 55 Tahun 2022 tentang Penyesuaian Pengaturan di Bidang Pajak Penghasilan (mengatur PPh Final UMKM 0,5%, penerus PP 23/2018)",
     "official": true,
     "role": "primary",
     "regulationId": "PP/55/2022",
     "locator": "Pasal 4 ayat (1) (tarif final 0,5% atas peredaran bruto); Pasal 2 (WP OP, badan, koperasi, BUT tertentu, BUM Desa, perseroan perorangan dengan peredaran bruto <= Rp4.800.000.000); Pasal 61 (pelanggaran langit-langit peredaran bruto tetap meneruskan tarif 0,5% sampai akhir tahun pajak); Pasal 69 (mempertahankan jam durasi PP 23/2018); pengecualian Rp500 juta atas peredaran bruto OP adalah pengecualian DASAR (kumulatif dari masa pajak pertama, refresh setiap tahun pajak) BUKAN langit-langit elegibilitas kedua; diundangkan 20 Desember 2022, berlaku 20 Desember 2022 sampai 21 April 2026 ketika diubah oleh PP 20/2026. CATATAN: PP 55/2022 versi asli Pasal 57/59 berlaku sendirian HANYA sampai 21 April 2026; Pasal 59 dihapus oleh PP 20/2026.",
-    "url": "https://peraturan.bpk.go.id/Details/201266/pp-no-55-tahun-2022",
-    "accessedAt": "2026-08-06"
+    "url": "https://peraturan.bpk.go.id/Details/233488/pp-no-55-tahun-2022",
+    "accessedAt": "2026-09-05"
   },
   {
     "id": "src-pp-20-2026",
@@ -316,8 +316,9 @@
     "role": "primary",
     "regulationId": "PP/20/2026",
     "locator": "Berlaku efektif 22 April 2026. Menyempitkan jenis badan eligible utama menjadi Orang Pribadi (OP), perseroan perorangan (pendiri individu tunggal), dan koperasi. CV/firma/PT/BUM Desa hanya kelanjutan warisan di bawah ketentuan transisi. Pasal 59 PP 55/2022 DIHAPUS. Tarif tetap 0,5%. Aturan agregasi dan jasa profesional diperketat.",
-    "url": "https://peraturan.bpk.go.id/Details/330015/pp-no-20-tahun-2026",
-    "accessedAt": "2026-08-06"
+    "url": "https://peraturan.go.id/id/pp-no-20-tahun-2026",
+    "accessedAt": "2026-09-05",
+    "$comment": "URL BPK sebelumnya (Details/330015) terbukti salah arah saat audit 2026-09-05 (menampilkan peraturan lain); diganti URL resmi peraturan.go.id (JDIH Kemenko) yang terverifikasi menampilkan PP 20/2026 (ditetapkan & diundangkan 22 April 2026, LN 2026 No. 43, TLN 7173)."
   },
   {
     "id": "src-pp-9-2022",
@@ -351,7 +352,7 @@
   },
   {
     "id": "src-uu-15-pph",
-    "name": "Undang-Undang Nomor 36 Tahun 2008 (UU PPh konsolidasi 2008) Pasal 15 — Perhitungan Penghasilan Neto Khusus",
+    "name": "Undang-Undang Nomor 36 Tahun 2008 tentang Perubahan Keempat atas UU Nomor 7 Tahun 1983 tentang Pajak Penghasilan — Pasal 15 (penghasilan neto khusus)",
     "official": true,
     "role": "primary",
     "regulationId": "UU/36/2008",

@@ -1,21 +1,19 @@
 {
   "api": "tarif-pajak-id",
   "version": "v1",
-  "generated": "2026-08-29T07:16:55.000Z",
+  "generated": "2026-09-05T23:07:01.000Z",
   "data": {
     "id": "pajak-daerah-air-tanah",
     "category": "Pajak Daerah",
     "taxType": "Pajak Daerah",
     "transactionType": "Pajak Air Tanah/Permukaan",
-    "description": "Pajak atas pengambilan air tanah/permukaan.",
+    "description": "Pajak atas pengambilan air tanah/permukaan. UU 1/2022 menetapkan tarif paling tinggi 20% (Pasal 63 ayat (1)); besaran pastinya ditetapkan Perda.",
     "rate": {
-      "type": "range",
-      "value": [
-        5,
-        20
-      ]
+      "type": "percentage",
+      "value": 20,
+      "effectiveRate": "Tarif paling tinggi 20% dari NPA (Pasal 63 ayat (1) UU 1/2022); besaran pastinya ditetapkan Perda"
     },
-    "taxBase": "NPA",
+    "taxBase": "NPA (Nilai Perolehan Air Tanah/Permukaan)",
     "payer": "WP Daerah",
     "recipient": "Pemerintah Daerah",
     "withholder": null,
@@ -25,25 +23,25 @@
     "legalBasis": [
       {
         "regulation": "UU 1/2022 (HKPD)",
-        "article": "Pasal 60",
-        "sourceUrl": "https://peraturan.bpk.go.id/Details/189054/uu-no-1-tahun-2022"
+        "article": "Pasal 63 ayat (1)",
+        "sourceUrl": "https://peraturan.bpk.go.id/Details/195696/uu-no-1-tahun-2022"
       }
     ],
     "supersedes": [],
     "supersededBy": [],
-    "notes": "Tarif 5-20% dari NPA.",
+    "notes": "Tarif paling tinggi 20% dari NPA (Pasal 63 ayat (1) UU 1/2022). UU tidak menetapkan tarif minimum; besaran ditetapkan Perda.",
     "examples": [
       {
         "scenario": "Industri air tanah NPA Rp 50.000.000/tahun",
         "calculation": "10%×50jt",
-        "result": "Pajak=R5.000.000"
+        "result": "Pajak = Rp 5.000.000"
       }
     ],
     "tags": [
       "pajak-daerah",
       "air-tanah"
     ],
-    "lastVerified": "2026-05-28",
+    "lastVerified": "2026-09-05",
     "relatedEntries": {
       "sameCategory": [
         "pajak-daerah-hotel",

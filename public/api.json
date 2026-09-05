@@ -3,10 +3,10 @@
     "name": "tarif-pajak-id",
     "version": "0.2.0",
     "description": "Open database tarif pajak Indonesia + UU Konsolidasi",
-    "lastUpdated": "2026-08-29",
+    "lastUpdated": "2026-09-05",
     "stats": {
       "regulations": 47,
-      "entries": 140,
+      "entries": 141,
       "categories": [
         {
           "taxType": "Bea Masuk",
@@ -58,7 +58,7 @@
         },
         {
           "taxType": "PPh UMKM",
-          "count": 4
+          "count": 5
         },
         {
           "taxType": "PPN",
@@ -313,8 +313,8 @@
       "promulgationDate": "2009-09-23",
       "effectiveDate": "2010-01-01",
       "sourceUrl": "https://peraturan.bpk.go.id/Details/44213/uu-no-28-tahun-2009",
-      "status": "dicabut_sebagian",
-      "description": "UU PDRD lama. Mengatur PBB, BPHTB, dan pajak daerah. Dicabut sebagian oleh UU 1/2022 (HKPD) yang mengambil alih PBB-P3 dan BPHTB.",
+      "status": "dicabut",
+      "description": "UU PDRD lama (historis). Mengatur PBB, BPHTB, dan pajak daerah. UU 1/2022 (HKPD) Pasal 130 mencabut UU 28/2009 pada tanggal berakhirnya masa transisi — 5 Januari 2025; sejak itu seluruh PBB-P2/PBB-P3/BPHTB/pajak daerah diatur UU 1/2022.",
       "relevantArticles": "Pasal 1-7, 14",
       "relatedRegulations": [
         "uu-1-2022-hkpd"
@@ -355,24 +355,6 @@
       "relatedRegulations": [
         "pmk-168-2023",
         "pp-16-2009"
-      ]
-    },
-    {
-      "id": "pp-60-2023",
-      "number": "60",
-      "year": 2023,
-      "title": "PP tentang Tarif Pemotongan Pajak Penghasilan Pasal 22, Pasal 23, dan Pasal 26",
-      "shortName": "PP Tarif PPh 22/23/26",
-      "type": "PP",
-      "promulgationDate": "2023-12-27",
-      "effectiveDate": "2024-01-01",
-      "sourceUrl": "https://peraturan.go.id/id/pp-no-60-tahun-2023",
-      "status": "berlaku",
-      "description": "PP yang mengatur tarif pemotongan PPh Pasal 22 (impor, pembelian BUMN, bendaharawan, ekspor batubara, PMSE, kripto), PPh Pasal 23, dan PPh Pasal 26. Menggantikan PP 94/2010 untuk PPh 22 dan PP 14/2002 untuk PPh 23/26. Ditandatangani bersama PP 58/2023 pada 27 Desember 2023; tarif berlaku untuk masa pajak Januari 2024.",
-      "relevantArticles": "Pasal 2 (PPh 22 impor/ekspor), Pasal 3 (PPh 22 pembelian/pengadaan), Pasal 4 (PPh 22 penjualan/PMSE/kripto), Pasal 5 (PPh 23 dan 26)",
-      "relatedRegulations": [
-        "pp-94-2010",
-        "pp-14-2002"
       ]
     },
     {
@@ -471,10 +453,10 @@
       "effectiveDate": "2011-01-01",
       "sourceUrl": "https://peraturan.bpk.go.id/Details/44269/pp-no-94-tahun-2010",
       "status": "dicabut",
-      "description": "PP lama mengatur PPh 22. Digantikan oleh PP 60/2023 sejak 1 Januari 2024.",
+      "description": "PP lama mengatur perhitungan PPh 22 dan pemungut PPh 22. Implementasi pemungutan PPh 22 saat ini tidak lagi pada tingkat PP: tarif dan tata cara pemungutannya diatur dengan Peraturan Menteri Keuangan berdasarkan UU PPh Pasal 22 — kini PMK 51/PMK.010/2025 (penerus PMK 34/PMK.010/2017 jo. PMK 41/PMK.010/2022 yang dicabut sejak 2025). Catatan audit 2026-09-05: referensi lama 'digantikan PP 60/2023' adalah regulasi fiktif — PP 60/2023 sebenarnya tentang penambahan penyertaan modal negara ke PT Bahana Pembinaan Usaha Indonesia (Persero), bukan peraturan PPh.",
       "relevantArticles": "Pasal 2, 3, 4",
       "relatedRegulations": [
-        "pp-60-2023"
+        "pmk-51-2025"
       ]
     },
     {
@@ -488,10 +470,10 @@
       "effectiveDate": "2002-04-01",
       "sourceUrl": "https://peraturan.bpk.go.id/Details/44194/pp-no-14-tahun-2002",
       "status": "dicabut",
-      "description": "PP lama mengatur pemotongan PPh 23 dan PPh 26. Digantikan oleh PP 60/2023 sejak 1 Januari 2024.",
+      "description": "PP lama mengatur pemotongan PPh 23 dan PPh 26 beserta bukti pemotongannya. Pelaksanaan pemotongan PPh 23/26 kini berbasis UU PPh Pasal 23/26 dengan ketentuan pelaksana pada tingkat PMK/PER (mis. PMK 141/PMK.03/2015 untuk katering; PER-23/PJ/2020 dan PER-11/PJ/2025 untuk e-Bupot/BPPU). Catatan audit 2026-09-05: referensi lama 'digantikan PP 60/2023' adalah regulasi fiktif.",
       "relevantArticles": "Pasal 2, 3, 5",
       "relatedRegulations": [
-        "pp-60-2023"
+        "pmk-141-2015"
       ]
     },
     {
@@ -537,11 +519,11 @@
       "title": "PP tentang Pajak Penghasilan atas Penghasilan dari Usaha yang Diterima atau Diperoleh Wajib Pajak yang Memiliki Peredaran Bruto Tertentu",
       "shortName": "PP PPh UMKM 0,5%",
       "type": "PP",
-      "promulgationDate": "2018-07-05",
+      "promulgationDate": "2018-06-08",
       "effectiveDate": "2018-07-01",
       "sourceUrl": "https://peraturan.bpk.go.id/Details/65898/pp-no-23-tahun-2018",
-      "status": "dicabut_sebagian",
-      "description": "PP mengatur PPh Final 0,5% atas peredaran bruto s.d. Rp 4,8 miliar, hanya untuk WP OP (0,25% berlaku untuk proposal penawaran/jasa yang tidak dilaksanakan). Menggantikan PP 46/2013. Fasilitas bagi WP badan baru ditambahkan lewat PP 55/2022. Digantikan penerapannya oleh PP 55/2022.",
+      "status": "dicabut",
+      "description": "PP mengatur PPh Final 0,5% atas peredaran bruto s.d. Rp 4,8 miliar, hanya untuk WP OP (0,25% berlaku untuk proposal penawaran/jasa yang tidak dilaksanakan). Menggantikan PP 46/2013. Ditetapkan dan diundangkan 8 Juni 2018 (LN 2018 No. 89), berlaku 1 Juli 2018 (Pasal 12). Dicabut oleh PP 55/2022.",
       "relevantArticles": "Pasal 2, 3",
       "relatedRegulations": [
         "pp-46-2013",
@@ -574,7 +556,7 @@
       "type": "PP",
       "promulgationDate": "2022-12-20",
       "effectiveDate": "2022-12-20",
-      "sourceUrl": "https://peraturan.bpk.go.id/Details/194769/pp-no-55-tahun-2022",
+      "sourceUrl": "https://peraturan.bpk.go.id/Details/233488/pp-no-55-tahun-2022",
       "status": "diubah_sebagian",
       "description": "PP penyesuaian pengaturan PPh, antara lain PPh Final UMKM 0,5% untuk peredaran bruto s.d. Rp 4,8 miliar (termasuk membuka fasilitas bagi WP badan). Berlaku pada tanggal diundangkan, 20 Desember 2022. Diubah oleh PP 20/2026 (berlaku 22 April 2026), antara lain ketentuan UMKM: fasilitas 0,5% hanya untuk WP OP tanpa batas waktu; WP badan (PT/CV) tidak lagi memperoleh fasilitas.",
       "relevantArticles": "Pasal 2, 3, Pasal 56-59 (UMKM)",
@@ -699,7 +681,7 @@
       "description": "PMK mengatur PPh 23 khusus untuk jasa katering/tata boga. Tarif 2% untuk BerNPWP. Memisahkan katering dari jasa umum PPh 23.",
       "relevantArticles": "Pasal 1, 3",
       "relatedRegulations": [
-        "pp-60-2023"
+        "uu-36-2008"
       ]
     },
     {
@@ -725,7 +707,7 @@
       "shortName": "PMK PTKP 2005",
       "type": "PMK",
       "promulgationDate": "2005-12-27",
-      "effectiveDate": "2005-01-01",
+      "effectiveDate": "2006-01-01",
       "sourceUrl": "https://peraturan.bpk.go.id/Details/45016/pmk-no-138-pmk-010-2005",
       "status": "dicabut",
       "description": "PMK menetapkan PTKP: Single Rp 12.000.000. Digantikan oleh PMK 162/2009.",
@@ -742,7 +724,7 @@
       "shortName": "PMK PTKP 2009",
       "type": "PMK",
       "promulgationDate": "2009-12-29",
-      "effectiveDate": "2009-01-01",
+      "effectiveDate": "2010-01-01",
       "sourceUrl": "https://peraturan.bpk.go.id/Details/44745/pmk-no-162-pmk-010-2009",
       "status": "dicabut",
       "description": "PMK menetapkan PTKP: Single Rp 15.840.000. Digantikan oleh PMK 122/2015.",
@@ -871,7 +853,7 @@
       "description": "PMK pelaksana pemungutan PPh 22 (menggantikan PMK 34/PMK.010/2017 jo. PMK 41/PMK.010/2022 yang dicabut via PMK 81/2024 sejak 1 Januari 2025). Memuat daftar barang impor yang dikenai PPh 22: barang tertentu 10% (dengan/tanpa API), barang lainnya 7,5%, kedelai/gandum/tepung terigu 0,5%, dan daftar ekspor komoditas tambang.",
       "relevantArticles": "Pasal 3-4, Lampiran",
       "relatedRegulations": [
-        "pp-60-2023"
+        "uu-7-1983-pph"
       ]
     },
     {
@@ -893,18 +875,18 @@
       ]
     },
     {
-      "id": "perpres-55-2013",
-      "number": "55",
-      "year": 2013,
-      "title": "Perpres tentang Ratifikasi ASEAN Agreement on Trade in Goods (ATIGA)",
+      "id": "perpres-2-2010",
+      "number": "2",
+      "year": 2010,
+      "title": "Perpres tentang Pengesahan ASEAN Trade in Goods Agreement (ATIGA)",
       "shortName": "Perpres ATIGA",
       "type": "Perpres",
-      "promulgationDate": "2013-08-05",
-      "effectiveDate": "2013-08-05",
-      "sourceUrl": "https://peraturan.bpk.go.id/Details/44947/perpres-no-55-tahun-2013",
+      "promulgationDate": "2010-02-02",
+      "effectiveDate": "2010-02-02",
+      "sourceUrl": "https://peraturan.bpk.go.id/Details/38633/perpres-no-2-tahun-2010",
       "status": "berlaku",
-      "description": "Perpres meratifikasi ATIGA — perjanjian perdagangan bebas ASEAN. Mengatur preferensi tarif bea masuk untuk barang ASEAN (0% untuk most products).",
-      "relevantArticles": "Lampiran",
+      "description": "Pengesahan ATIGA — perjanjian perdagangan barang ASEAN yang ditandatangani di Cha-am, Thailand, 26 Februari 2009. Menjadi dasar preferensi tarif bea masuk barang antar-negara ASEAN (Form D), dengan tarif 0% untuk sebagian besar barang. Ditetapkan 21 Januari 2010, diundangkan 2 Februari 2010. Catatan audit 2026-09-05: entri sebelumnya (perpres-55-2013 sebagai 'ratifikasi ATIGA') salah identitas — Perpres 55/2013 sebenarnya Perubahan Keempat Perpres 47/2009 tentang Organisasi Kementerio Koordinator.",
+      "relevantArticles": "Pasal 15 (aturan asal barang), Lampiran (jadwal tarif)",
       "relatedRegulations": [
         "uu-10-1995"
       ]
@@ -926,6 +908,23 @@
         "pp-51-2008",
         "pp-40-2009"
       ]
+    },
+    {
+      "id": "perpres-8-2023",
+      "number": "8",
+      "year": 2023,
+      "title": "Peraturan Pemerintah yang Berlaku sebagai Peraturan Daerah Nomor 8 Tahun 2023 tentang Penetapan Peraturan Daerah Hubungan Keuangan antara Pemerintah Pusat dan Pemerintahan Daerah",
+      "shortName": "Perda HKPD (Perpres 8/2023)",
+      "type": "Perda",
+      "promulgationDate": "2023-12-27",
+      "sourceUrl": "https://peraturan.go.id/id/files/perpresno8tahun2023-181223115218.pdf",
+      "status": "berlaku",
+      "description": "Perda HKPD hasil penetapan pemerintah pusat (dikenal juga sebagai Perpres 8/2023), diundangkan 27 Desember 2023. Lampiran Bagian Pertama memuat jenjang tarif PBB-P2 (10 kelas berdasarkan NJOP, 0,01%-0,9%) dan PBB-P3 sebagai dasar/acuan bagi Perda kabupaten/kota, dalam batas maksimum tarif Pasal 41 UU 1/2022 (PBB-P2 maks 0,5%). Mencabut Perpres 40/2011 dan Perpres 13/2018 (penetapan Perda PDRD era UU 28/2009). Ditambahkan ke registry pada audit 2026-09-05 (M-3).",
+      "relevantArticles": "Lampiran Bagian Pertama (jenjang tarif PBB-P2/PBB-P3)",
+      "relatedRegulations": [
+        "uu-1-2022-hkpd",
+        "uu-28-2009"
+      ]
     }
   ],
   "categories": [
@@ -940,7 +939,7 @@
           "category": "Bea Masuk",
           "taxType": "Bea Masuk",
           "transactionType": "Bea Masuk Umum (MFN)",
-          "description": "Tarif Bea Masuk umum (MFN) berdasarkan BTKI. Tarif 0%-40% tergantung HS Code.",
+          "description": "Tarif Bea Masuk umum (MFN) berdasarkan BTKI per pos HS. Umumnya 0%-40%; Pasal 12 UU Kepabeanan menetapkan plafon umum 40% dari nilai pabean dengan pengecualian barang tertentu (antara lain hasil pertanian tertentu dan barang dalam daftar eksklusif Skedul XXI-GATT) yang tarifnya dapat lebih tinggi sesuai BTKI/PMK tarif.",
           "rate": {
             "type": "range",
             "value": [
@@ -952,19 +951,29 @@
           "payer": "Importir",
           "recipient": "Negara",
           "withholder": null,
-          "effectiveFrom": "1984-04-01",
+          "effectiveFrom": "1995-12-30",
           "effectiveTo": null,
           "status": "berlaku",
           "legalBasis": [
             {
               "regulation": "UU 10/1995",
-              "article": "Pasal 13-14",
+              "article": "Pasal 12-14",
               "sourceUrl": "https://peraturan.bpk.go.id/Details/44070/uu-no-10-tahun-1995"
+            },
+            {
+              "regulation": "UU 17/2006",
+              "article": "Perubahan atas UU 10/1995 tentang Kepabeanan",
+              "sourceUrl": "https://peraturan.bpk.go.id/Details/40189/uu-no-17-tahun-2006"
+            },
+            {
+              "regulation": "UU 6/2023 (Ciptaker)",
+              "article": "Penetapan Perppu 2/2022 menjadi UU (perubahan tertentu UU Kepabeanan)",
+              "sourceUrl": "https://peraturan.bpk.go.id/Details/246523/uu-no-6-tahun-2023"
             }
           ],
           "supersedes": [],
           "supersededBy": [],
-          "notes": "Tarif BM MFN sesuai BTKI: 0% (komoditas dasar), 5% (bahan baku), 10% (setengah jadi), 15-25% (barang jadi), 40% (mobil mewah).",
+          "notes": "Tarif BM MFN sesuai BTKI (diperbarui dengan PMK sistem tarif): 0% (bahan dasar/komoditas), 5% (bahan baku), 10% (setengah jadi), 15-40% (barang jadi). Plafon umum 40% berlaku sejak UU 10/1995 dan tetap dalam UU 17/2006 (tidak diubah); sebagian barang tertentu di luar plafon (rokok, minuman beralkohol, sebagian barang mewah) memakai tarif BTKI lebih tinggi. Periksa tarif pasti per HS Code pada BTKI berlaku.",
           "examples": [
             {
               "scenario": "Impor laptop (HS 8471.30) USD 1.000",
@@ -983,14 +992,14 @@
             "umum",
             "berlaku"
           ],
-          "lastVerified": "2026-05-28"
+          "lastVerified": "2026-09-05"
         },
         {
           "id": "bea-masuk-asean-atiga",
           "category": "Bea Masuk",
           "taxType": "Bea Masuk",
           "transactionType": "Bea Masuk ASEAN (ATIGA)",
-          "description": "Tarif BM 0% untuk impor dari negara ASEAN berdasarkan ATIGA.",
+          "description": "Tarif BM 0% (hampir semua barang) untuk impor dari negara ASEAN berdasarkan ATIGA dengan bukti asal Form D. ATIGA menggantikan skema AFTA CEPT sejak berlaku 17 Mei 2010.",
           "rate": {
             "type": "percentage",
             "value": 0
@@ -999,19 +1008,19 @@
           "payer": "Importir dari negara ASEAN",
           "recipient": "Negara",
           "withholder": null,
-          "effectiveFrom": "2010-01-01",
+          "effectiveFrom": "2010-05-17",
           "effectiveTo": null,
           "status": "berlaku",
           "legalBasis": [
             {
-              "regulation": "Perpres 55/2013",
-              "article": "Lampiran",
-              "sourceUrl": "https://peraturan.bpk.go.id/Details/53611/perpres-no-55-tahun-2013"
+              "regulation": "Perpres 2/2010",
+              "article": "Pengesahan ATIGA (ASEAN Trade in Goods Agreement)",
+              "sourceUrl": "https://peraturan.bpk.go.id/Details/38633/perpres-no-2-tahun-2010"
             }
           ],
           "supersedes": [],
           "supersededBy": [],
-          "notes": "ATIGA: tarif 0% untuk barang ASEAN dengan Form D. 6 founding + 4 CLMV (bertahap).",
+          "notes": "ATIGA (ASEAN Trade in Goods Agreement) berlaku 17 Mei 2010, menggabungkan/menggantikan skema AFTA CEPT lama. Di Indonesia ATIGA disahkan dengan Perpres 2/2010 (ditetapkan 21 Jan 2010) — bukan Perpres 55/2013 (itu Perubahan Keempat Perpres 47/2009 tentang organisasi Kemenko). Tarif preferensi 0% berlaku hampir untuk seluruh barang yang memenuhi rules of origin ASEAN dengan Form D (terdapat pengecualian kecil pada Sensitive/Highly Sensitive List).",
           "examples": [
             {
               "scenario": "Impor dari Thailand Form D USD 5.000",
@@ -1025,43 +1034,55 @@
             "atiga",
             "berlaku"
           ],
-          "lastVerified": "2026-05-28"
+          "lastVerified": "2026-09-05"
         },
         {
           "id": "bea-masuk-bmt",
           "category": "Bea Masuk",
           "taxType": "Bea Masuk",
-          "transactionType": "Bea Masuk Tinggi (BMT) — Barang Mewah",
-          "description": "Tarif BM tinggi untuk barang mewah: rokok 50-150%, alkohol 40-150%, mobil mewah 40-80%.",
+          "transactionType": "Bea Masuk Tinggi — Barang Tertentu (Rokok/Alkohol/Barang Mewah)",
+          "description": "Tarif BM tinggi untuk barang tertentu (rokok/tembakau, minuman beralkohol/MMEA, dan sebagian barang mewah). Tarif pasti mengikuti BTKI berlaku per pos HS; plafon umum 40% (Pasal 12 UU 10/1995) berlaku dengan pengecualian barang tertentu yang tarifnya dapat lebih tinggi. Rokok dan minuman beralkohol impor juga dikenai CUKAI di samping BM.",
           "rate": {
-            "type": "range",
-            "value": [
-              40,
-              150
-            ]
+            "type": "formula",
+            "value": "Sesuai BTKI berlaku per pos HS (lihat PMK sistem tarif/BTKI); dapat jauh di atas 40% untuk barang tertentu"
           },
           "taxBase": "Nilai Pabean (CIF)",
-          "payer": "Importir barang mewah",
+          "payer": "Importir barang tertentu",
           "recipient": "Negara",
           "withholder": null,
-          "effectiveFrom": "1984-04-01",
+          "effectiveFrom": "1995-12-30",
           "effectiveTo": null,
           "status": "berlaku",
           "legalBasis": [
             {
               "regulation": "UU 10/1995",
-              "article": "Pasal 13 ayat (3)",
+              "article": "Pasal 12 ayat (1)-(2) (plafon 40% dan pengecualiannya)",
               "sourceUrl": "https://peraturan.bpk.go.id/Details/44070/uu-no-10-tahun-1995"
+            },
+            {
+              "regulation": "UU 17/2006",
+              "article": "Perubahan atas UU 10/1995 tentang Kepabeanan",
+              "sourceUrl": "https://peraturan.bpk.go.id/Details/40189/uu-no-17-tahun-2006"
+            },
+            {
+              "regulation": "UU 6/2023 (Ciptaker)",
+              "article": "Penetapan Perppu 2/2022 menjadi UU",
+              "sourceUrl": "https://peraturan.bpk.go.id/Details/246523/uu-no-6-tahun-2023"
+            },
+            {
+              "regulation": "UU 39/2007",
+              "article": "Pasal 1-3 (objek cukai: hasil tembakau, etil alkohol, MMEA — rokok/alkohol impor juga kena cukai)",
+              "sourceUrl": "https://peraturan.bpk.go.id/Details/45946/uu-no-39-tahun-2007"
             }
           ],
           "supersedes": [],
           "supersededBy": [],
-          "notes": "BMT: rokok 50-150%, alkohol 40-150%, mobil mewah 40-80%. Ditambah Cukai untuk rokok/alkohol.",
+          "notes": "Angka spesifik pada versi lama entri ini (rokok 50-150%, alkohol 40-150%, mobil mewah 40-80%) tidak dapat dikonfirmasi terhadap BTKI berlaku dan telah dihapus. Tarif BM atas rokok/tembakau, minuman beralkohol, dan barang mewah tertentu diatur pada BTKI/PMK sistem tarif per pos HS dan dapat melebihi plafon umum 40% (Pasal 12 ayat (2) UU 10/1995 mengecualikan barang tertentu). Untuk rokok dan minuman beralkohol, cek juga tarif cukai tahunan (PMK 97/2024 untuk HT; PMK 160/2023 untuk EA/MMEA/KMEA).",
           "examples": [
             {
-              "scenario": "Impor mobil mewah USD 100.000",
-              "calculation": "BM 80% × Rp 1.550.000.000",
-              "result": "BM = Rp 1.240.000.000 + PPN + PPnBM"
+              "scenario": "Impor barang kategori BM tinggi, CIF Rp 1.000.000.000 (tarif per BTKI, contoh ilustratif 80%)",
+              "calculation": "80% × Rp 1.000.000.000 (verifikasi tarif persis per HS Code pada BTKI berlaku)",
+              "result": "BM = Rp 800.000.000 + cukai (untuk rokok/alkohol) + PPN (+PPnBM bila tergolong objek PPnBM)"
             }
           ],
           "tags": [
@@ -1070,38 +1091,45 @@
             "mewah",
             "berlaku"
           ],
-          "lastVerified": "2026-05-28"
+          "lastVerified": "2026-09-05"
         },
         {
           "id": "bea-masuk-anti-dumping",
           "category": "Bea Masuk",
           "taxType": "Bea Masuk",
           "transactionType": "Bea Masuk Anti-Dumping (BMAD)",
-          "description": "BM tambahan atas impor barang yang masuk dengan harga di bawah normal (dumping).",
+          "description": "BM tambahan atas impor barang yang masuk dengan harga di bawah normal (dumping) dan menyebabkan/mengancam kerugian industri dalam negeri. Besarnya ditetapkan berdasarkan hasil penyelidikan (tanpa band tarif tetap dalam UU), paling tinggi sebesar selisih antara nilai normal dan harga ekspor.",
           "rate": {
-            "type": "range",
-            "value": [
-              5,
-              100
-            ]
+            "type": "formula",
+            "value": "Setinggi-tingginya selisih antara nilai normal dan harga ekspor (Pasal 19 UU 10/1995); besaran konkret ditetapkan per hasil penyelidikan"
           },
           "taxBase": "Nilai Pabean (CIF)",
           "payer": "Importir barang dumping",
           "recipient": "Negara",
           "withholder": null,
-          "effectiveFrom": "1996-01-01",
+          "effectiveFrom": "1995-12-30",
           "effectiveTo": null,
           "status": "berlaku",
           "legalBasis": [
             {
               "regulation": "UU 10/1995",
-              "article": "Pasal 20-22",
+              "article": "Pasal 18-19 (BMAD)",
               "sourceUrl": "https://peraturan.bpk.go.id/Details/44070/uu-no-10-tahun-1995"
+            },
+            {
+              "regulation": "UU 17/2006",
+              "article": "BMAD/BMAE/BMP (Pasal 18A-23D) dan pengaturan pengamanan perdagangan",
+              "sourceUrl": "https://peraturan.bpk.go.id/Details/40189/uu-no-17-tahun-2006"
+            },
+            {
+              "regulation": "UU 6/2023 (Ciptaker)",
+              "article": "Penetapan Perppu 2/2022 menjadi UU",
+              "sourceUrl": "https://peraturan.bpk.go.id/Details/246523/uu-no-6-tahun-2023"
             }
           ],
           "supersedes": [],
           "supersededBy": [],
-          "notes": "BMAD berdasarkan penyelidikan KPUB. Contoh: baja China 5-30%. Masa berlaku 5 tahun.",
+          "notes": "BMAD ditetapkan per hasil penyelidikan (pasca-reformasi penyelidikan dilakukan oleh Komite Pengamanan Perdagangan Indonesia/KAPI), bukan dalam band tarif statutori — versi lama entri ini memuat band '5-100%' yang tidak ditemukan dasarnya dalam UU dan telah dihapus. Contoh riil: baja dari China kena BMAD (besaran per produk). Berlaku untuk jangka waktu tertentu sesuai keputusan dan dapat ditinjau kembali/diperpanjang sesuai rezim peraturan yang berlaku (termasuk pasca-UU Ciptaker).",
           "examples": [
             {
               "scenario": "Impor baja China kena BMAD 15%, CIF Rp 1.000.000.000",
@@ -1115,7 +1143,7 @@
             "bmad",
             "berlaku"
           ],
-          "lastVerified": "2026-05-28"
+          "lastVerified": "2026-09-05"
         }
       ]
     },
@@ -1150,7 +1178,7 @@
             }
           ],
           "supersedes": [
-            "bea-meterai-6000"
+            "bea-meterai-pre2021"
           ],
           "supersededBy": [],
           "notes": "Dokumen dengan nominal > Rp 5 juta dikenakan bea meterai Rp 10.000. Dokumen di bawah Rp 5 juta atau Rp 5 juta tepat tidak kena bea meterai.",
@@ -1299,12 +1327,12 @@
           "category": "Bea Meterai",
           "taxType": "Bea Meterai",
           "transactionType": "Nota Kredit dan Dokumen Pengganti",
-          "description": "Bea meterai atas nota kredit dan dokumen yang menjadi pengganti nota kredit, kwitansi, atau tanda terima pembayaran.",
+          "description": "Nota kredit dan dokumen yang menjadi penggantinya termasuk DOKUMEN YANG MENYATAKAN PENERIMAAN UANG (sejenis kwitansi), sehingga dikenai bea meterai Rp 10.000 per lembar apapun nilai uangnya — tanpa ambang Rp 5.000.000. Ambang nilai di atas Rp 5 juta hanya berlaku untuk kategori 'dokumen dengan nilai tertentu' (Pasal 3 ayat (1) huruf a jo. ayat (2) UU 10/2020).",
           "rate": {
             "type": "formula",
-            "value": "Rp 10.000 per lembar"
+            "value": "Rp 10.000 per lembar, apapun nilai uangnya"
           },
-          "taxBase": "Nota kredit dengan nilai > Rp 5.000.000",
+          "taxBase": "Setiap lembar nota kredit / dokumen pengganti (dokumen yang menyatakan penerimaan uang) — tanpa ambang nilai",
           "payer": "Pihak yang menandatangani nota kredit",
           "recipient": "Negara",
           "withholder": null,
@@ -1314,26 +1342,27 @@
           "legalBasis": [
             {
               "regulation": "UU 10/2020",
-              "article": "Pasal 3-5",
+              "article": "Pasal 3 ayat (1) huruf b jo. ayat (3) (dokumen yang menyatakan penerimaan uang)",
               "sourceUrl": "https://peraturan.bpk.go.id/Details/136460/uu-no-10-tahun-2020"
             }
           ],
           "supersedes": [],
           "supersededBy": [],
-          "notes": "Nota kredit dengan nilai ≤ Rp 5.000.000: tidak kena bea meterai. > Rp 5.000.000: Rp 10.000 per lembar.",
+          "notes": "Dokumen yang menyatakan penerimaan uang — kwitansi, nota kredit, cek, bilyet giro, wesel, dan sejenisnya — dikenai bea meterai Rp 10.000 per lembar berapapun nilai uangnya (Pasal 3 ayat (3) UU 10/2020). Versi lama entri ini menyebut ambang 'nilai > Rp 5.000.000' — itu kategori 'dokumen dengan nilai tertentu' dan tidak berlaku untuk nota kredit.",
+          "examples": [
+            {
+              "scenario": "Nota kredit nilai Rp 1.000.000",
+              "calculation": "Dokumen penerimaan uang → tanpa ambang",
+              "result": "Bea Meterai = Rp 10.000"
+            }
+          ],
           "tags": [
             "bea-meterai",
             "nota-kredit",
+            "penerimaan-uang",
             "berlaku"
           ],
-          "lastVerified": "2026-05-27",
-          "examples": [
-            {
-              "scenario": "Nota Kredit dan Dokumen Pengganti",
-              "calculation": "Sesuai formula yang berlaku",
-              "result": "Lihat ketentuan detail"
-            }
-          ]
+          "lastVerified": "2026-09-05"
         },
         {
           "id": "bea-meterai-pre2021",
@@ -1392,9 +1421,8 @@
           "transactionType": "Dokumen / Surat (UU 13/1985)",
           "description": "Bea Meterai Rp 1.000 berdasarkan UU 13/1985. Berlaku untuk dokumen dengan nilai > Rp 200.000. Periode 1986-1999.",
           "rate": {
-            "type": "percentage",
-            "value": 0,
-            "effectiveRate": "Rp 1.000 per lembar untuk dokumen > Rp 200.000"
+            "type": "formula",
+            "value": "Rp 1.000 per lembar"
           },
           "taxBase": "Dokumen dengan nominal > Rp 200.000",
           "payer": "Pihak yang menandatangani / membuat dokumen",
@@ -1436,9 +1464,8 @@
           "transactionType": "Dokumen / Surat (PP 23/2000)",
           "description": "Bea Meterai Rp 3.000 berdasarkan PP 23/2000. Berlaku untuk dokumen dengan nilai > Rp 500.000. Periode 2000-2006.",
           "rate": {
-            "type": "percentage",
-            "value": 0,
-            "effectiveRate": "Rp 3.000 per lembar untuk dokumen > Rp 500.000"
+            "type": "formula",
+            "value": "Rp 3.000 per lembar"
           },
           "taxBase": "Dokumen dengan nominal > Rp 500.000",
           "payer": "Pihak yang menandatangani / membuat dokumen",
@@ -1478,14 +1505,14 @@
       ]
     },
     {
-      "category": "Pajak Daerah",
+      "category": "BPHTB",
       "taxType": "BPHTB",
       "description": "Bea Perolehan Hak atas Tanah dan Bangunan - Pajak yang dikenakan atas perolehan hak atas tanah dan/atau bangunan (UU 1/2022 HKPD berlaku penuh sejak 5 Januari 2025)",
       "serviceTypes": null,
       "entries": [
         {
           "id": "bphtb-perolehan-umum",
-          "category": "Pajak Daerah",
+          "category": "BPHTB",
           "taxType": "BPHTB",
           "transactionType": "Perolehan Hak atas Tanah/Bangunan (Umum)",
           "description": "BPHTB atas perolehan hak atas tanah dan/atau bangunan melalui jual beli, tukar-menukar, hibah (selain hibah wasiat dan hibah sedarah garis keturunan lurus satu derajat), pemasukan dalam perseroan, pemisahan hak, penunjukan pembeli dalam lelang, pelaksanaan putusan hakim, penggabungan usaha, peleburan usaha, pemekaran usaha, hadiah, pemberian hak baru. Tarif paling tinggi 5% (Pasal 78 UU 1/2022).",
@@ -1504,7 +1531,7 @@
             {
               "regulation": "UU 1/2022 (HKPD)",
               "article": "Pasal 78, Pasal 80",
-              "sourceUrl": "https://peraturan.bpk.go.id/Details/186730/uu-no-1-tahun-2022"
+              "sourceUrl": "https://peraturan.bpk.go.id/Details/195696/uu-no-1-tahun-2022"
             }
           ],
           "supersedes": [
@@ -1531,15 +1558,15 @@
         },
         {
           "id": "bphtb-perolehan-umum-era-uu-28-2009",
-          "category": "Pajak Daerah",
+          "category": "BPHTB",
           "taxType": "BPHTB",
           "transactionType": "Perolehan Hak atas Tanah/Bangunan (Rejim UU 28/2009)",
-          "description": "BPHTB era UU 28/2009 dengan NPOPTKP Rp 80.000.000 untuk perorangan. Berakhir saat ketentuan BPHTB UU 1/2022 (HKPD) berlaku penuh pada 5 Januari 2025.",
+          "description": "BPHTB era UU 28/2009 dengan NPOPTKP Rp 60.000.000 untuk WP Orang Pribadi (minimum nasional, dapat lebih besar via Perda) dan Rp 80.000.000 × jumlah penerima hak untuk perolehan waris oleh badan. Berakhir saat ketentuan BPHTB UU 1/2022 (HKPD) berlaku penuh pada 5 Januari 2025.",
           "rate": {
             "type": "percentage",
             "value": 5
           },
-          "taxBase": "NPOP dikurangi NPOPTKP (Rp 80.000.000 untuk perorangan)",
+          "taxBase": "NPOP dikurangi NPOPTKP (Rp 60.000.000 untuk orang pribadi; Rp 300.000.000 untuk waris/hibah wasiat per penerima; Rp 80.000.000 × jumlah penerima hak untuk perolehan waris oleh badan)",
           "payer": "Penerima/pemperoleh hak",
           "recipient": "Pemerintah Daerah",
           "withholder": "PPAT / Notaris",
@@ -1557,12 +1584,12 @@
           "supersededBy": [
             "bphtb-perolehan-umum"
           ],
-          "notes": "Historis. NPOPTKP Rp 80.000.000 (perorangan) atau Rp 80.000.000 × jumlah penerima hak (waris). Digantikan NPOPTKP Rp 250.000.000 (perolehan umum) dan Rp 300.000.000 (waris/hibah wasiat) sesuai UU 1/2022.",
+          "notes": "Historis. NPOPTKP UU 28/2009 Pasal 5 ayat (3): Rp 60.000.000 untuk WP Orang Pribadi; Rp 300.000.000 untuk perolehan waris/hibah wasiat per penerima; Rp 80.000.000 × jumlah penerima hak untuk perolehan waris oleh badan. (Angka Rp 80.000.000 untuk orang pribadi hanyalah praktik sebagian Perda, mis. DKI Jakarta, bukan angka UU.) Digantikan NPOPTKP Rp 250.000.000 (perolehan umum) dan Rp 300.000.000 (waris/hibah wasiat) sesuai UU 1/2022.",
           "examples": [
             {
-              "scenario": "Membeli rumah NPOP Rp 1.000.000.000 (rejim lama s.d. 4 Jan 2025)",
-              "calculation": "5% × (1.000.000.000 - 80.000.000)",
-              "result": "BPHTB = Rp 46.000.000"
+              "scenario": "Membeli rumah NPOP Rp 1.000.000.000 oleh orang pribadi (rejim lama s.d. 4 Jan 2025)",
+              "calculation": "5% × (1.000.000.000 - 60.000.000)",
+              "result": "BPHTB = Rp 47.000.000"
             }
           ],
           "tags": [
@@ -1570,11 +1597,11 @@
             "historis",
             "uu-28-2009"
           ],
-          "lastVerified": "2026-08-28"
+          "lastVerified": "2026-09-05"
         },
         {
           "id": "bphtb-perolehan-waris",
-          "category": "Pajak Daerah",
+          "category": "BPHTB",
           "taxType": "BPHTB",
           "transactionType": "Perolehan Hak melalui Waris / Hibah Wasiat",
           "description": "BPHTB atas perolehan hak melalui waris dan hibah wasiat. NPOPTKP lebih tinggi (sekurang-kurangnya Rp 300.000.000) plus fasilitas BPHTB yang terutang hanya sebesar 50% dari yang seharusnya terutang (Pasal 83 UU 1/2022).",
@@ -1594,7 +1621,7 @@
             {
               "regulation": "UU 1/2022 (HKPD)",
               "article": "Pasal 80, Pasal 83",
-              "sourceUrl": "https://peraturan.bpk.go.id/Details/186730/uu-no-1-tahun-2022"
+              "sourceUrl": "https://peraturan.bpk.go.id/Details/195696/uu-no-1-tahun-2022"
             }
           ],
           "supersedes": [],
@@ -1619,7 +1646,7 @@
         },
         {
           "id": "bphtb-hibah-sedarah-keturunan-lurus",
-          "category": "Pajak Daerah",
+          "category": "BPHTB",
           "taxType": "BPHTB",
           "transactionType": "Hibah kepada Orang Pribadi Sedarah Garis Keturunan Lurus Satu Derajat",
           "description": "BPHTB atas hibah kepada orang pribadi yang memiliki hubungan sedarah dalam garis keturunan lurus satu derajat (orang tua-anak; kakek/nenek-cucu). NPOPTKP khusus sekurang-kurangnya Rp 60.000.000 (Pasal 80 ayat (1) huruf c UU 1/2022).",
@@ -1638,7 +1665,7 @@
             {
               "regulation": "UU 1/2022 (HKPD)",
               "article": "Pasal 80 ayat (1) huruf c",
-              "sourceUrl": "https://peraturan.bpk.go.id/Details/186730/uu-no-1-tahun-2022"
+              "sourceUrl": "https://peraturan.bpk.go.id/Details/195696/uu-no-1-tahun-2022"
             }
           ],
           "supersedes": [],
@@ -1663,7 +1690,7 @@
         },
         {
           "id": "bphtb-pengalihan-dinkes",
-          "category": "Pajak Daerah",
+          "category": "BPHTB",
           "taxType": "BPHTB",
           "transactionType": "Pengalihan Hak untuk Kepentingan Umum",
           "description": "BPHTB yang tidak dipungut atas pengalihan hak atas tanah dan/atau bangunan untuk kepentingan umum yang dilakukan oleh pemerintah.",
@@ -1682,7 +1709,7 @@
             {
               "regulation": "UU 1/2022 (HKPD)",
               "article": "Pasal 84",
-              "sourceUrl": "https://peraturan.bpk.go.id/Details/186730/uu-no-1-tahun-2022"
+              "sourceUrl": "https://peraturan.bpk.go.id/Details/195696/uu-no-1-tahun-2022"
             }
           ],
           "supersedes": [],
@@ -1708,7 +1735,7 @@
     {
       "category": "Cukai",
       "taxType": "Cukai",
-      "description": "Cukai — pungutan negara atas barang tertentu (hasil tembakau, etil alkohol, MMEA, KMEA, rokok elektrik) — tarif 2025 = 2024 (dibekukan s.d. 2027)",
+      "description": "Cukai — pungutan negara atas barang tertentu (hasil tembakau, etil alkohol, MMEA, KMEA, rokok elektrik) — tarif 2025 = 2024; 2025-2026 terkonfirmasi tidak naik (2027 masih komitmen kebijakan)",
       "serviceTypes": null,
       "entries": [
         {
@@ -1716,7 +1743,7 @@
           "category": "Cukai",
           "taxType": "Cukai",
           "transactionType": "Cukai Hasil Tembakau (Rokok)",
-          "description": "Cukai atas rokok berdasarkan UU 39/2007 dengan tarif spesifik per batang sesuai jenis dan golongan. Tarif 2025 = 2024 (dibekukan, dijamin tidak naik s.d. 2027) melalui PMK 97/2024, efektif 1 Januari 2025.",
+          "description": "Cukai atas rokok berdasarkan UU 39/2007 dengan tarif spesifik per batang sesuai jenis dan golongan. Tarif 2025 = 2024 melalui PMK 97/2024, efektif 1 Januari 2025; kenaikan 2026 terkonfirmasi tidak terjadi, sementara 2027 masih berupa komitmen kebijakan.",
           "rate": {
             "type": "formula",
             "value": "Tarif spesifik per batang sesuai jenis/golongan",
@@ -1743,7 +1770,7 @@
           ],
           "supersedes": [],
           "supersededBy": [],
-          "notes": "Tarif utama 2025 (= 2024, dibekukan s.d. 2027): SKM Gol I Rp 1.231/batang (HJE min Rp 2.375), SKM Gol II Rp 746; SPM Gol I Rp 1.336 (HJE min Rp 2.495), SPM Gol II Rp 794; SKT/SPT Gol I Rp 378 (HJE Rp 1.555-2.170) dan Rp 483 (HJE > Rp 2.170); SKT/SPT Gol II Rp 223; SKT/SPT Gol III Rp 122 (tarif terendah); SKTF/SPTF Rp 1.231; cerutu (CRT) s.d. Rp 110.000/gram. Hasil tembakau impor: SKM Rp 1.231, SPM Rp 1.336 per batang. Menggantikan basis tarif PMK 202/2023 (tahun 2024).",
+          "notes": "Tarif utama 2025 (= 2024): SKM Gol I Rp 1.231/batang (HJE min Rp 2.375), SKM Gol II Rp 746; SPM Gol I Rp 1.336 (HJE min Rp 2.495), SPM Gol II Rp 794; SKT/SPT Gol I Rp 378 (HJE Rp 1.555-2.170) dan Rp 483 (HJE > Rp 2.170); SKT/SPT Gol II Rp 223; SKT/SPT Gol III Rp 122 (tarif terendah); SKTF/SPTF Rp 1.231; cerutu (CRT) s.d. Rp 110.000/gram. Hasil tembakau impor: SKM Rp 1.231, SPM Rp 1.336 per batang. Menggantikan basis tarif PMK 202/2023 (tahun 2024). Konfirmasi 2026: Desember 2025 Menkeu Purbaya Yudhi Sadewa & DJBC menegaskan tarif CHT dan HJE tidak naik di 2026; status 2027 masih berupa komitmen kebijakan yang perlu dipantau.",
           "examples": [
             {
               "scenario": "Rokok SKM Gol I produksi 10.000 batang",
@@ -1843,7 +1870,7 @@
           ],
           "supersedes": [],
           "supersededBy": [],
-          "notes": "Sejak 1 Januari 2025 (PMK 96/2024, perubahan kedua atas PMK 193/2021): rokok elektrik padat Rp 3.074/gram (HJE min Rp 6.240/gram); rokok elektrik cair sistem terbuka Rp 636/ml (HJE min Rp 1.368/ml); rokok elektrik cair sistem tertutup Rp 6.776/ml (HJE min Rp 41.983/cartridge). Skema ad valorem (±15-27% HJE) yang berlaku Jul-Des 2024 via PMK 202/2023 sudah tidak berlaku. Tarif 2025 = 2024, dibekukan s.d. 2027.",
+          "notes": "Sejak 1 Januari 2025 (PMK 96/2024, perubahan kedua atas PMK 193/2021): rokok elektrik padat Rp 3.074/gram (HJE min Rp 6.240/gram); rokok elektrik cair sistem terbuka Rp 636/ml (HJE min Rp 1.368/ml); rokok elektrik cair sistem tertutup Rp 6.776/ml (HJE min Rp 41.983/cartridge). Skema ad valorem (±15-27% HJE) yang berlaku Jul-Des 2024 via PMK 202/2023 sudah tidak berlaku. Tarif 2025 = 2024; sama dengan CHT, kenaikan 2026 terkonfirmasi tidak terjadi (2027 masih komitmen kebijakan).",
           "examples": [
             {
               "scenario": "e-Liquid sistem terbuka 10.000 botol × 10 ml",
@@ -1873,14 +1900,17 @@
           "id": "pajak-daerah-hotel",
           "category": "Pajak Daerah",
           "taxType": "Pajak Daerah",
-          "transactionType": "Pajak Hotel",
-          "description": "Pajak atas pelayanan hotel. UU 1/2022 hanya menetapkan tarif maksimum 10% (tidak ada tarif minimum); besaran pastinya ditetapkan Perda.",
+          "transactionType": "PBJT Makanan/Minuman yang Disajikan di Hotel (eks Pajak Hotel)",
+          "description": "Sejak UU 1/2022 (HKPD) TIDAK ADA lagi pajak daerah atas penginapan/kamar hotel ('Pajak Hotel' era UU 28/2009 dihapus; penginapan tidak termasuk objek pajak daerah). Hotel hanya terkena PBJT atas makanan/minuman yang disajikan dalam kegiatan usaha hotelnya, dengan tarif paling rendah 0,5% dan paling tinggi 10% dari nilai konsumsi; besaran pastinya ditetapkan Perda.",
           "rate": {
-            "type": "percentage",
-            "value": 10,
-            "effectiveRate": "Tarif maksimum 10% (Pasal 58 UU 1/2022); Perda menetapkan s.d. 10%, umumnya 10% hotel berbintang"
+            "type": "range",
+            "value": [
+              0.5,
+              10
+            ],
+            "effectiveRate": "PBJT makanan/minuman yang disajikan: 0,5%-10% dari nilai konsumsi (Pasal 58 ayat (1) UU 1/2022); Perda menetapkan, umumnya 10%"
           },
-          "taxBase": "Penerimaan hotel",
+          "taxBase": "Nilai konsumsi (makanan/minuman yang disajikan di hotel)",
           "payer": "WP Daerah",
           "recipient": "Pemerintah Daerah",
           "withholder": null,
@@ -1890,25 +1920,27 @@
           "legalBasis": [
             {
               "regulation": "UU 1/2022 (HKPD)",
-              "article": "Pasal 58 ayat (1)",
-              "sourceUrl": "https://peraturan.bpk.go.id/Details/189054/uu-no-1-tahun-2022"
+              "article": "Pasal 50-51 dan Pasal 58 ayat (1)",
+              "sourceUrl": "https://peraturan.bpk.go.id/Details/195696/uu-no-1-tahun-2022"
             }
           ],
           "supersedes": [],
           "supersededBy": [],
-          "notes": "Tarif maksimum 10% dari penerimaan. UU 1/2022 tidak menetapkan minimum; tarif ditetapkan Perda dalam koridor maksimum tersebut. Ketentuan PBJT UU 1/2022 berlaku penuh sejak 5 Januari 2023.",
+          "notes": "Historis: 'Pajak Hotel' (paling tinggi 10% dari penerimaan pelayanan hotel) berlaku pada rezim UU 28/2009 dan berakhir saat ketentuan UU 1/2022 berlaku. Pada rezim HKPD tidak ada lagi pajak atas penginapan; jasa perhotelan (kamar) juga bukan objek PPN (Bukan JKP). Yang dapat dipungut di hotel adalah PBJT atas makanan/minuman yang disajikan. Ketentuan PBJT UU 1/2022 berlaku penuh sejak 5 Januari 2023.",
           "examples": [
             {
-              "scenario": "Hotel bintang 4 Rp 2.000.000/malam",
-              "calculation": "10%×2jt",
-              "result": "Pajak=R200.000"
+              "scenario": "Makan/minum di restoran hotel Rp 2.000.000 (tarif Perda 10%)",
+              "calculation": "10% × 2.000.000",
+              "result": "Pajak = Rp 200.000 (khusus makanan/minuman yang disajikan, bukan tarif atas kamar)"
             }
           ],
           "tags": [
             "pajak-daerah",
-            "hotel"
+            "pbjt",
+            "hotel",
+            "restoran"
           ],
-          "lastVerified": "2026-05-28"
+          "lastVerified": "2026-09-05"
         },
         {
           "id": "pajak-daerah-restoran",
@@ -1932,7 +1964,7 @@
             {
               "regulation": "UU 1/2022 (HKPD)",
               "article": "Pasal 58 ayat (1)",
-              "sourceUrl": "https://peraturan.bpk.go.id/Details/189054/uu-no-1-tahun-2022"
+              "sourceUrl": "https://peraturan.bpk.go.id/Details/195696/uu-no-1-tahun-2022"
             }
           ],
           "supersedes": [],
@@ -1942,7 +1974,7 @@
             {
               "scenario": "Makan di restoran Rp 500.000",
               "calculation": "10%×500rb",
-              "result": "Pajak=R50.000"
+              "result": "Pajak = Rp 50.000"
             }
           ],
           "tags": [
@@ -1956,14 +1988,14 @@
           "category": "Pajak Daerah",
           "taxType": "Pajak Daerah",
           "transactionType": "Pajak Hiburan",
-          "description": "Pajak atas jasa pertunjukan/hiburan (bioskop, karaoke, dll). Tarif paling tinggi 10%; khusus jasa hiburan tertentu (diskotek, karaoke, klab malam, bar, mandi uap/spa, dan sejenisnya) diberlakukan tarif paling rendah 40% dan paling tinggi 75% dari tarif maksimum tersebut (efektif 4%-7,5%).",
+          "description": "Pajak atas jasa pertunjukan/hiburan (bioskop, karaoke, dll). Tarif paling rendah 0,5% dan paling tinggi 10% dari nilai konsumsi; khusus jasa hiburan tertentu (diskotek, karaoke, klab malam, bar, dan sejenisnya) diberlakukan tarif paling rendah 40% dan paling tinggi 75% dari tarif maksimum tersebut (efektif 4%-7,5%).",
           "rate": {
             "type": "range",
             "value": [
-              0,
+              0.5,
               10
             ],
-            "effectiveRate": "Hiburan umum: maks 10%. Jasa hiburan tertentu (Pasal 58 ayat (2)): 40%-75% × tarif maksimum 10% = efektif 4%-7,5%"
+            "effectiveRate": "Hiburan umum: 0,5%-10% (maks 10%). Jasa hiburan tertentu (Pasal 58 ayat (2)): 40%-75% × tarif maksimum 10% = efektif 4%-7,5%"
           },
           "taxBase": "Penerimaan / nilai jasa hiburan",
           "payer": "WP Daerah",
@@ -1976,39 +2008,37 @@
             {
               "regulation": "UU 1/2022 (HKPD)",
               "article": "Pasal 58 ayat (1)-(2)",
-              "sourceUrl": "https://peraturan.bpk.go.id/Details/189054/uu-no-1-tahun-2022"
+              "sourceUrl": "https://peraturan.bpk.go.id/Details/195696/uu-no-1-tahun-2022"
             }
           ],
           "supersedes": [],
           "supersededBy": [],
-          "notes": "Tarif maksimum 10% untuk jasa pertunjukan/hiburan umum. Khusus jasa hiburan pada diskotek, karaoke, klab malam, bar, mandi uap/spa, dan sejenisnya: tarif paling rendah 40% dan paling tinggi 75% DARI tarif maksimum (efektif 4%-7,5%). Ketentuan 40%-75% ini pernah diuji di Mahkamah Konstitusi (kasus tarif pajak hiburan) namun tetap berlaku. Angka 35% (era UU 28/2009) tidak lagi berlaku.",
+          "notes": "Tarif maksimum 10% untuk jasa pertunjukan/hiburan umum (paling rendah 0,5%). Khusus jasa hiburan pada diskotek, karaoke, klab malam, bar, dan sejenisnya: tarif paling rendah 40% dan paling tinggi 75% DARI tarif maksimum (efektif 4%-7,5%). Mandi uap/spa TIDAK termasuk lagi jasa hiburan: Putusan MK No. 19/PUU-XXII/2024 (diucapkan 3 Januari 2025) menyatakan frasa 'dan mandi uap/spa' dalam Pasal 55 ayat (1) huruf l UU 1/2022 bertentangan dengan UUD 1945 secara bersyarat sepanjang tidak dimaknai sebagai bagian dari jasa pelayanan kesehatan tradisional; namun dalil bahwa tarif 40%-75% diskriminatif ditolak, sehingga Pasal 58 ayat (2) tetap berlaku untuk jasa hiburan tertentu lainnya. Angka 35% (era UU 28/2009) tidak lagi berlaku.",
           "examples": [
             {
               "scenario": "Tiket bioskop Rp 75.000 (hiburan umum, tarif Perda 10%)",
               "calculation": "10%×75rb",
-              "result": "Pajak=R7.500"
+              "result": "Pajak = Rp 7.500"
             }
           ],
           "tags": [
             "pajak-daerah",
             "hiburan"
           ],
-          "lastVerified": "2026-05-28"
+          "lastVerified": "2026-09-05"
         },
         {
           "id": "pajak-daerah-reklame",
           "category": "Pajak Daerah",
           "taxType": "Pajak Daerah",
           "transactionType": "Pajak Reklame",
-          "description": "Pajak atas penyelenggaraan reklame.",
+          "description": "Pajak atas penyelenggaraan reklame. UU 1/2022 hanya menetapkan tarif maksimum 25% (Pasal 63 ayat (1)); besaran pastinya ditetapkan Perda.",
           "rate": {
-            "type": "range",
-            "value": [
-              5,
-              25
-            ]
+            "type": "percentage",
+            "value": 25,
+            "effectiveRate": "Tarif paling tinggi 25% dari NSR (Pasal 63 ayat (1) UU 1/2022); besaran pastinya ditetapkan Perda"
           },
-          "taxBase": "NJOR / nilai sewa reklame",
+          "taxBase": "NSR (Nilai Sewa Reklame)",
           "payer": "WP Daerah",
           "recipient": "Pemerintah Daerah",
           "withholder": null,
@@ -2018,36 +2048,36 @@
           "legalBasis": [
             {
               "regulation": "UU 1/2022 (HKPD)",
-              "article": "Pasal 60",
-              "sourceUrl": "https://peraturan.bpk.go.id/Details/189054/uu-no-1-tahun-2022"
+              "article": "Pasal 60 (objek); Pasal 63 ayat (1) (tarif maksimum)",
+              "sourceUrl": "https://peraturan.bpk.go.id/Details/195696/uu-no-1-tahun-2022"
             }
           ],
           "supersedes": [],
           "supersededBy": [],
-          "notes": "Tarif 5-25% dari NJOR.",
+          "notes": "Tarif paling tinggi 25% dari NSR (Nilai Sewa Reklame) — istilah UU 1/2022, menggantikan NJOR era UU 28/2009. UU tidak menetapkan tarif minimum; minimum tertentu hanya praktik beberapa Perda.",
           "examples": [
             {
-              "scenario": "Reklame NJOR Rp 20.000.000/tahun",
+              "scenario": "Reklame NSR Rp 20.000.000/tahun (tarif maksimum)",
               "calculation": "25%×20jt",
-              "result": "Pajak=R5.000.000"
+              "result": "Pajak = Rp 5.000.000"
             }
           ],
           "tags": [
             "pajak-daerah",
             "reklame"
           ],
-          "lastVerified": "2026-05-28"
+          "lastVerified": "2026-09-05"
         },
         {
           "id": "pajak-daerah-penerangan-jalan",
           "category": "Pajak Daerah",
           "taxType": "Pajak Daerah",
           "transactionType": "Pajak Penerangan Jalan",
-          "description": "Pajak atas penggunaan listrik PJU. Tarif maksimum 10% dari nilai tenaga listrik (Pasal 58 UU 1/2022).",
+          "description": "Pajak atas penggunaan listrik PJU. Tarif maksimum 10% dari nilai tenaga listrik (Pasal 63 ayat (1) UU 1/2022).",
           "rate": {
             "type": "percentage",
             "value": 10,
-            "effectiveRate": "Tarif maksimum 10% (Pasal 58 UU 1/2022); besaran pastinya ditetapkan Perda"
+            "effectiveRate": "Tarif maksimum 10% (Pasal 63 ayat (1) UU 1/2022); besaran pastinya ditetapkan Perda"
           },
           "taxBase": "Nilai tenaga listrik",
           "payer": "WP Daerah",
@@ -2059,36 +2089,36 @@
           "legalBasis": [
             {
               "regulation": "UU 1/2022 (HKPD)",
-              "article": "Pasal 58 ayat (1)",
-              "sourceUrl": "https://peraturan.bpk.go.id/Details/189054/uu-no-1-tahun-2022"
+              "article": "Pasal 63 ayat (1)",
+              "sourceUrl": "https://peraturan.bpk.go.id/Details/195696/uu-no-1-tahun-2022"
             }
           ],
           "supersedes": [],
           "supersededBy": [],
-          "notes": "Tarif maksimum 10% dari nilai tenaga listrik yang digunakan (sebelumnya maks 5% era UU 28/2009). Ketentuan PBJT UU 1/2022 berlaku penuh sejak 5 Januari 2023.",
+          "notes": "Tarif maksimum 10% dari nilai tenaga listrik yang digunakan. Catatan historis: UU 28/2009 juga sudah menetapkan maksimum 10% (bukan 5%). Ketentuan PPJ UU 1/2022 berlaku penuh sejak 5 Januari 2023.",
           "examples": [
             {
               "scenario": "Listrik PJU Rp 5.000.000/bulan",
               "calculation": "5%×5jt",
-              "result": "PPJ=R250.000"
+              "result": "PPJ = Rp 250.000"
             }
           ],
           "tags": [
             "pajak-daerah",
             "ppj"
           ],
-          "lastVerified": "2026-05-28"
+          "lastVerified": "2026-09-05"
         },
         {
           "id": "pajak-daerah-mineral-air",
           "category": "Pajak Daerah",
           "taxType": "Pajak Daerah",
           "transactionType": "Pajak MBLB",
-          "description": "Pajak atas pengambilan/eksploitasi mineral bukan logam dan batuan. Tarif maksimum 20% dari nilai jual penghasilan (NJP) per Pasal 58 UU 1/2022.",
+          "description": "Pajak atas pengambilan/eksploitasi mineral bukan logam dan batuan. Tarif maksimum 20% dari nilai jual penghasilan (NJP) per Pasal 63 ayat (1) UU 1/2022.",
           "rate": {
             "type": "percentage",
             "value": 20,
-            "effectiveRate": "Tarif maksimum 20% (Pasal 58 UU 1/2022); besaran pastinya ditetapkan Perda"
+            "effectiveRate": "Tarif maksimum 20% (Pasal 63 ayat (1) UU 1/2022); besaran pastinya ditetapkan Perda"
           },
           "taxBase": "NJP (Nilai Jual Penghasilan)",
           "payer": "WP Daerah",
@@ -2100,40 +2130,38 @@
           "legalBasis": [
             {
               "regulation": "UU 1/2022 (HKPD)",
-              "article": "Pasal 58",
-              "sourceUrl": "https://peraturan.bpk.go.id/Details/189054/uu-no-1-tahun-2022"
+              "article": "Pasal 63 ayat (1)",
+              "sourceUrl": "https://peraturan.bpk.go.id/Details/195696/uu-no-1-tahun-2022"
             }
           ],
           "supersedes": [],
           "supersededBy": [],
-          "notes": "Tarif maksimum 20% dari NJP (sebelumnya maks 25% era UU 28/2009). Ketentuan PBJT UU 1/2022 berlaku penuh sejak 5 Januari 2023.",
+          "notes": "Tarif maksimum 20% dari NJP (sebelumnya maks 25% era UU 28/2009). Ketentuan MBLB UU 1/2022 berlaku penuh sejak 5 Januari 2023.",
           "examples": [
             {
               "scenario": "Penambangan pasir NJP Rp 100.000.000",
               "calculation": "10%×100jt",
-              "result": "Pajak=R10.000.000"
+              "result": "Pajak = Rp 10.000.000"
             }
           ],
           "tags": [
             "pajak-daerah",
             "mblb"
           ],
-          "lastVerified": "2026-05-28"
+          "lastVerified": "2026-09-05"
         },
         {
           "id": "pajak-daerah-parkir",
           "category": "Pajak Daerah",
           "taxType": "Pajak Daerah",
-          "transactionType": "Pajak Parkir",
-          "description": "Pajak atas penyelenggaraan tempat parkir.",
+          "transactionType": "PBJT Jasa Parkir (eks Pajak Parkir)",
+          "description": "Pajak Barang dan Jasa Tertentu (PBJT) atas jasa penyediaan tempat parkir. Sejak UU 1/2022, jasa parkir merupakan salah satu objek PBJT (bukan lagi 'Pajak Parkir' terpisah) dengan tarif paling tinggi 10% dari nilai konsumsi; besaran pastinya ditetapkan Perda dalam koridor maksimum 10%. Tarif s.d. 20% hanya sah pada rezim lama (PP 65/2001-UU 28/2009).",
           "rate": {
-            "type": "range",
-            "value": [
-              5,
-              20
-            ]
+            "type": "percentage",
+            "value": 10,
+            "effectiveRate": "Tarif paling tinggi 10% dari nilai konsumsi (Pasal 58 ayat (1) UU 1/2022); Perda menetapkan s.d. maksimum 10%"
           },
-          "taxBase": "Penerimaan parkir",
+          "taxBase": "Nilai konsumsi (penerimaan jasa parkir)",
           "payer": "WP Daerah",
           "recipient": "Pemerintah Daerah",
           "withholder": null,
@@ -2143,40 +2171,39 @@
           "legalBasis": [
             {
               "regulation": "UU 1/2022 (HKPD)",
-              "article": "Pasal 60",
-              "sourceUrl": "https://peraturan.bpk.go.id/Details/189054/uu-no-1-tahun-2022"
+              "article": "Pasal 58 ayat (1)",
+              "sourceUrl": "https://peraturan.bpk.go.id/Details/195696/uu-no-1-tahun-2022"
             }
           ],
           "supersedes": [],
           "supersededBy": [],
-          "notes": "Tarif 5-20%. Jakarta umumnya 15-20%.",
+          "notes": "Sejak UU 1/2022 (HKPD), pajak parkir dilebur ke PBJT Jasa Parkir dengan tarif paling tinggi 10% dari nilai konsumsi (Pasal 58 ayat (1)). Naik dari era UU 28/2009/PP 65/2001 yang membolehkan s.d. 20%. Ketentuan PBJT berlaku penuh sejak 5 Januari 2023; Perda daerah menyesuaikan dengan maksimum 10%.",
           "examples": [
             {
-              "scenario": "Parkir mall Rp 10.000",
-              "calculation": "20%×10rb",
-              "result": "Pajak=R2.000"
+              "scenario": "Parkir mall Rp 10.000 (tarif Perda 10%)",
+              "calculation": "10%×10rb",
+              "result": "Pajak = Rp 1.000"
             }
           ],
           "tags": [
             "pajak-daerah",
+            "pbjt",
             "parkir"
           ],
-          "lastVerified": "2026-05-28"
+          "lastVerified": "2026-09-05"
         },
         {
           "id": "pajak-daerah-air-tanah",
           "category": "Pajak Daerah",
           "taxType": "Pajak Daerah",
           "transactionType": "Pajak Air Tanah/Permukaan",
-          "description": "Pajak atas pengambilan air tanah/permukaan.",
+          "description": "Pajak atas pengambilan air tanah/permukaan. UU 1/2022 menetapkan tarif paling tinggi 20% (Pasal 63 ayat (1)); besaran pastinya ditetapkan Perda.",
           "rate": {
-            "type": "range",
-            "value": [
-              5,
-              20
-            ]
+            "type": "percentage",
+            "value": 20,
+            "effectiveRate": "Tarif paling tinggi 20% dari NPA (Pasal 63 ayat (1) UU 1/2022); besaran pastinya ditetapkan Perda"
           },
-          "taxBase": "NPA",
+          "taxBase": "NPA (Nilai Perolehan Air Tanah/Permukaan)",
           "payer": "WP Daerah",
           "recipient": "Pemerintah Daerah",
           "withholder": null,
@@ -2186,37 +2213,37 @@
           "legalBasis": [
             {
               "regulation": "UU 1/2022 (HKPD)",
-              "article": "Pasal 60",
-              "sourceUrl": "https://peraturan.bpk.go.id/Details/189054/uu-no-1-tahun-2022"
+              "article": "Pasal 63 ayat (1)",
+              "sourceUrl": "https://peraturan.bpk.go.id/Details/195696/uu-no-1-tahun-2022"
             }
           ],
           "supersedes": [],
           "supersededBy": [],
-          "notes": "Tarif 5-20% dari NPA.",
+          "notes": "Tarif paling tinggi 20% dari NPA (Pasal 63 ayat (1) UU 1/2022). UU tidak menetapkan tarif minimum; besaran ditetapkan Perda.",
           "examples": [
             {
               "scenario": "Industri air tanah NPA Rp 50.000.000/tahun",
               "calculation": "10%×50jt",
-              "result": "Pajak=R5.000.000"
+              "result": "Pajak = Rp 5.000.000"
             }
           ],
           "tags": [
             "pajak-daerah",
             "air-tanah"
           ],
-          "lastVerified": "2026-05-28"
+          "lastVerified": "2026-09-05"
         }
       ]
     },
     {
-      "category": "Pajak Daerah",
+      "category": "PBB",
       "taxType": "PBB",
       "description": "Pajak Bumi dan Bangunan - Pajak atas bumi dan/atau bangunan yang dimiliki, dikuasai, dan/atau dimanfaatkan",
       "serviceTypes": null,
       "entries": [
         {
           "id": "pbb-perkotaan",
-          "category": "Pajak Daerah",
+          "category": "PBB",
           "taxType": "PBB",
           "transactionType": "PBB Perkotaan dan Perdesaan (PBB-P2)",
           "description": "Pajak Bumi dan Bangunan Perkotaan dan Perdesaan (PBB-P2) yang dikelola oleh Pemerintah Daerah sejak UU HKPD berlaku. Tarif ditetapkan Perda, paling tinggi 0,5%, berupa tarif progresif wajib dengan jumlah jenjang paling sedikit 3 dan paling banyak 10.",
@@ -2238,7 +2265,7 @@
             {
               "regulation": "UU 1/2022 (HKPD)",
               "article": "Pasal 39-46 (tarif: Pasal 41)",
-              "sourceUrl": "https://peraturan.bpk.go.id/Details/189054/uu-no-1-tahun-2022"
+              "sourceUrl": "https://peraturan.bpk.go.id/Details/195696/uu-no-1-tahun-2022"
             }
           ],
           "supersedes": [],
@@ -2263,15 +2290,16 @@
         },
         {
           "id": "pbb-perkebunan",
-          "category": "Pajak Daerah",
+          "category": "PBB",
           "taxType": "PBB",
           "transactionType": "PBB Perkebunan (PBB-P3)",
-          "description": "Pajak Bumi dan Bangunan untuk sektor perkebunan yang dikelola oleh Pemerintah Pusat.",
+          "description": "Pajak Bumi dan Bangunan untuk sektor perkebunan yang dikelola oleh Pemerintah Pusat. Tarif tunggal 0,5% dari NJKP (rezim UU 12/1994) masih dipakai pada masa transisi sampai Peraturan Pemerintah menetapkan tarif baru sesuai UU 1/2022 (band 0,01%-0,2% dari NJKP).",
           "rate": {
             "type": "percentage",
-            "value": 0.05
+            "value": 0.5,
+            "effectiveRate": "0,5% × NJKP; NJKP = 40% × (NJOP - NJOPTKP Rp 12.000.000) sehingga efektif ± 0,2% dari NJOP. Band tarif baru 0,01%-0,2% dari NJKP (Pasal 48 ayat (1) UU 1/2022) menunggu Peraturan Pemerintah"
           },
-          "taxBase": "NJOP bumi dan bangunan perkebunan",
+          "taxBase": "NJKP (Nilai Jual Kena Pajak) = 40% × (NJOP - NJOPTKP Rp 12.000.000) untuk objek sektor perkebunan (PP 25/2002; NJOPTKP per PMK 23/PMK.03/2014)",
           "payer": "Pemilik/penguasaan perkebunan",
           "recipient": "Negara (Pemerintah Pusat)",
           "withholder": null,
@@ -2281,13 +2309,27 @@
           "legalBasis": [
             {
               "regulation": "UU 1/2022 (HKPD)",
-              "article": "Pasal 47-52",
-              "sourceUrl": "https://peraturan.bpk.go.id/Details/189054/uu-no-1-tahun-2022"
+              "article": "Pasal 47-49 (PBB-P3 dikelola Pemerintah Pusat; tarif 0,01%-0,2% × NJKP ditetapkan Peraturan Pemerintah; NJKP ditetapkan PMK)",
+              "sourceUrl": "https://peraturan.bpk.go.id/Details/195696/uu-no-1-tahun-2022"
+            },
+            {
+              "regulation": "PP 25/2002",
+              "article": "Pasal 1 (NJKP 40% dari NJOP untuk objek PBB sektor perkebunan, kehutanan, dan pertambangan)",
+              "sourceUrl": "https://peraturan.bpk.go.id/Details/52422/pp-no-25-tahun-2002"
+            },
+            {
+              "regulation": "UU 12/1994",
+              "article": "Pasal 5 (tarif PBB paling tinggi 0,5% × NJKP — dipakai masa transisi sampai PP tarif PBB-P3 terbit)",
+              "sourceUrl": "https://peraturan.bpk.go.id/Details/46237/uu-no-12-tahun-1994"
+            },
+            {
+              "regulation": "PMK 23/PMK.03/2014",
+              "article": "Pasal 2 (NJOPTKP PBB selain PBB-P2 = Rp 12.000.000)"
             }
           ],
           "supersedes": [],
           "supersededBy": [],
-          "notes": "PBB Perkebunan dikelola oleh Pemerintah Pusat dengan tarif 0,05% dari NJOP berdasarkan peraturan Menteri Keuangan pelaksana PBB-P3. Band Pasal 48 UU 1/2022: paling rendah 0,01% dan paling tinggi 0,2%. Tidak ada NJOPTKP.",
+          "notes": "Tarif tunggal '0,05% dari NJOP' tidak ditemukan dasar hukumnya pada peraturan pelaksana mana pun dan telah dikoreksi. Konfirmasi resmi DJP (Mei 2026): perhitungan PBB-P3 masih memakai PBB = 0,5% × NJKP dengan NJKP = 40% × (NJOP - NJOPTKP Rp 12 juta) berdasarkan PP 25/2002 jo. PMK 23/PMK.03/2014, sampai tarif baru ditetapkan dengan Peraturan Pemerintah sesuai Pasal 48 ayat (2) UU 1/2022 (band 0,01%-0,2% dari NJKP).",
           "tags": [
             "pbb",
             "perkebunan",
@@ -2295,26 +2337,27 @@
             "pusat",
             "berlaku"
           ],
-          "lastVerified": "2026-05-27",
+          "lastVerified": "2026-09-05",
           "examples": [
             {
-              "scenario": "PBB Perkebunan (PBB-P3) Rp 100.000.000",
-              "calculation": "0.05% × 100.000.000",
-              "result": "Pajak = Rp 50.000"
+              "scenario": "Objek perkebunan dengan NJOP Rp 100.000.000",
+              "calculation": "NJKP = 40% × (100.000.000 - 12.000.000) = 35.200.000; PBB = 0,5% × 35.200.000",
+              "result": "Pajak = Rp 176.000"
             }
           ]
         },
         {
           "id": "pbb-kehutanan",
-          "category": "Pajak Daerah",
+          "category": "PBB",
           "taxType": "PBB",
           "transactionType": "PBB Kehutanan (PBB-P3)",
-          "description": "Pajak Bumi dan Bangunan untuk sektor kehutanan yang dikelola oleh Pemerintah Pusat.",
+          "description": "Pajak Bumi dan Bangunan untuk sektor kehutanan yang dikelola oleh Pemerintah Pusat. Tarif tunggal 0,5% dari NJKP (rezim UU 12/1994) masih dipakai pada masa transisi sampai Peraturan Pemerintah menetapkan tarif baru sesuai UU 1/2022 (band 0,01%-0,2% dari NJKP).",
           "rate": {
             "type": "percentage",
-            "value": 0.05
+            "value": 0.5,
+            "effectiveRate": "0,5% × NJKP; NJKP = 40% × (NJOP - NJOPTKP Rp 12.000.000) sehingga efektif ± 0,2% dari NJOP. Band tarif baru 0,01%-0,2% dari NJKP (Pasal 48 ayat (1) UU 1/2022) menunggu Peraturan Pemerintah"
           },
-          "taxBase": "NJOP bumi dan bangunan kehutanan",
+          "taxBase": "NJKP (Nilai Jual Kena Pajak) = 40% × (NJOP - NJOPTKP Rp 12.000.000) untuk objek sektor kehutanan (PP 25/2002; NJOPTKP per PMK 23/PMK.03/2014)",
           "payer": "Pemilik/penguasaan kawasan hutan",
           "recipient": "Negara (Pemerintah Pusat)",
           "withholder": null,
@@ -2324,13 +2367,27 @@
           "legalBasis": [
             {
               "regulation": "UU 1/2022 (HKPD)",
-              "article": "Pasal 47-52",
-              "sourceUrl": "https://peraturan.bpk.go.id/Details/189054/uu-no-1-tahun-2022"
+              "article": "Pasal 47-49 (PBB-P3 dikelola Pemerintah Pusat; tarif 0,01%-0,2% × NJKP ditetapkan Peraturan Pemerintah; NJKP ditetapkan PMK)",
+              "sourceUrl": "https://peraturan.bpk.go.id/Details/195696/uu-no-1-tahun-2022"
+            },
+            {
+              "regulation": "PP 25/2002",
+              "article": "Pasal 1 (NJKP 40% dari NJOP untuk objek PBB sektor perkebunan, kehutanan, dan pertambangan)",
+              "sourceUrl": "https://peraturan.bpk.go.id/Details/52422/pp-no-25-tahun-2002"
+            },
+            {
+              "regulation": "UU 12/1994",
+              "article": "Pasal 5 (tarif PBB paling tinggi 0,5% × NJKP — dipakai masa transisi sampai PP tarif PBB-P3 terbit)",
+              "sourceUrl": "https://peraturan.bpk.go.id/Details/46237/uu-no-12-tahun-1994"
+            },
+            {
+              "regulation": "PMK 23/PMK.03/2014",
+              "article": "Pasal 2 (NJOPTKP PBB selain PBB-P2 = Rp 12.000.000)"
             }
           ],
           "supersedes": [],
           "supersededBy": [],
-          "notes": "PBB Kehutanan dikelola oleh Pemerintah Pusat dengan tarif 0,05% dari NJOP berdasarkan peraturan Menteri Keuangan pelaksana PBB-P3. Band Pasal 48 UU 1/2022: paling rendah 0,01% dan paling tinggi 0,2%. Tidak ada NJOPTKP.",
+          "notes": "Tarif tunggal '0,05% dari NJOP' tidak ditemukan dasar hukumnya pada peraturan pelaksana mana pun dan telah dikoreksi. Konfirmasi resmi DJP (Mei 2026): perhitungan PBB-P3 masih memakai PBB = 0,5% × NJKP dengan NJKP = 40% × (NJOP - NJOPTKP Rp 12 juta) berdasarkan PP 25/2002 jo. PMK 23/PMK.03/2014, sampai tarif baru ditetapkan dengan Peraturan Pemerintah sesuai Pasal 48 ayat (2) UU 1/2022 (band 0,01%-0,2% dari NJKP).",
           "tags": [
             "pbb",
             "kehutanan",
@@ -2338,26 +2395,27 @@
             "pusat",
             "berlaku"
           ],
-          "lastVerified": "2026-05-27",
+          "lastVerified": "2026-09-05",
           "examples": [
             {
-              "scenario": "PBB Kehutanan (PBB-P3) Rp 100.000.000",
-              "calculation": "0.05% × 100.000.000",
-              "result": "Pajak = Rp 50.000"
+              "scenario": "Objek kehutanan dengan NJOP Rp 100.000.000",
+              "calculation": "NJKP = 40% × (100.000.000 - 12.000.000) = 35.200.000; PBB = 0,5% × 35.200.000",
+              "result": "Pajak = Rp 176.000"
             }
           ]
         },
         {
           "id": "pbb-pertambangan",
-          "category": "Pajak Daerah",
+          "category": "PBB",
           "taxType": "PBB",
           "transactionType": "PBB Pertambangan (PBB-P3)",
-          "description": "Pajak Bumi dan Bangunan untuk sektor pertambangan yang dikelola oleh Pemerintah Pusat.",
+          "description": "Pajak Bumi dan Bangunan untuk sektor pertambangan yang dikelola oleh Pemerintah Pusat. Tarif tunggal 0,5% dari NJKP (rezim UU 12/1994) masih dipakai pada masa transisi sampai Peraturan Pemerintah menetapkan tarif baru sesuai UU 1/2022 (band 0,01%-0,2% dari NJKP).",
           "rate": {
             "type": "percentage",
-            "value": 0.05
+            "value": 0.5,
+            "effectiveRate": "0,5% × NJKP; NJKP = 40% × (NJOP - NJOPTKP Rp 12.000.000) sehingga efektif ± 0,2% dari NJOP. Band tarif baru 0,01%-0,2% dari NJKP (Pasal 48 ayat (1) UU 1/2022) menunggu Peraturan Pemerintah"
           },
-          "taxBase": "NJOP bumi dan bangunan pertambangan",
+          "taxBase": "NJKP (Nilai Jual Kena Pajak) = 40% × (NJOP - NJOPTKP Rp 12.000.000) untuk objek sektor pertambangan (PP 25/2002; NJOPTKP per PMK 23/PMK.03/2014)",
           "payer": "Pemilik/penguasaan area pertambangan",
           "recipient": "Negara (Pemerintah Pusat)",
           "withholder": null,
@@ -2367,13 +2425,27 @@
           "legalBasis": [
             {
               "regulation": "UU 1/2022 (HKPD)",
-              "article": "Pasal 47-52",
-              "sourceUrl": "https://peraturan.bpk.go.id/Details/189054/uu-no-1-tahun-2022"
+              "article": "Pasal 47-49 (PBB-P3 dikelola Pemerintah Pusat; tarif 0,01%-0,2% × NJKP ditetapkan Peraturan Pemerintah; NJKP ditetapkan PMK)",
+              "sourceUrl": "https://peraturan.bpk.go.id/Details/195696/uu-no-1-tahun-2022"
+            },
+            {
+              "regulation": "PP 25/2002",
+              "article": "Pasal 1 (NJKP 40% dari NJOP untuk objek PBB sektor perkebunan, kehutanan, dan pertambangan)",
+              "sourceUrl": "https://peraturan.bpk.go.id/Details/52422/pp-no-25-tahun-2002"
+            },
+            {
+              "regulation": "UU 12/1994",
+              "article": "Pasal 5 (tarif PBB paling tinggi 0,5% × NJKP — dipakai masa transisi sampai PP tarif PBB-P3 terbit)",
+              "sourceUrl": "https://peraturan.bpk.go.id/Details/46237/uu-no-12-tahun-1994"
+            },
+            {
+              "regulation": "PMK 23/PMK.03/2014",
+              "article": "Pasal 2 (NJOPTKP PBB selain PBB-P2 = Rp 12.000.000)"
             }
           ],
           "supersedes": [],
           "supersededBy": [],
-          "notes": "PBB Pertambangan dikelola oleh Pemerintah Pusat dengan tarif 0,05% dari NJOP berdasarkan peraturan Menteri Keuangan pelaksana PBB-P3. Band Pasal 48 UU 1/2022: paling rendah 0,01% dan paling tinggi 0,2%. Tidak ada NJOPTKP.",
+          "notes": "Tarif tunggal '0,05% dari NJOP' tidak ditemukan dasar hukumnya pada peraturan pelaksana mana pun dan telah dikoreksi. Konfirmasi resmi DJP (Mei 2026): perhitungan PBB-P3 masih memakai PBB = 0,5% × NJKP dengan NJKP = 40% × (NJOP - NJOPTKP Rp 12 juta) berdasarkan PP 25/2002 jo. PMK 23/PMK.03/2014, sampai tarif baru ditetapkan dengan Peraturan Pemerintah sesuai Pasal 48 ayat (2) UU 1/2022 (band 0,01%-0,2% dari NJKP).",
           "tags": [
             "pbb",
             "pertambangan",
@@ -2381,12 +2453,12 @@
             "pusat",
             "berlaku"
           ],
-          "lastVerified": "2026-05-27",
+          "lastVerified": "2026-09-05",
           "examples": [
             {
-              "scenario": "PBB Pertambangan (PBB-P3) Rp 100.000.000",
-              "calculation": "0.05% × 100.000.000",
-              "result": "Pajak = Rp 50.000"
+              "scenario": "Objek pertambangan dengan NJOP Rp 100.000.000",
+              "calculation": "NJKP = 40% × (100.000.000 - 12.000.000) = 35.200.000; PBB = 0,5% × 35.200.000",
+              "result": "Pajak = Rp 176.000"
             }
           ]
         }
@@ -2625,23 +2697,29 @@
           "status": "berlaku",
           "legalBasis": [
             {
-              "regulation": "PMK 122/2015",
+              "regulation": "PMK 101/PMK.010/2016",
               "article": "Pasal 1",
-              "sourceUrl": "https://peraturan.bpk.go.id/Details/51529/pmk-no-122-tahun-2015"
+              "sourceUrl": "https://klikpajak.id/wp-content/uploads/2021/04/PMK-Nomor-101-Tahun-2016.pdf"
+            },
+            {
+              "regulation": "UU 7/2021 (HPP)",
+              "article": "Pasal 7 ayat (1)",
+              "sourceUrl": "https://peraturan.bpk.go.id/Details/185162/uu-no-7-tahun-2021",
+              "pasalUrl": "https://pasal.id/peraturan/uu/uu-no-7-tahun-2021"
             }
           ],
           "supersedes": [
             "pph-21-ptkp-2009"
           ],
           "supersededBy": [],
-          "notes": "PTKP: TK/0 = Rp 54.000.000; K/0 = Rp 58.500.000; K/1 = Rp 63.000.000; K/2 = Rp 67.500.000; K/3 = Rp 72.000.000. Belum ada perubahan sejak PMK 122/2015.",
+          "notes": "PTKP: TK/0 = Rp 54.000.000; K/0 = Rp 58.500.000; K/1 = Rp 63.000.000; K/2 = Rp 67.500.000; K/3 = Rp 72.000.000. PTKP Rp 54 juta (TK/0) ditetapkan PMK 101/PMK.010/2016 (YA 2016; PMK 122/2015 hanya menetapkan PTKP Rp 36 juta untuk YA 2015) — dan pasca UU HPP angka PTKP ini juga tertanam dalam UU 7/2021 Pasal 7 ayat (1). Belum ada perubahan angka sejak 2016.",
           "tags": [
             "pph-21",
             "ptkp",
             "pengurang",
             "berlaku"
           ],
-          "lastVerified": "2026-05-26",
+          "lastVerified": "2026-09-05",
           "examples": [
             {
               "scenario": "PTKP (Penghasilan Tidak Kena Pajak)",
@@ -2806,15 +2884,11 @@
               "regulation": "UU 7/2021 (HPP)",
               "article": "Pasal 4 ayat (3) huruf f",
               "sourceUrl": "https://peraturan.bpk.go.id/Details/185162/uu-no-7-tahun-2021"
-            },
-            {
-              "regulation": "PP 60/2023",
-              "article": "Pasal 6"
             }
           ],
           "supersedes": [],
           "supersededBy": [],
-          "notes": "SHU koperasi yang dibayarkan kepada anggota WP OP dikenakan PPh final 0% (bebas pajak). Fasilitas ini diberikan untuk mendukung perkembangan koperasi.",
+          "notes": "SHU koperasi yang dibayarkan kepada anggota WP OP dikenakan PPh final 0% (bebas pajak, dikecualikan dari objek). Fasilitas ini diberikan untuk mendukung perkembangan koperasi.",
           "tags": [
             "pph-21",
             "shu",
@@ -4194,7 +4268,7 @@
           "category": "PPh",
           "taxType": "PPh 21",
           "transactionType": "Norma - Dokter/Dokter Gigi",
-          "description": "Norma penghitungan penghasilan neto 50% dari bruto untuk pekerjaan bebas. Dasar: PMK 523/2002 jo. PMK 43/2022.",
+          "description": "Norma penghitungan penghasilan neto 50% dari bruto untuk pekerjaan bebas. Dasar: PP 16/2009 Pasal 17.",
           "rate": {
             "type": "percentage",
             "value": 50
@@ -4208,14 +4282,14 @@
           "status": "berlaku",
           "legalBasis": [
             {
-              "regulation": "PMK 523/KMK.04/2002",
-              "article": "Lampiran",
-              "sourceUrl": "https://peraturan.bpk.go.id/Details/47898/pmk-no-523kmk042002"
+              "regulation": "PP 16/2009",
+              "article": "Pasal 17",
+              "sourceUrl": "https://peraturan.bpk.go.id/Details/50297/pp-no-16-tahun-2009"
             },
             {
-              "regulation": "PMK 43/2022",
-              "article": "Lampiran",
-              "sourceUrl": "https://peraturan.bpk.go.id/Details/195814/pmk-no-43-tahun-2022"
+              "regulation": "UU 7/2021 (HPP)",
+              "article": "Pasal 17 ayat (1) huruf a",
+              "sourceUrl": "https://peraturan.bpk.go.id/Details/185162/uu-no-7-tahun-2021"
             }
           ],
           "supersedes": [],
@@ -4240,7 +4314,7 @@
           "category": "PPh",
           "taxType": "PPh 21",
           "transactionType": "Norma - Pengacara/Advokat",
-          "description": "Norma penghitungan penghasilan neto 50% dari bruto untuk pekerjaan bebas. Dasar: PMK 523/2002 jo. PMK 43/2022.",
+          "description": "Norma penghitungan penghasilan neto 50% dari bruto untuk pekerjaan bebas. Dasar: PP 16/2009 Pasal 17.",
           "rate": {
             "type": "percentage",
             "value": 50
@@ -4254,14 +4328,14 @@
           "status": "berlaku",
           "legalBasis": [
             {
-              "regulation": "PMK 523/KMK.04/2002",
-              "article": "Lampiran",
-              "sourceUrl": "https://peraturan.bpk.go.id/Details/47898/pmk-no-523kmk042002"
+              "regulation": "PP 16/2009",
+              "article": "Pasal 17",
+              "sourceUrl": "https://peraturan.bpk.go.id/Details/50297/pp-no-16-tahun-2009"
             },
             {
-              "regulation": "PMK 43/2022",
-              "article": "Lampiran",
-              "sourceUrl": "https://peraturan.bpk.go.id/Details/195814/pmk-no-43-tahun-2022"
+              "regulation": "UU 7/2021 (HPP)",
+              "article": "Pasal 17 ayat (1) huruf a",
+              "sourceUrl": "https://peraturan.bpk.go.id/Details/185162/uu-no-7-tahun-2021"
             }
           ],
           "supersedes": [],
@@ -4286,7 +4360,7 @@
           "category": "PPh",
           "taxType": "PPh 21",
           "transactionType": "Norma - Akuntan",
-          "description": "Norma penghitungan penghasilan neto 50% dari bruto untuk pekerjaan bebas. Dasar: PMK 523/2002 jo. PMK 43/2022.",
+          "description": "Norma penghitungan penghasilan neto 50% dari bruto untuk pekerjaan bebas. Dasar: PP 16/2009 Pasal 17.",
           "rate": {
             "type": "percentage",
             "value": 50
@@ -4300,14 +4374,14 @@
           "status": "berlaku",
           "legalBasis": [
             {
-              "regulation": "PMK 523/KMK.04/2002",
-              "article": "Lampiran",
-              "sourceUrl": "https://peraturan.bpk.go.id/Details/47898/pmk-no-523kmk042002"
+              "regulation": "PP 16/2009",
+              "article": "Pasal 17",
+              "sourceUrl": "https://peraturan.bpk.go.id/Details/50297/pp-no-16-tahun-2009"
             },
             {
-              "regulation": "PMK 43/2022",
-              "article": "Lampiran",
-              "sourceUrl": "https://peraturan.bpk.go.id/Details/195814/pmk-no-43-tahun-2022"
+              "regulation": "UU 7/2021 (HPP)",
+              "article": "Pasal 17 ayat (1) huruf a",
+              "sourceUrl": "https://peraturan.bpk.go.id/Details/185162/uu-no-7-tahun-2021"
             }
           ],
           "supersedes": [],
@@ -4332,7 +4406,7 @@
           "category": "PPh",
           "taxType": "PPh 21",
           "transactionType": "Norma - Arsitek",
-          "description": "Norma penghitungan penghasilan neto 50% dari bruto untuk pekerjaan bebas. Dasar: PMK 523/2002 jo. PMK 43/2022.",
+          "description": "Norma penghitungan penghasilan neto 50% dari bruto untuk pekerjaan bebas. Dasar: PP 16/2009 Pasal 17.",
           "rate": {
             "type": "percentage",
             "value": 50
@@ -4346,14 +4420,14 @@
           "status": "berlaku",
           "legalBasis": [
             {
-              "regulation": "PMK 523/KMK.04/2002",
-              "article": "Lampiran",
-              "sourceUrl": "https://peraturan.bpk.go.id/Details/47898/pmk-no-523kmk042002"
+              "regulation": "PP 16/2009",
+              "article": "Pasal 17",
+              "sourceUrl": "https://peraturan.bpk.go.id/Details/50297/pp-no-16-tahun-2009"
             },
             {
-              "regulation": "PMK 43/2022",
-              "article": "Lampiran",
-              "sourceUrl": "https://peraturan.bpk.go.id/Details/195814/pmk-no-43-tahun-2022"
+              "regulation": "UU 7/2021 (HPP)",
+              "article": "Pasal 17 ayat (1) huruf a",
+              "sourceUrl": "https://peraturan.bpk.go.id/Details/185162/uu-no-7-tahun-2021"
             }
           ],
           "supersedes": [],
@@ -4378,7 +4452,7 @@
           "category": "PPh",
           "taxType": "PPh 21",
           "transactionType": "Norma - Notaris/PPAT",
-          "description": "Norma penghitungan penghasilan neto 50% dari bruto untuk pekerjaan bebas. Dasar: PMK 523/2002 jo. PMK 43/2022.",
+          "description": "Norma penghitungan penghasilan neto 50% dari bruto untuk pekerjaan bebas. Dasar: PP 16/2009 Pasal 17.",
           "rate": {
             "type": "percentage",
             "value": 50
@@ -4392,14 +4466,14 @@
           "status": "berlaku",
           "legalBasis": [
             {
-              "regulation": "PMK 523/KMK.04/2002",
-              "article": "Lampiran",
-              "sourceUrl": "https://peraturan.bpk.go.id/Details/47898/pmk-no-523kmk042002"
+              "regulation": "PP 16/2009",
+              "article": "Pasal 17",
+              "sourceUrl": "https://peraturan.bpk.go.id/Details/50297/pp-no-16-tahun-2009"
             },
             {
-              "regulation": "PMK 43/2022",
-              "article": "Lampiran",
-              "sourceUrl": "https://peraturan.bpk.go.id/Details/195814/pmk-no-43-tahun-2022"
+              "regulation": "UU 7/2021 (HPP)",
+              "article": "Pasal 17 ayat (1) huruf a",
+              "sourceUrl": "https://peraturan.bpk.go.id/Details/185162/uu-no-7-tahun-2021"
             }
           ],
           "supersedes": [],
@@ -4424,7 +4498,7 @@
           "category": "PPh",
           "taxType": "PPh 21",
           "transactionType": "Norma - Konsultan",
-          "description": "Norma penghitungan penghasilan neto 50% dari bruto untuk pekerjaan bebas. Dasar: PMK 523/2002 jo. PMK 43/2022.",
+          "description": "Norma penghitungan penghasilan neto 50% dari bruto untuk pekerjaan bebas. Dasar: PP 16/2009 Pasal 17.",
           "rate": {
             "type": "percentage",
             "value": 50
@@ -4438,14 +4512,14 @@
           "status": "berlaku",
           "legalBasis": [
             {
-              "regulation": "PMK 523/KMK.04/2002",
-              "article": "Lampiran",
-              "sourceUrl": "https://peraturan.bpk.go.id/Details/47898/pmk-no-523kmk042002"
+              "regulation": "PP 16/2009",
+              "article": "Pasal 17",
+              "sourceUrl": "https://peraturan.bpk.go.id/Details/50297/pp-no-16-tahun-2009"
             },
             {
-              "regulation": "PMK 43/2022",
-              "article": "Lampiran",
-              "sourceUrl": "https://peraturan.bpk.go.id/Details/195814/pmk-no-43-tahun-2022"
+              "regulation": "UU 7/2021 (HPP)",
+              "article": "Pasal 17 ayat (1) huruf a",
+              "sourceUrl": "https://peraturan.bpk.go.id/Details/185162/uu-no-7-tahun-2021"
             }
           ],
           "supersedes": [],
@@ -4470,13 +4544,13 @@
           "category": "PPh",
           "taxType": "PPh 21",
           "transactionType": "Norma - Pedagang",
-          "description": "Norma penghitungan penghasilan neto 20% dari bruto untuk usaha perdagangan. Dasar: PMK 523/2002 jo. PMK 43/2022.",
+          "description": "Norma penghitungan penghasilan neto 20% dari bruto untuk usaha perdagangan. Nilai representatif; NPPN (Norma Penghitungan Penghasilan Neto) yang berlaku bervariasi per jenis usaha/KLU dan wilayah.",
           "rate": {
             "type": "percentage",
             "value": 20
           },
-          "taxBase": "20% × penghasilan bruto (norma penghitungan)",
-          "payer": "WP OP pelaku pekerjaan bebas",
+          "taxBase": "20% × penghasilan bruto (norma penghitungan, nilai representatif)",
+          "payer": "WP OP pelaku usaha perdagangan",
           "recipient": "Negara",
           "withholder": null,
           "effectiveFrom": "2002-01-01",
@@ -4484,24 +4558,23 @@
           "status": "berlaku",
           "legalBasis": [
             {
-              "regulation": "PMK 523/KMK.04/2002",
-              "article": "Lampiran",
-              "sourceUrl": "https://peraturan.bpk.go.id/Details/47898/pmk-no-523kmk042002"
+              "regulation": "PMK 168/2023",
+              "article": "Ketentuan PPh 21 terkini (kerangka NPPN)",
+              "sourceUrl": "https://peraturan.go.id/id/pmk-no-168-tahun-2023"
             },
             {
-              "regulation": "PMK 43/2022",
-              "article": "Lampiran",
-              "sourceUrl": "https://peraturan.bpk.go.id/Details/195814/pmk-no-43-tahun-2022"
+              "regulation": "PER-17/PJ/2015",
+              "article": "Daftar NPPN per jenis usaha (KLU) dan wilayah"
             }
           ],
           "supersedes": [],
           "supersededBy": [],
-          "notes": "Norma penghitungan 15% dari bruto. Berlaku jika WP tidak menyelenggarakan pembukuan.",
+          "notes": "Angka 20% adalah nilai representatif historis (era KMK 523/KMK.04/2002 jo. PMK 43/PMK.03/2012). NPPN yang berlaku kini bervariasi per jenis usaha (KLU) dan wilayah — daftar NPPN memakai PER-17/PJ/2015 yang pemutakhirannya terintegrasi dengan regulasi PPh 21 terkini (PMK 168/2023 jo. PMK 81/2024). Berlaku jika WP tidak menyelenggarakan pembukuan.",
           "examples": [
             {
-              "scenario": "Pedagang omzet Rp 500.000.000/tahun",
-              "calculation": "Neto=15%×500jt=75jt. PKP=75jt-54jt=21jt",
-              "result": "PPh=5%×21jt=R1.050.000"
+              "scenario": "Pedagang omzet Rp 500.000.000/tahun (asumsi norma 20%)",
+              "calculation": "Neto=20%×500jt=100jt. PKP=100jt-54jt=46jt",
+              "result": "PPh=5%×46jt=R2.300.000"
             }
           ],
           "tags": [
@@ -4516,13 +4589,13 @@
           "category": "PPh",
           "taxType": "PPh 21",
           "transactionType": "Norma - Petani/Peternak",
-          "description": "Norma penghitungan penghasilan neto 10% dari bruto untuk usaha pertanian/peternakan. Dasar: PMK 523/2002 jo. PMK 43/2022.",
+          "description": "Norma penghitungan penghasilan neto 10% dari bruto untuk usaha pertanian/peternakan. Nilai representatif; NPPN (Norma Penghitungan Penghasilan Neto) yang berlaku bervariasi per jenis usaha/KLU dan wilayah.",
           "rate": {
             "type": "percentage",
             "value": 10
           },
-          "taxBase": "10% × penghasilan bruto (norma penghitungan)",
-          "payer": "WP OP pelaku pekerjaan bebas",
+          "taxBase": "10% × penghasilan bruto (norma penghitungan, nilai representatif)",
+          "payer": "WP OP pelaku usaha pertanian/peternakan",
           "recipient": "Negara",
           "withholder": null,
           "effectiveFrom": "2002-01-01",
@@ -4530,24 +4603,23 @@
           "status": "berlaku",
           "legalBasis": [
             {
-              "regulation": "PMK 523/KMK.04/2002",
-              "article": "Lampiran",
-              "sourceUrl": "https://peraturan.bpk.go.id/Details/47898/pmk-no-523kmk042002"
+              "regulation": "PMK 168/2023",
+              "article": "Ketentuan PPh 21 terkini (kerangka NPPN)",
+              "sourceUrl": "https://peraturan.go.id/id/pmk-no-168-tahun-2023"
             },
             {
-              "regulation": "PMK 43/2022",
-              "article": "Lampiran",
-              "sourceUrl": "https://peraturan.bpk.go.id/Details/195814/pmk-no-43-tahun-2022"
+              "regulation": "PER-17/PJ/2015",
+              "article": "Daftar NPPN per jenis usaha (KLU) dan wilayah"
             }
           ],
           "supersedes": [],
           "supersededBy": [],
-          "notes": "Norma penghitungan 25% dari bruto. Berlaku jika WP tidak menyelenggarakan pembukuan.",
+          "notes": "Angka 10% adalah nilai representatif historis (era KMK 523/KMK.04/2002 jo. PMK 43/PMK.03/2012). NPPN yang berlaku kini bervariasi per jenis usaha (KLU) dan wilayah — daftar NPPN memakai PER-17/PJ/2015 yang pemutakhirannya terintegrasi dengan regulasi PPh 21 terkini (PMK 168/2023 jo. PMK 81/2024). Berlaku jika WP tidak menyelenggarakan pembukuan.",
           "examples": [
             {
-              "scenario": "Petani omzet Rp 300.000.000/tahun",
-              "calculation": "Neto=25%×300jt=75jt. PKP=75jt-54jt=21jt",
-              "result": "PPh=5%×21jt=R1.050.000"
+              "scenario": "Petani omzet Rp 300.000.000/tahun (asumsi norma 10%)",
+              "calculation": "Neto=10%×300jt=30jt. PKP=30jt-54jt=negatif",
+              "result": "PPh=R0 (tidak terutang)"
             }
           ],
           "tags": [
@@ -4562,13 +4634,13 @@
           "category": "PPh",
           "taxType": "PPh 21",
           "transactionType": "Norma - Pengusaha Kecil Lainnya",
-          "description": "Norma penghitungan penghasilan neto 25% dari bruto untuk pekerjaan bebas. Dasar: PMK 523/2002 jo. PMK 43/2022.",
+          "description": "Norma penghitungan penghasilan neto 25% dari bruto untuk usaha kecil lainnya. Nilai representatif; NPPN (Norma Penghitungan Penghasilan Neto) yang berlaku bervariasi per jenis usaha/KLU dan wilayah.",
           "rate": {
             "type": "percentage",
-            "value": 10
+            "value": 25
           },
-          "taxBase": "10% × penghasilan bruto (norma penghitungan)",
-          "payer": "WP OP pelaku pekerjaan bebas",
+          "taxBase": "25% × penghasilan bruto (norma penghitungan, nilai representatif)",
+          "payer": "WP OP pelaku usaha kecil lainnya",
           "recipient": "Negara",
           "withholder": null,
           "effectiveFrom": "2002-01-01",
@@ -4576,24 +4648,23 @@
           "status": "berlaku",
           "legalBasis": [
             {
-              "regulation": "PMK 523/KMK.04/2002",
-              "article": "Lampiran",
-              "sourceUrl": "https://peraturan.bpk.go.id/Details/47898/pmk-no-523kmk042002"
+              "regulation": "PMK 168/2023",
+              "article": "Ketentuan PPh 21 terkini (kerangka NPPN)",
+              "sourceUrl": "https://peraturan.go.id/id/pmk-no-168-tahun-2023"
             },
             {
-              "regulation": "PMK 43/2022",
-              "article": "Lampiran",
-              "sourceUrl": "https://peraturan.bpk.go.id/Details/195814/pmk-no-43-tahun-2022"
+              "regulation": "PER-17/PJ/2015",
+              "article": "Daftar NPPN per jenis usaha (KLU) dan wilayah"
             }
           ],
           "supersedes": [],
           "supersededBy": [],
-          "notes": "Norma penghitungan 25% dari bruto. Berlaku jika WP tidak menyelenggarakan pembukuan.",
+          "notes": "Angka 25% adalah nilai representatif historis (era KMK 523/KMK.04/2002 jo. PMK 43/PMK.03/2012). NPPN yang berlaku kini bervariasi per jenis usaha (KLU) dan wilayah — daftar NPPN memakai PER-17/PJ/2015 yang pemutakhirannya terintegrasi dengan regulasi PPh 21 terkini (PMK 168/2023 jo. PMK 81/2024). Berlaku jika WP tidak menyelenggarakan pembukuan.",
           "examples": [
             {
-              "scenario": "Pengusaha kecil omzet Rp 200.000.000/tahun",
+              "scenario": "Pengusaha kecil omzet Rp 200.000.000/tahun (asumsi norma 25%)",
               "calculation": "Neto=25%×200jt=50jt. PKP=50jt-54jt=negatif",
-              "result": "PPh=R0"
+              "result": "PPh=R0 (tidak terutang)"
             }
           ],
           "tags": [
@@ -4630,11 +4701,6 @@
           "status": "berlaku",
           "legalBasis": [
             {
-              "regulation": "PP 60/2023",
-              "article": "Pasal 2",
-              "sourceUrl": "https://peraturan.go.id/id/pp-no-60-tahun-2023"
-            },
-            {
               "regulation": "PMK 51/2025",
               "article": "Pasal 3-4 (daftar barang impor)",
               "sourceUrl": "https://jdih.kemenkeu.go.id/dok/pmk-51-tahun-2025"
@@ -4648,7 +4714,7 @@
           ],
           "supersedes": [],
           "supersededBy": [],
-          "notes": "Tarif 7,5% untuk impor yang tidak menggunakan API atau menggunakan API umum (selain daftar barang impor tertentu yang dikenai 10% dan kedelai/gandum/tepung terigu API 0,5%). Impor dengan API produsen: 2,5%. Impor atas barang yang tidak dikuasai: 7,5% × harga jual lelang. Tanpa NPWP: tarif tidak final × 2. Daftar barang impor diperbarui melalui PMK 51/2025 (menggantikan PMK 34/PMK.010/2017 jo. PMK 41/PMK.010/2022 yang dicabut via PMK 81/2024).",
+          "notes": "Tarif 7,5% untuk impor yang tidak menggunakan API atau menggunakan API umum (selain daftar barang impor tertentu yang dikenai 10% dan kedelai/gandum/tepung terigu API 0,5%). Impor dengan API produsen: 2,5%. Impor atas barang yang tidak dikuasai: 7,5% × harga jual lelang. Tanpa NPWP: tarif tidak final × 2. Daftar barang impor diperbarui melalui PMK 51/2025 (mencabut dan menggantikan PMK 34/PMK.010/2017 jo. PMK 41/PMK.010/2022).",
           "tags": [
             "pph-22",
             "impor",
@@ -4690,11 +4756,6 @@
           "status": "berlaku",
           "legalBasis": [
             {
-              "regulation": "PP 60/2023",
-              "article": "Pasal 2",
-              "sourceUrl": "https://peraturan.go.id/id/pp-no-60-tahun-2023"
-            },
-            {
               "regulation": "PMK 51/2025",
               "article": "Pasal 3 (Lampiran daftar barang impor tertentu)",
               "sourceUrl": "https://jdih.kemenkeu.go.id/dok/pmk-51-tahun-2025"
@@ -4707,7 +4768,7 @@
           ],
           "supersedes": [],
           "supersededBy": [],
-          "notes": "Band 10% berlaku untuk barang dalam daftar PMK terlepas dari jenis API. Historis daftar: PMK 132/PMK.010/2015 → PMK 34/PMK.010/2017 → PMK 110/PMK.010/2018 → PMK 41/PMK.010/2022 (berlaku 1 April 2022, menaikkan banyak barang konsumsi dari 7,5% ke 10%) → PMK 41/2022 dicabut per 1 Januari 2025 via PMK 81/2024 → kini PMK 51/2025 (2025). Kedelai, gandum, dan tepung terigu oleh importir ber-API dikenai 0,5%.",
+          "notes": "Band 10% berlaku untuk barang dalam daftar PMK terlepas dari jenis API. Historis daftar: PMK 132/PMK.010/2015 → PMK 34/PMK.010/2017 → PMK 110/PMK.010/2018 → PMK 41/PMK.010/2022 (berlaku 1 April 2022, menaikkan banyak barang konsumsi dari 7,5% ke 10%) → dicabut dan diganti PMK 51/2025 (efektif 2025). Kedelai, gandum, dan tepung terigu oleh importir ber-API dikenai 0,5%.",
           "tags": [
             "pph-22",
             "impor",
@@ -4743,9 +4804,14 @@
           "status": "berlaku",
           "legalBasis": [
             {
-              "regulation": "PP 60/2023",
-              "article": "Pasal 3",
-              "sourceUrl": "https://peraturan.go.id/id/pp-no-60-tahun-2023"
+              "regulation": "UU 7/2021 (HPP)",
+              "article": "Pasal 22",
+              "sourceUrl": "https://peraturan.bpk.go.id/Details/185162/uu-no-7-tahun-2021"
+            },
+            {
+              "regulation": "PMK 51/2025",
+              "article": "Pemungutan atas pembelian barang/bahan untuk kegiatan usaha (daftar PMK)",
+              "sourceUrl": "https://jdih.kemenkeu.go.id/dok/pmk-51-tahun-2025"
             }
           ],
           "supersedes": [],
@@ -4783,10 +4849,13 @@
           "category": "PPh",
           "taxType": "PPh 22",
           "transactionType": "Penjualan Barang Tertentu oleh Badan Usaha Industri Tertentu",
-          "description": "Pemungutan PPh 22 atas penjualan barang yang sangat diperlukan oleh masyarakat luas seperti bahan bakar, gas, pupuk, dan lain-lain.",
+          "description": "Pemungutan PPh 22 atas penjualan hasil produksi oleh badan usaha/industri tertentu dengan tarif yang BERVARIASI per jenis industri/komoditas sesuai daftar pada peraturan pelaksana (kini PMK 51/2025), dari 0,1% hingga 5,0% — bukan tarif tunggal.",
           "rate": {
-            "type": "percentage",
-            "value": 0.5
+            "type": "range",
+            "value": [
+              0.1,
+              5
+            ]
           },
           "taxBase": "Harga jual bruto (DPP)",
           "payer": "Pembeli",
@@ -4797,9 +4866,14 @@
           "status": "berlaku",
           "legalBasis": [
             {
-              "regulation": "PP 60/2023",
-              "article": "Pasal 4",
-              "sourceUrl": "https://peraturan.go.id/id/pp-no-60-tahun-2023"
+              "regulation": "UU 7/2021 (HPP)",
+              "article": "Pasal 22",
+              "sourceUrl": "https://peraturan.bpk.go.id/Details/185162/uu-no-7-tahun-2021"
+            },
+            {
+              "regulation": "PMK 51/2025",
+              "article": "Daftar industri/barang yang dikenai tarif tertentu (0,1% - 5,0%)",
+              "sourceUrl": "https://jdih.kemenkeu.go.id/dok/pmk-51-tahun-2025"
             }
           ],
           "supersedes": [],
@@ -4807,10 +4881,10 @@
           "tags": [
             "pph-22",
             "penjualan",
-            "bahan-bakar",
+            "industri",
             "berlaku"
           ],
-          "lastVerified": "2026-05-26",
+          "lastVerified": "2026-09-05",
           "bppuKode": [
             {
               "kode": "22-100-07",
@@ -4980,9 +5054,9 @@
           ],
           "examples": [
             {
-              "scenario": "Penjualan Barang Tertentu oleh Badan Usaha Industri Tertentu Rp 100.000.000",
-              "calculation": "0.5% × 100.000.000",
-              "result": "Pajak = Rp 500.000"
+              "scenario": "Penjualan hasil produksi industri semen kepada distributor Rp 100.000.000 (kode 22-100-07)",
+              "calculation": "0.25% × 100.000.000",
+              "result": "Pajak = Rp 250.000 (tarif menyesuaikan jenis industri; lihat daftar bppuKode)"
             }
           ]
         },
@@ -5004,10 +5078,6 @@
           "effectiveTo": null,
           "status": "berlaku",
           "legalBasis": [
-            {
-              "regulation": "PP 60/2023",
-              "article": "Pasal 2 ayat (1)"
-            },
             {
               "regulation": "UU 7/2021 (HPP)",
               "article": "Pasal 22",
@@ -5063,10 +5133,6 @@
           "status": "berlaku",
           "legalBasis": [
             {
-              "regulation": "PP 60/2023",
-              "article": "Pasal 3 ayat (1)"
-            },
-            {
               "regulation": "UU 7/2021 (HPP)",
               "article": "Pasal 22",
               "sourceUrl": "https://peraturan.bpk.go.id/Details/185162/uu-no-7-tahun-2021"
@@ -5115,10 +5181,6 @@
           "effectiveTo": null,
           "status": "berlaku",
           "legalBasis": [
-            {
-              "regulation": "PP 60/2023",
-              "article": "Pasal 2 ayat (2)"
-            },
             {
               "regulation": "UU 7/2021 (HPP)",
               "article": "Pasal 22",
@@ -5170,10 +5232,6 @@
           "status": "berlaku",
           "legalBasis": [
             {
-              "regulation": "PP 60/2023",
-              "article": "Pasal 3 ayat (2)"
-            },
-            {
               "regulation": "UU 7/2021 (HPP)",
               "article": "Pasal 22",
               "sourceUrl": "https://peraturan.bpk.go.id/Details/185162/uu-no-7-tahun-2021"
@@ -5222,10 +5280,6 @@
           "effectiveTo": null,
           "status": "berlaku",
           "legalBasis": [
-            {
-              "regulation": "PP 60/2023",
-              "article": "Pasal 4 ayat (1)"
-            },
             {
               "regulation": "UU 7/2021 (HPP)",
               "article": "Pasal 22",
@@ -5282,10 +5336,6 @@
           "status": "berlaku",
           "legalBasis": [
             {
-              "regulation": "PP 60/2023",
-              "article": "Pasal 4 ayat (2)"
-            },
-            {
               "regulation": "UU 7/2021 (HPP)",
               "article": "Pasal 22",
               "sourceUrl": "https://peraturan.bpk.go.id/Details/185162/uu-no-7-tahun-2021"
@@ -5327,25 +5377,23 @@
           "category": "PPh",
           "taxType": "PPh 22",
           "transactionType": "Transaksi Aset Kripto",
-          "description": "Pemungutan PPh 22 atas penghasilan sehubungan dengan aset kripto yang dipungut oleh penyelenggara perdagangan melalui sistem elektronik.",
+          "description": "Pemungutan PPh Pasal 22 FINAL sebesar 0,21% dari nilai penjualan aset kripto yang dilakukan melalui Penyelenggara Perdagangan Melalui Sistem Elektronik (PPMSE) aset kripto, berlaku sejak 1 Agustus 2025 berdasarkan PMK 50/2025.",
           "rate": {
-            "type": "range",
-            "value": [
-              0.1,
-              0.2
-            ]
+            "type": "percentage",
+            "value": 0.21
           },
           "taxBase": "Nilai transaksi penjualan aset kripto",
-          "payer": "Pedagang/pemilik aset kripto",
+          "payer": "Penjual/pemilik aset kripto",
           "recipient": "Negara",
-          "withholder": "Penyelenggara perdagangan kripto (exchange)",
-          "effectiveFrom": "2024-01-01",
+          "withholder": "Penyelenggara perdagangan kripto (exchange/PPMSE aset kripto)",
+          "effectiveFrom": "2025-08-01",
           "effectiveTo": null,
           "status": "berlaku",
           "legalBasis": [
             {
-              "regulation": "PP 60/2023",
-              "article": "Pasal 4 ayat (3)"
+              "regulation": "PMK 50/2025",
+              "article": "Pasal 11 ayat (1)",
+              "sourceUrl": "https://datacenter.ortax.org/ortax/aturan/show/26356"
             },
             {
               "regulation": "UU 7/2021 (HPP)",
@@ -5355,7 +5403,7 @@
           ],
           "supersedes": [],
           "supersededBy": [],
-          "notes": "Pedagang fisik aset kripto: 0,1%. Bukan pedagang fisik: 0,2%.",
+          "notes": "Sejak 1 Agustus 2025 (PMK 50/2025): PPh Pasal 22 final TUNGGAL 0,21% dari nilai penjualan aset kripto melalui penyelenggara PPMSE aset kripto, menggantikan tarif lama 0,1% (pedagang fisik aset kripto) / 0,2% (bukan pedagang fisik) era PMK 68/PMK.03/2022. PPN atas penjualan aset kripto juga DIHAPUS karena kripto dipersamakan dengan aset keuangan (rangkaian UU P2SK).",
           "tags": [
             "pph-22",
             "kripto",
@@ -5363,24 +5411,24 @@
             "final",
             "berlaku"
           ],
-          "lastVerified": "2026-05-27",
+          "lastVerified": "2026-09-05",
           "bppuKode": [
             {
               "kode": "22-405-01",
               "nama": "Penghasilan Sehubungan dengan Aset Kripto yang dipungut oleh Penyelenggara Perdagangan Melalui Sistem Elektronik yang Merupakan Pedagang Fisik Aset Kripto",
-              "tarif": 0.1
+              "tarif": 0.21
             },
             {
               "kode": "22-405-02",
               "nama": "Penghasilan Sehubungan dengan Aset Kripto yang dipungut oleh Penyelenggara Perdagangan Melalui Sistem Elektronik yang Bukan Merupakan Pedagang Fisik Aset Kripto",
-              "tarif": 0.2
+              "tarif": 0.21
             }
           ],
           "examples": [
             {
-              "scenario": "Transaksi Aset Kripto Rp 100.000.000",
-              "calculation": "Tarif 0.1%-0.2% × 100jt",
-              "result": "Pajak = Rp 100.000 - Rp 200.000"
+              "scenario": "Penjualan aset kripto Rp 100.000.000 via exchange (per 1 Agustus 2025)",
+              "calculation": "0.21% × 100.000.000",
+              "result": "PPh 22 final = Rp 210.000"
             }
           ]
         },
@@ -5388,8 +5436,8 @@
           "id": "pph-22-pre2024",
           "category": "PPh",
           "taxType": "PPh 22",
-          "transactionType": "Tarif PPh 22 Pra-PP 60/2023",
-          "description": "Tarif PPh 22 sebelum PP 60/2023 berlaku, masih berdasarkan PP 94/2010 dan KMK 523/2002.",
+          "transactionType": "Tarif PPh 22 Pra-PMK 41/2022",
+          "description": "Tarif PPh 22 sebelum era daftar PMK termutakhir (PMK 41/2022 dan PMK 51/2025), masih berdasarkan rangkaian PMK pelaksana pemungutan PPh 22 (PMK 154/PMK.03/2010 dan perubahannya).",
           "rate": {
             "type": "range",
             "value": [
@@ -5406,8 +5454,8 @@
           "status": "diubah",
           "legalBasis": [
             {
-              "regulation": "PP 94/2010",
-              "article": "Pasal 2-4"
+              "regulation": "PMK 154/PMK.03/2010",
+              "article": "Pemungutan PPh Pasal 22 atas penyerahan barang dan kegiatan di bidang impor atau bidang lain (jo. perubahannya)"
             },
             {
               "regulation": "UU 36/2008",
@@ -5422,16 +5470,16 @@
             "pph-22-impor-2024",
             "pph-22-penjualan-barang-2024"
           ],
-          "notes": "Tarif pra-PP 60/2023: Impor non-API 7,5%, API produsen 2,5%, API umum 7,5%. Penjualan BBM 0,5%. Pembelian bahan industri 0,25%. Bendaharawan 1,5%.",
+          "notes": "Tarif pra-era PMK 41/2022/PMK 51/2025: Impor non-API 7,5%, API produsen 2,5%, API umum 7,5%. Penjualan BBM 0,5%. Pembelian bahan industri 0,25%. Bendaharawan 1,5%.",
           "tags": [
             "pph-22",
             "historis",
-            "pp-94-2010"
+            "pmk-154-2010"
           ],
           "lastVerified": "2026-05-27",
           "examples": [
             {
-              "scenario": "Tarif PPh 22 Pra-PP 60/2023 Rp 100.000.000",
+              "scenario": "Tarif PPh 22 Pra-PMK 41/2022 Rp 100.000.000",
               "calculation": "Tarif 0.25%-7.5% × 100jt",
               "result": "Pajak = Rp 250.000 - Rp 7.500.000"
             }
@@ -5446,7 +5494,7 @@
       "serviceTypes": {
         "source": "PMK 141/PMK.03/2015",
         "sourceUrl": "https://pasal.id/peraturan/permen/permenkeu-no-141-pmk-03-2015-tahun-2015",
-        "totalCategories": 36,
+        "totalCategories": 62,
         "services": [
           {
             "code": "a",
@@ -5716,7 +5764,7 @@
           "category": "PPh",
           "taxType": "PPh 23",
           "transactionType": "Imbalan Jasa Lain (BerNPWP)",
-          "description": "Pemotongan PPh 23 sebesar 2% atas imbalan sehubungan dengan jasa lain yang dipotong oleh badan pemerintah, SP badan dalam negeri, penyelenggara kegiatan, BUT, atau perwakilan perusahaan luar negeri lainnya. Mencakup 36 jenis jasa sebagaimana diatur dalam PMK 141/PMK.03/2015 Pasal 1 ayat (6) huruf a sampai bj.",
+          "description": "Pemotongan PPh 23 sebesar 2% atas imbalan sehubungan dengan jasa lain yang dipotong oleh badan pemerintah, SP badan dalam negeri, penyelenggara kegiatan, BUT, atau perwakilan perusahaan luar negeri lainnya. Mencakup 62 jenis jasa sebagaimana diatur dalam PMK 141/PMK.03/2015 Pasal 1 ayat (6) huruf a sampai bj.",
           "rate": {
             "type": "percentage",
             "value": 2
@@ -6159,7 +6207,7 @@
             "pph-23-jasa-2001"
           ],
           "supersededBy": [],
-          "notes": "Tarif 4% = 2% × 2 (pengali 100% lebih tinggi karena tidak berNPWP).",
+          "notes": "Tarif 4% = 2% × 2 (pengali 100% lebih tinggi karena tidak berNPWP). Catatan: daftar kode objek pajak BPPU pada entri ini adalah kode standar dengan tarif dasar 2% (identik dengan entri berNPWP); pengali 2 (menjadi 4%) diberlakukan pada saat pemotongan untuk penerima tanpa NPWP.",
           "tags": [
             "pph-23",
             "jasa-lain",
@@ -6716,7 +6764,7 @@
           "supersededBy": [
             "pph-23-jasa-2001"
           ],
-          "notes": "UU 7/1983 Pasal 23 ayat (1) huruf c: imbalan jasa 15%, sewa 10%. Jasa katering/tata boga belum dibedakan dari jasa lainnya — tarif sama 15%. Belum ada DPP khusus katering (DPP = jumlah bruto). Perlakuan khusus katering baru diatur secara eksplisit oleh PMK 141/2015.",
+          "notes": "UU 7/1983 Pasal 23 ayat (1) huruf c: imbalan jasa 15%, sewa 10%. Jasa katering/tata boga belum dibedakan dari jasa lainnya — tarif sama 15%. Belum ada DPP khusus katering (DPP = jumlah bruto). Perlakuan khusus katering baru diatur secara eksplisit oleh PMK 141/2015. Catatan kehati-hatian: klaim historis tarif sewa 10% pada era UU 7/1983 merupakan interpretasi umum (sewa tanah/bangunan 10% umumnya via Pasal 4(2)); verifikasi ke naskah asli UU 7/1983 dianjurkan untuk keperluan akademis.",
           "examples": [
             {
               "scenario": "Jasa konsultasi Rp 50.000.000 tahun 1995",
@@ -6945,10 +6993,6 @@
               "sourceUrl": "https://peraturan.bpk.go.id/Details/185162/uu-no-7-tahun-2021"
             },
             {
-              "regulation": "PP 60/2023",
-              "article": "Pasal 5"
-            },
-            {
               "regulation": "PER-23/PJ/2020",
               "article": "Lampiran (kode objek pajak PPh Pasal 26)",
               "sourceUrl": "https://pajak.go.id/sites/default/files/2021-01/Lampiran%20PER23PJ2020.pdf"
@@ -6956,7 +7000,7 @@
           ],
           "supersedes": [],
           "supersededBy": [],
-          "notes": "Tarif P3B bervariasi: Singapura 15%, Jepang 15%, Belanda 10%, Mauritius 10%, dll. Tarif dapat lebih rendah jika WP luar negeri memenuhi syarat beneficial owner dan menyertakan Certificate of Residence (CoR). Kode objek pajak bukti potong PPh 26 atas dividen: 27-101-01 (kode 24-101-01 adalah kode PPh 23, bukan PPh 26).",
+          "notes": "Tarif P3B bervariasi: Singapura 10% (kepemilikan saham minimal 25% + beneficial owner) atau 15% (lainnya) menurut P3B terbaru yang efektif sejak 1 Januari 2022; Jepang 15%; Belanda 10%; Mauritius 10%; dll. Tarif dapat lebih rendah jika WP luar negeri memenuhi syarat beneficial owner dan menyertakan Certificate of Residence (CoR). Kode objek pajak bukti potong PPh 26 atas dividen: 27-101-01 (kode 24-101-01 adalah kode PPh 23, bukan PPh 26).",
           "tags": [
             "pph-26",
             "dividen",
@@ -7004,10 +7048,6 @@
               "sourceUrl": "https://peraturan.bpk.go.id/Details/185162/uu-no-7-tahun-2021"
             },
             {
-              "regulation": "PP 60/2023",
-              "article": "Pasal 5"
-            },
-            {
               "regulation": "PER-23/PJ/2020",
               "article": "Lampiran (kode objek pajak PPh Pasal 26)",
               "sourceUrl": "https://pajak.go.id/sites/default/files/2021-01/Lampiran%20PER23PJ2020.pdf"
@@ -7015,7 +7055,7 @@
           ],
           "supersedes": [],
           "supersededBy": [],
-          "notes": "Tarif P3B bervariasi untuk bunga: Singapura 15%, Jepang 10%, Belanda 10%, Hong Kong 10%. Bunga pinjaman luar negeri tertentu dapat dibebaskan berdasarkan P3B. Kode objek pajak bukti potong PPh 26 atas bunga: 27-102-01 (kode 24-102-01 adalah kode PPh 23, bukan PPh 26).",
+          "notes": "Tarif P3B bervariasi untuk bunga: Singapura 10% (P3B terbaru efektif 1 Januari 2022), Jepang 10%, Belanda 10%, Hong Kong 10%. Bunga pinjaman luar negeri tertentu dapat dibebaskan berdasarkan P3B. Kode objek pajak bukti potong PPh 26 atas bunga: 27-102-01 (kode 24-102-01 adalah kode PPh 23, bukan PPh 26).",
           "tags": [
             "pph-26",
             "bunga",
@@ -7063,10 +7103,6 @@
               "sourceUrl": "https://peraturan.bpk.go.id/Details/185162/uu-no-7-tahun-2021"
             },
             {
-              "regulation": "PP 60/2023",
-              "article": "Pasal 5"
-            },
-            {
               "regulation": "PER-23/PJ/2020",
               "article": "Lampiran (kode objek pajak PPh Pasal 26)",
               "sourceUrl": "https://pajak.go.id/sites/default/files/2021-01/Lampiran%20PER23PJ2020.pdf"
@@ -7074,7 +7110,7 @@
           ],
           "supersedes": [],
           "supersededBy": [],
-          "notes": "Tarif P3B bervariasi untuk royalti: Singapura 15%, Jepang 10%, Belanda 10%, Amerika 10%. Definisi royalti mencakup penggunaan hak cipta, paten, merek dagang, dll. Kode objek pajak bukti potong PPh 26 atas royalti: 27-103-01 (kode 24-103-01 adalah kode PPh 23, bukan PPh 26).",
+          "notes": "Tarif P3B bervariasi untuk royalti: Singapura 10%/8% (P3B terbaru efektif 1 Januari 2022), Jepang 10%, Belanda 10%, Amerika 10%. Definisi royalti mencakup penggunaan hak cipta, paten, merek dagang, dll. Kode objek pajak bukti potong PPh 26 atas royalti: 27-103-01 (kode 24-103-01 adalah kode PPh 23, bukan PPh 26).",
           "tags": [
             "pph-26",
             "royalti",
@@ -7118,12 +7154,8 @@
           "legalBasis": [
             {
               "regulation": "UU 7/2021 (HPP)",
-              "article": "Pasal 26 ayat (2)",
+              "article": "Pasal 26 ayat (1) huruf d (sewa) dan huruf e (jasa teknik, manajemen, konstruksi, konsultan)",
               "sourceUrl": "https://peraturan.bpk.go.id/Details/185162/uu-no-7-tahun-2021"
-            },
-            {
-              "regulation": "PP 60/2023",
-              "article": "Pasal 5"
             }
           ],
           "supersedes": [],
@@ -7150,39 +7182,12 @@
           "category": "PPh",
           "taxType": "PPh 26",
           "transactionType": "Penghasilan BUT (Bentuk Usaha Tetap)",
-          "description": "Pemotongan PPh atas penghasilan yang diterima atau diperoleh BUT dari WP luar negeri. BUT diperlakukan sebagai WP dalam negeri dan dikenakan tarif Pasal 17 ditambah pajak cabang (branch profit tax) 20%.",
+          "description": "PPh atas penghasilan yang diterima atau diperoleh BUT dari WP luar negeri. BUT diperlakukan sebagai WP dalam negeri dan dikenai PPh badan flat 22% atas PKP (Pasal 17 ayat (1) huruf b UU HPP), ditambah branch profit tax 20% atas laba setelah pajak yang dikirim ke kantor pusat (Pasal 17 ayat (1) huruf c), dengan pengecualian untuk laba yang diinvestasikan kembali di Indonesia.",
           "rate": {
-            "type": "progressive",
-            "value": "Tarif Pasal 17 + Branch Profit Tax 20%",
-            "brackets": [
-              {
-                "min": 0,
-                "max": 60000000,
-                "rate": 5
-              },
-              {
-                "min": 60000000,
-                "max": 250000000,
-                "rate": 15
-              },
-              {
-                "min": 250000000,
-                "max": 500000000,
-                "rate": 25
-              },
-              {
-                "min": 500000000,
-                "max": 5000000000,
-                "rate": 30
-              },
-              {
-                "min": 5000000000,
-                "max": null,
-                "rate": 35
-              }
-            ]
+            "type": "percentage",
+            "value": 22
           },
-          "taxBase": "PKP BUT + laba setelah pajak (untuk branch profit tax)",
+          "taxBase": "PKP BUT dikenai PPh badan 22%; ditambah branch profit tax 20% atas PKP setelah dikurangi PPh terutang yang diambil/dikirim ke kantor pusat",
           "payer": "BUT (perusahaan luar negeri yang beroperasi di Indonesia)",
           "recipient": "Negara",
           "withholder": null,
@@ -7192,29 +7197,33 @@
           "legalBasis": [
             {
               "regulation": "UU 7/2021 (HPP)",
-              "article": "Pasal 20 ayat (1)",
+              "article": "Pasal 17 ayat (1) huruf b",
               "sourceUrl": "https://peraturan.bpk.go.id/Details/185162/uu-no-7-tahun-2021"
             },
             {
-              "regulation": "PP 60/2023",
-              "article": "Pasal 5 ayat (3)"
+              "regulation": "UU 7/2021 (HPP)",
+              "article": "Pasal 17 ayat (1) huruf c (branch profit tax)"
+            },
+            {
+              "regulation": "UU 7/2021 (HPP)",
+              "article": "Pasal 26 ayat (1) huruf a (pemotongan atas pengiriman laba)"
             }
           ],
           "supersedes": [],
           "supersededBy": [],
-          "notes": "BUT dikenakan PPh normal (Pasal 17) atas laba usaha + Branch Profit Tax 20% atas laba setelah pajak yang dikirim ke kantor pusat. Beberapa P3B mengurangi atau menghapus branch profit tax. Tarif progresif mengikuti Pasal 17 ayat (1) huruf a pasca-UU HPP: 5% s.d. Rp 60 juta; 15% >60-250 juta; 25% >250-500 juta; 30% >500 juta-5 miliar; 35% >5 miliar.",
+          "notes": "BUT adalah WP badan sehingga dikenai PPh badan FLAT 22% (Pasal 17 ayat (1) huruf b UU HPP) atas PKP — BUKAN tarif progresif orang pribadi Pasal 17 ayat (1) huruf a. Selain itu dikenai branch profit tax (BPT) 20% atas PKP setelah dikurangi PPh terutang yang diambil/dikirim/dialihkan ke kantor pusat (Pasal 17 ayat (1) huruf c), dengan pengecualian bagi laba yang diinvestasikan kembali di Indonesia untuk kegiatan usaha, perdagangan, atau proyek. P3B dapat menurunkan tarif BPT (mis. P3B Indonesia-Singapura terbaru: BPT 10%).",
           "tags": [
             "pph-26",
             "but",
             "branch-profit-tax",
             "berlaku"
           ],
-          "lastVerified": "2026-08-28",
+          "lastVerified": "2026-09-05",
           "examples": [
             {
-              "scenario": "Penghasilan BUT (Bentuk Usaha Tetap) PKP Rp 100.000.000",
-              "calculation": "Hitung per lapisan progresif",
-              "result": "Pajak = jumlah dari setiap lapisan"
+              "scenario": "PKP BUT Rp 100.000.000, seluruh laba setelah pajak dikirim ke kantor pusat",
+              "calculation": "PPh badan: 22% × 100jt = 22jt. Laba setelah pajak = 78jt. BPT: 20% × 78jt",
+              "result": "PPh = Rp 22.000.000 + BPT Rp 15.600.000 = Rp 37.600.000 (kecuali laba diinvestasikan kembali di Indonesia)"
             }
           ]
         },
@@ -7252,7 +7261,7 @@
           ],
           "supersedes": [],
           "supersededBy": [],
-          "notes": "Tarif P3B bervariasi per negara. Contoh: Singapura 10-15%, Jepang 7-15%, Belanda 5-15%, Malaysia 10-15%, Australia 10-15%, UK 10-15%, US 10-15%, China 10%, India 10%, Korea 10-15%. Wajib disertai Certificate of Residence (CoR).",
+          "notes": "Tarif P3B bervariasi per negara. Contoh P3B Indonesia-Singapura terbaru (efektif 1 Januari 2022): dividen 10% (kepemilikan minimal 25%) atau 15%, bunga 10%, royalti 10%/8%, branch profit tax 10%. Contoh lain: Jepang 7-15%, Belanda 5-15%, Malaysia 10-15%, Australia 10-15%, UK 10-15%, US 10-15%, China 10%, India 10%, Korea 10-15%. Wajib disertai Certificate of Residence (CoR).",
           "examples": [
             {
               "scenario": "Dividen ke residen Singapura Rp 100.000.000",
@@ -7312,7 +7321,7 @@
           ],
           "supersedes": [],
           "supersededBy": [],
-          "notes": "Bunga tabungan dan deposito bank umum dan BPR dikenakan PPh final 20%. Bebas pajak untuk bunga simpanan di bank perwakilan negara P3B.",
+          "notes": "Bunga tabungan dan deposito bank umum dan BPR dikenakan PPh final 20%. Bebas pajak untuk bunga simpanan di bank perwakilan negara P3B. Catatan: kode 28-404-02 s.d. 28-404-08 (bunga deposito bersumber DHE, tarif 0-10%) merupakan skema insentif DHE (PMK 78/PMK.010/2010) yang sudah tidak berlaku — HISTORIS.",
           "tags": [
             "pph-final",
             "bunga",
@@ -7450,22 +7459,12 @@
             "bangunan",
             "berlaku"
           ],
-          "lastVerified": "2026-05-26",
+          "lastVerified": "2026-09-05",
           "bppuKode": [
             {
-              "kode": "28-402-01",
-              "nama": "Pengalihan Hak atas Tanah dan/atau Bangunan",
-              "tarif": 2.5
-            },
-            {
-              "kode": "28-402-02",
-              "nama": "Pengalihan Rumah Sederhana dan Rumah Susun Sederhana yang Dilakukan oleh WP yang Usaha Pokoknya Mengalihkan Hak atas Tanah dan/atau Bangunan",
-              "tarif": 1
-            },
-            {
-              "kode": "28-402-03",
-              "nama": "Pengalihan Hak atas Tanah dan/atau Bangunan kepada Pemerintah, BUMN yang Mendapat Penugasan Khusus dari Pemerintah, atau BUMD yang Mendapat Penugasan Khusus dari Kepala Daerah, sesuai UU mengenai Pengadaan Tanah bagi Pembangunan untuk Kepentingan Umum",
-              "tarif": 0
+              "kode": "28-403-02",
+              "nama": "Persewaan Tanah dan/atau Bangunan",
+              "tarif": 10
             }
           ],
           "examples": [
@@ -7621,7 +7620,7 @@
           ],
           "supersedes": [],
           "supersededBy": [],
-          "notes": "Struktur 7 tarif final konstruksi diatur PP 9/2022 (perubahan kedua atas PP 51/2008), pelaksana UU 7/2021 Pasal 40; berlaku sejak masa pajak April 2022. Sektor jasa konstruksinya sendiri (kualifikasi usaha, sertifikat) diatur PP 22/2020 jo. PP 14/2021. Kode objek pajak BPPU aktif 7 kode: 28-409-22 s.d. 28-409-28 dengan tarif 1,75% (kualifikasi kecil/perseorangan bersertifikat), 2,65% (selain kecil bersertifikat dan konstruksi terintegrasi bersertifikat), 3,5% (konsultansi bersertifikat), 4% (tanpa sertifikat badan usaha), dan 6% (konsultansi tanpa sertifikat). Kode lama era PP 51/2008 jo. PP 40/2009 (28-409-08 s.d. 28-409-14: perencanaan 4%/6%, pelaksanaan 2%/3%/4%, pengawasan 4%/6%) HISTORIS dan tidak dipakai lagi.",
+          "notes": "Struktur 7 kode objek pajak final konstruksi dengan 5 nilai tarif (1,75%, 2,65%, 3,5%, 4%, 6%) diatur PP 9/2022 (perubahan kedua atas PP 51/2008), pelaksana UU 7/2021 Pasal 40; berlaku sejak masa pajak April 2022. Sektor jasa konstruksinya sendiri (kualifikasi usaha, sertifikat) diatur PP 22/2020 jo. PP 14/2021. Kode objek pajak BPPU aktif 7 kode: 28-409-22 s.d. 28-409-28 dengan tarif 1,75% (kualifikasi kecil/perseorangan bersertifikat), 2,65% (selain kecil bersertifikat dan konstruksi terintegrasi bersertifikat), 3,5% (konsultansi bersertifikat), 4% (tanpa sertifikat badan usaha), dan 6% (konsultansi tanpa sertifikat). Kode lama era PP 51/2008 jo. PP 40/2009 (28-409-08 s.d. 28-409-14: perencanaan 4%/6%, pelaksanaan 2%/3%/4%, pengawasan 4%/6%) HISTORIS dan tidak dipakai lagi.",
           "examples": [
             {
               "scenario": "Pekerjaan Konstruksi Rp 100.000.000 oleh penyedia jasa kualifikasi kecil bersertifikat",
@@ -7697,10 +7696,6 @@
               "regulation": "UU 7/2021 (HPP)",
               "article": "Pasal 4 ayat (2)",
               "sourceUrl": "https://peraturan.bpk.go.id/Details/185162/uu-no-7-tahun-2021"
-            },
-            {
-              "regulation": "PP 60/2023",
-              "article": "Pasal 2"
             }
           ],
           "supersedes": [],
@@ -7894,10 +7889,6 @@
               "regulation": "UU 7/2021 (HPP)",
               "article": "Pasal 4 ayat (2)",
               "sourceUrl": "https://peraturan.bpk.go.id/Details/185162/uu-no-7-tahun-2021"
-            },
-            {
-              "regulation": "PP 60/2023",
-              "article": "Pasal 3"
             }
           ],
           "supersedes": [],
@@ -8072,16 +8063,16 @@
         },
         {
           "id": "pph-15-penerbangan-domestik",
-          "category": "PPh",
+          "category": "PPh 15",
           "taxType": "PPh 15",
           "transactionType": "Penerbangan Dalam Negeri",
-          "description": "PPh deemed profit atas usaha penerbangan domestik.",
+          "description": "PPh Pasal 15 atas usaha penerbangan domestik dengan metode deemed profit: PPh = norma penghasilan neto 6% × peredaran bruto × tarif Pasal 17 22% (efektif 1,32% atas peredaran bruto).",
           "rate": {
-            "type": "percentage",
-            "value": 22
+            "type": "formula",
+            "value": "6% × peredaran bruto × 22%"
           },
-          "taxBase": "Deemed profit (norma laba netto × peredaran bruto)",
-          "payer": "WP Badan / WP Luar Negeri",
+          "taxBase": "Deemed profit (norma penghasilan neto 6% × peredaran bruto) × tarif Pasal 17 22%",
+          "payer": "Perusahaan penerbangan domestik",
           "recipient": "Negara",
           "withholder": null,
           "effectiveFrom": "1984-01-01",
@@ -8089,19 +8080,23 @@
           "status": "berlaku",
           "legalBasis": [
             {
-              "regulation": "UU 7/1983",
-              "article": "Pasal 15 ayat (1) huruf a",
-              "sourceUrl": "https://peraturan.bpk.go.id/Details/43983/uu-no-7-tahun-1983"
+              "regulation": "UU 7/2021 (HPP)",
+              "article": "Pasal 15 ayat (1) dan ayat (2)",
+              "sourceUrl": "https://peraturan.bpk.go.id/Details/185162/uu-no-7-tahun-2021"
+            },
+            {
+              "regulation": "PP 51/2008",
+              "article": "Pelaksanaan PPh Pasal 15"
             }
           ],
           "supersedes": [],
           "supersededBy": [],
-          "notes": "PPh Pasal 15: PPh deemed profit atas usaha penerbangan domestik. Tarif 22%.",
+          "notes": "PPh Pasal 15 (bukan PPh 4(2) final): PPh = norma penghasilan neto 6% × peredaran bruto × tarif Pasal 17 22% = efektif 1,32% atas peredaran bruto (sebelum UU HPP: 6% × 30% = 1,8%). Catatan rezim: sejak UU 7/2021 (HPP) imbalan pengangkutan/penerbangan domestik dapat dikenai PPh final 1,2%/1,8% sesuai Pasal 4(2) huruf p — lihat entri pph-final-transportasi; gunakan entri ini sesuai konteks rezim yang berlaku. Enri PPh 15 dimuat di file PPh 4(2) Final untuk sementara karena belum ada file kategori PPh 15 tersendiri.",
           "examples": [
             {
               "scenario": "Penerbangan Dalam Negeri bruto Rp 10 miliar",
-              "calculation": "Norma laba netto × 22%",
-              "result": "PPh 15 = deemed profit × 22%"
+              "calculation": "Norma 6% × 10 miliar = 600jt (deemed profit); PPh = 22% × 600jt",
+              "result": "PPh 15 = Rp 132.000.000 (efektif 1,32% × peredaran bruto)"
             }
           ],
           "tags": [
@@ -8109,20 +8104,20 @@
             "deemed-profit",
             "berlaku"
           ],
-          "lastVerified": "2026-05-28"
+          "lastVerified": "2026-09-05"
         },
         {
           "id": "pph-15-pelayaran-domestik",
-          "category": "PPh",
+          "category": "PPh 15",
           "taxType": "PPh 15",
           "transactionType": "Pelayaran Dalam Negeri",
-          "description": "PPh deemed profit atas usaha pelayaran domestik.",
+          "description": "PPh Pasal 15 atas usaha pelayaran domestik dengan metode deemed profit: PPh = norma penghasilan neto 6% × peredaran bruto × tarif Pasal 17 22% (efektif 1,32% atas peredaran bruto).",
           "rate": {
-            "type": "percentage",
-            "value": 22
+            "type": "formula",
+            "value": "6% × peredaran bruto × 22%"
           },
-          "taxBase": "Deemed profit (norma laba netto × peredaran bruto)",
-          "payer": "WP Badan / WP Luar Negeri",
+          "taxBase": "Deemed profit (norma penghasilan neto 6% × peredaran bruto) × tarif Pasal 17 22%",
+          "payer": "Perusahaan pelayaran domestik",
           "recipient": "Negara",
           "withholder": null,
           "effectiveFrom": "1984-01-01",
@@ -8130,19 +8125,23 @@
           "status": "berlaku",
           "legalBasis": [
             {
-              "regulation": "UU 7/1983",
-              "article": "Pasal 15 ayat (1) huruf b",
-              "sourceUrl": "https://peraturan.bpk.go.id/Details/43983/uu-no-7-tahun-1983"
+              "regulation": "UU 7/2021 (HPP)",
+              "article": "Pasal 15 ayat (1) dan ayat (2)",
+              "sourceUrl": "https://peraturan.bpk.go.id/Details/185162/uu-no-7-tahun-2021"
+            },
+            {
+              "regulation": "PP 51/2008",
+              "article": "Pelaksanaan PPh Pasal 15"
             }
           ],
           "supersedes": [],
           "supersededBy": [],
-          "notes": "PPh Pasal 15: PPh deemed profit atas usaha pelayaran domestik. Tarif 22%.",
+          "notes": "PPh Pasal 15 (bukan PPh 4(2) final): PPh = norma penghasilan neto 6% × peredaran bruto × tarif Pasal 17 22% = efektif 1,32% atas peredaran bruto (sebelum UU HPP: 6% × 30% = 1,8%). Catatan rezim: sejak UU 7/2021 (HPP) imbalan pengangkutan/pelayaran domestik dapat dikenai PPh final 1,2% sesuai Pasal 4(2) huruf p — lihat entri pph-final-transportasi; gunakan entri ini sesuai konteks rezim yang berlaku. Enri PPh 15 dimuat di file PPh 4(2) Final untuk sementara karena belum ada file kategori PPh 15 tersendiri.",
           "examples": [
             {
               "scenario": "Pelayaran Dalam Negeri bruto Rp 10 miliar",
-              "calculation": "Norma laba netto × 22%",
-              "result": "PPh 15 = deemed profit × 22%"
+              "calculation": "Norma 6% × 10 miliar = 600jt (deemed profit); PPh = 22% × 600jt",
+              "result": "PPh 15 = Rp 132.000.000 (efektif 1,32% × peredaran bruto)"
             }
           ],
           "tags": [
@@ -8150,20 +8149,20 @@
             "deemed-profit",
             "berlaku"
           ],
-          "lastVerified": "2026-05-28"
+          "lastVerified": "2026-09-05"
         },
         {
           "id": "pph-15-perusahaan-asuransi",
-          "category": "PPh",
+          "category": "PPh 15",
           "taxType": "PPh 15",
           "transactionType": "Perusahaan Asuransi Dalam Negeri",
-          "description": "PPh deemed profit atas usaha asuransi/reasuransi dalam negeri.",
+          "description": "PPh Pasal 15 atas usaha asuransi/reasuransi dalam negeri dengan metode deemed profit: PPh = norma penghasilan neto 6% × peredaran bruto × tarif Pasal 17 22% (efektif 1,32% atas peredaran bruto).",
           "rate": {
-            "type": "percentage",
-            "value": 22
+            "type": "formula",
+            "value": "6% × peredaran bruto × 22%"
           },
-          "taxBase": "Deemed profit (norma laba netto × peredaran bruto)",
-          "payer": "WP Badan / WP Luar Negeri",
+          "taxBase": "Deemed profit (norma penghasilan neto 6% × peredaran bruto) × tarif Pasal 17 22%",
+          "payer": "Perusahaan asuransi/reasuransi domestik",
           "recipient": "Negara",
           "withholder": null,
           "effectiveFrom": "1984-01-01",
@@ -8171,19 +8170,23 @@
           "status": "berlaku",
           "legalBasis": [
             {
-              "regulation": "UU 7/1983",
+              "regulation": "UU 7/2021 (HPP)",
               "article": "Pasal 15 ayat (1) huruf c",
-              "sourceUrl": "https://peraturan.bpk.go.id/Details/43983/uu-no-7-tahun-1983"
+              "sourceUrl": "https://peraturan.bpk.go.id/Details/185162/uu-no-7-tahun-2021"
+            },
+            {
+              "regulation": "PP 51/2008",
+              "article": "Pelaksanaan PPh Pasal 15"
             }
           ],
           "supersedes": [],
           "supersededBy": [],
-          "notes": "PPh Pasal 15: PPh deemed profit atas usaha asuransi/reasuransi dalam negeri. Tarif 22%.",
+          "notes": "PPh Pasal 15 (bukan PPh 4(2) final): PPh = norma penghasilan neto 6% × peredaran bruto × tarif Pasal 17 22% = efektif 1,32% atas peredaran bruto. Enri PPh 15 dimuat di file PPh 4(2) Final untuk sementara karena belum ada file kategori PPh 15 tersendiri.",
           "examples": [
             {
               "scenario": "Perusahaan Asuransi Dalam Negeri bruto Rp 10 miliar",
-              "calculation": "Norma laba netto × 22%",
-              "result": "PPh 15 = deemed profit × 22%"
+              "calculation": "Norma 6% × 10 miliar = 600jt (deemed profit); PPh = 22% × 600jt",
+              "result": "PPh 15 = Rp 132.000.000 (efektif 1,32% × peredaran bruto)"
             }
           ],
           "tags": [
@@ -8191,20 +8194,20 @@
             "deemed-profit",
             "berlaku"
           ],
-          "lastVerified": "2026-05-28"
+          "lastVerified": "2026-09-05"
         },
         {
           "id": "pph-15-buta-charter",
-          "category": "PPh",
+          "category": "PPh 15",
           "taxType": "PPh 15",
           "transactionType": "Penyewaan Pesawat/Kapal dari Luar Negeri",
-          "description": "PPh deemed profit atas penyewaan pesawat/kapal dari luar negeri (bareboat charter).",
+          "description": "PPh Pasal 15 atas penyewaan pesawat/kapal dari luar negeri (bareboat charter): norma penghasilan neto 6% × 106% = 6,36% dari peredaran bruto (tambahan 6% karena charter dari luar negeri), dikalikan tarif Pasal 17 22%.",
           "rate": {
-            "type": "percentage",
-            "value": 6.36
+            "type": "formula",
+            "value": "6% × 106% × peredaran bruto × 22%"
           },
-          "taxBase": "Deemed profit (norma laba netto × peredaran bruto)",
-          "payer": "WP Badan / WP Luar Negeri",
+          "taxBase": "Deemed profit (norma penghasilan neto 6,36% × peredaran bruto) × tarif Pasal 17 22%",
+          "payer": "Perusahaan pelayaran/penerbangan luar negeri (charter)",
           "recipient": "Negara",
           "withholder": null,
           "effectiveFrom": "1984-01-01",
@@ -8212,19 +8215,23 @@
           "status": "berlaku",
           "legalBasis": [
             {
-              "regulation": "UU 7/1983",
-              "article": "Pasal 15 ayat (2)",
-              "sourceUrl": "https://peraturan.bpk.go.id/Details/43983/uu-no-7-tahun-1983"
+              "regulation": "UU 7/2021 (HPP)",
+              "article": "Pasal 15 ayat (2) dan ayat (3)",
+              "sourceUrl": "https://peraturan.bpk.go.id/Details/185162/uu-no-7-tahun-2021"
+            },
+            {
+              "regulation": "PP 51/2008",
+              "article": "Pelaksanaan PPh Pasal 15"
             }
           ],
           "supersedes": [],
           "supersededBy": [],
-          "notes": "PPh Pasal 15: PPh deemed profit atas penyewaan pesawat/kapal dari luar negeri (bareboat charter). Tarif 6.36%.",
+          "notes": "PPh Pasal 15 (bukan PPh 4(2) final): angka 6,36% adalah NORMA penghasilan neto atas peredaran bruto = 6% × 106% (tambahan 6% untuk pengangkutan dengan kapal laut/pesawat udara yang disewa dari luar negeri sesuai Pasal 15 ayat (2)) — PPh sesungguhnya = norma 6,36% × peredaran bruto × tarif Pasal 17 22%. Enri PPh 15 dimuat di file PPh 4(2) Final untuk sementara karena belum ada file kategori PPh 15 tersendiri.",
           "examples": [
             {
               "scenario": "Penyewaan Pesawat/Kapal dari Luar Negeri bruto Rp 10 miliar",
-              "calculation": "Norma laba netto × 6.36%",
-              "result": "PPh 15 = deemed profit × 6.36%"
+              "calculation": "Norma 6,36% × 10 miliar = 636jt (deemed profit); PPh = 22% × 636jt",
+              "result": "PPh 15 = Rp 139.920.000"
             }
           ],
           "tags": [
@@ -8232,25 +8239,25 @@
             "deemed-profit",
             "berlaku"
           ],
-          "lastVerified": "2026-05-28"
+          "lastVerified": "2026-09-05"
         },
         {
           "id": "pph-15-pma-opec",
-          "category": "PPh",
+          "category": "PPh 15",
           "taxType": "PPh 15",
-          "transactionType": "Perusahaan Minyak Asing (PMA)",
-          "description": "PPh deemed profit atas penghasilan badan usaha migas asing (PSC). Tarif 48%.",
+          "transactionType": "Perusahaan Minyak Asing (PMA) - HISTORIS",
+          "description": "ENRI HISTORIS (tidak berlaku lagi): PPh deemed profit 48% atas penghasilan badan usaha migas asing (PSC) pada rezim UU 7/1983 Pasal 15 ayat (4). Rezim ini sudah lama tidak berlaku.",
           "rate": {
             "type": "percentage",
             "value": 48
           },
           "taxBase": "Deemed profit (norma laba netto × peredaran bruto)",
-          "payer": "WP Badan / WP Luar Negeri",
+          "payer": "Badan usaha migas asing (PSC era UU 7/1983)",
           "recipient": "Negara",
           "withholder": null,
           "effectiveFrom": "1984-01-01",
           "effectiveTo": null,
-          "status": "berlaku",
+          "status": "dicabut",
           "legalBasis": [
             {
               "regulation": "UU 7/1983",
@@ -8260,33 +8267,34 @@
           ],
           "supersedes": [],
           "supersededBy": [],
-          "notes": "PPh Pasal 15: PPh deemed profit atas penghasilan badan usaha migas asing (PSC). Tarif 48%. Tarif 48%.",
+          "notes": "HISTORIS: tarif 48% adalah rezim UU 7/1983 Pasal 15 ayat (4) untuk badan usaha yang mendapat perlakuan khusus perusahaan minyak/gas bumi. Rezim ini sudah lama tidak berlaku — kontraktor KK/PKP2B saat ini dikenai tarif umum PPh badan (kini 22% sejak UU HPP). Tanggal berakhir rezim ini tidak dipastikan dalam sumber, sehingga effectiveTo dibiarkan null meski statusnya dicabut. Enri PPh 15 dimuat di file PPh 4(2) Final untuk sementara karena belum ada file kategori PPh 15 tersendiri.",
           "examples": [
             {
-              "scenario": "Perusahaan Minyak Asing (PMA) bruto Rp 10 miliar",
+              "scenario": "Perusahaan Minyak Asing (PMA) bruto Rp 10 miliar (rezim historis UU 7/1983)",
               "calculation": "Norma laba netto × 48%",
-              "result": "PPh 15 = deemed profit × 48%"
+              "result": "PPh 15 (historis) = deemed profit × 48% - TIDAK BERLAKU LAGI"
             }
           ],
           "tags": [
             "pph-15",
             "deemed-profit",
-            "berlaku"
+            "historis",
+            "uu-7-1983"
           ],
-          "lastVerified": "2026-05-28"
+          "lastVerified": "2026-09-05"
         },
         {
           "id": "pph-15-perusahaan-kontraktor",
-          "category": "PPh",
+          "category": "PPh 15",
           "taxType": "PPh 15",
           "transactionType": "Kontraktor/Operator Tambang",
-          "description": "PPh deemed profit atas penghasilan kontraktor pertambangan.",
+          "description": "PPh Pasal 15 atas penghasilan kontraktor pertambangan (selain migas) dengan metode deemed profit: PPh = norma penghasilan neto 6% × peredaran bruto × tarif Pasal 17 22% (efektif 1,32% atas peredaran bruto).",
           "rate": {
-            "type": "percentage",
-            "value": 22
+            "type": "formula",
+            "value": "6% × peredaran bruto × 22%"
           },
-          "taxBase": "Deemed profit (norma laba netto × peredaran bruto)",
-          "payer": "WP Badan / WP Luar Negeri",
+          "taxBase": "Deemed profit (norma penghasilan neto 6% × peredaran bruto) × tarif Pasal 17 22%",
+          "payer": "Kontraktor/operator pertambangan (selain migas)",
           "recipient": "Negara",
           "withholder": null,
           "effectiveFrom": "1984-01-01",
@@ -8294,19 +8302,23 @@
           "status": "berlaku",
           "legalBasis": [
             {
-              "regulation": "UU 7/1983",
+              "regulation": "UU 7/2021 (HPP)",
               "article": "Pasal 15 ayat (1) huruf d",
-              "sourceUrl": "https://peraturan.bpk.go.id/Details/43983/uu-no-7-tahun-1983"
+              "sourceUrl": "https://peraturan.bpk.go.id/Details/185162/uu-no-7-tahun-2021"
+            },
+            {
+              "regulation": "PP 51/2008",
+              "article": "Pelaksanaan PPh Pasal 15"
             }
           ],
           "supersedes": [],
           "supersededBy": [],
-          "notes": "PPh Pasal 15: PPh deemed profit atas penghasilan kontraktor pertambangan. Tarif 22%.",
+          "notes": "PPh Pasal 15 (bukan PPh 4(2) final): PPh = norma penghasilan neto 6% × peredaran bruto × tarif Pasal 17 22% = efektif 1,32% atas peredaran bruto (jangan dihitung 22% × peredaran bruto). Enri PPh 15 dimuat di file PPh 4(2) Final untuk sementara karena belum ada file kategori PPh 15 tersendiri.",
           "examples": [
             {
               "scenario": "Kontraktor/Operator Tambang bruto Rp 10 miliar",
-              "calculation": "Norma laba netto × 22%",
-              "result": "PPh 15 = deemed profit × 22%"
+              "calculation": "Norma 6% × 10 miliar = 600jt (deemed profit); PPh = 22% × 600jt",
+              "result": "PPh 15 = Rp 132.000.000 (efektif 1,32% × peredaran bruto)"
             }
           ],
           "tags": [
@@ -8314,7 +8326,7 @@
             "deemed-profit",
             "berlaku"
           ],
-          "lastVerified": "2026-05-28"
+          "lastVerified": "2026-09-05"
         }
       ]
     },
@@ -8615,13 +8627,13 @@
           "id": "pph-badan-ikn-0pct",
           "category": "PPh",
           "taxType": "PPh Badan",
-          "transactionType": "PPh Badan IKN (0%)",
-          "description": "Tarif PPh badan 0% untuk WP badan di IKN (PP 28/2023). Masa manfaat 10-25 tahun.",
+          "transactionType": "PPh Badan IKN Masa Fasilitas (Efektif 0%)",
+          "description": "Pengurangan PPh badan sebesar 100% (efektif 0%) dari jumlah PPh badan terutang atas kegiatan usaha di IKN selama masa fasilitas, dengan syarat nilai rencana penanaman modal minimal Rp 10 miliar. Disusul pengurangan 50% setelah masa fasilitas berakhir (total hingga 30 tahun).",
           "rate": {
             "type": "percentage",
             "value": 0
           },
-          "taxBase": "Penghasilan Kena Pajak (PKP) badan",
+          "taxBase": "PPh terutang atas kegiatan usaha di IKN (pengurangan 100% selama masa fasilitas)",
           "payer": "WP Badan yang beroperasi di IKN",
           "recipient": "Negara",
           "withholder": null,
@@ -8630,18 +8642,22 @@
           "status": "berlaku",
           "legalBasis": [
             {
-              "regulation": "PP 28/2023",
-              "article": "Pasal 2",
-              "sourceUrl": "https://peraturan.bpk.go.id/Details/196894/pp-no-28-tahun-2023"
+              "regulation": "PP 12/2023",
+              "article": "Fasilitas pengurangan PPh badan bagi pelaku usaha di IKN"
+            },
+            {
+              "regulation": "PMK 28/2024",
+              "article": "Pasal 30-32 (fasilitas pengurangan PPh badan di IKN)",
+              "sourceUrl": "https://peraturan.bpk.go.id/Details/286058/pmk-no-28-tahun-2024"
             }
           ],
           "supersedes": [],
           "supersededBy": [],
-          "notes": "Tarif PPh badan 0% untuk WP badan di IKN (PP 28/2023). Masa manfaat 10-25 tahun.",
+          "notes": "Insentif PPh badan IKN diatur PP 12/2023 jo. PMK 28/2024 (BUKAN PP 28/2023 — PP 28/2023 adalah PP omnibus penyelenggaraan kewenangan pemerintah yang memuat pajak daerah, bukan insentif PPh badan IKN). Masa fasilitas pengurangan 100% tergantung nilai investasi (minimal Rp 10 miliar), disusul pengurangan 50% (efektif 11%) setelahnya; total masa fasilitas hingga 30 tahun. Lihat entri pph-badan-ikn-10y.",
           "examples": [
             {
-              "scenario": "PT di IKN PKP Rp 1.000.000.000",
-              "calculation": "0% × 1.000.000.000",
+              "scenario": "PT di IKN PKP Rp 1.000.000.000 selama masa fasilitas",
+              "calculation": "PPh terutang 22% × 1 miliar, dikurangi 100%",
               "result": "PPh Badan = Rp 0"
             }
           ],
@@ -8649,22 +8665,23 @@
             "pph-badan",
             "ikn",
             "fasilitas",
+            "tarif-dikurangi",
             "berlaku"
           ],
-          "lastVerified": "2026-05-28"
+          "lastVerified": "2026-09-05"
         },
         {
           "id": "pph-badan-ikn-10y",
           "category": "PPh",
           "taxType": "PPh Badan",
-          "transactionType": "PPh Badan IKN 10 Tahun (10%)",
-          "description": "Tarif PPh badan 10% setelah masa fasilitas 0% di IKN.",
+          "transactionType": "PPh Badan IKN Pasca-Masa Fasilitas (Efektif 11%)",
+          "description": "Setelah berakhirnya masa fasilitas pengurangan 100% di IKN, kegiatan usaha di IKN diberikan pengurangan 50% dari jumlah PPh badan terutang, sehingga tarif efektifnya 11% (50% × 22%). Tarif '10%' tidak ada dalam regulasi.",
           "rate": {
             "type": "percentage",
-            "value": 10
+            "value": 11
           },
-          "taxBase": "Penghasilan Kena Pajak (PKP) badan",
-          "payer": "WP Badan yang beroperasi di IKN",
+          "taxBase": "PPh terutang atas kegiatan usaha di IKN (pengurangan 50% dari tarif umum 22% -> efektif 11%)",
+          "payer": "WP Badan yang beroperasi di IKN (pasca masa fasilitas pengurangan 100%)",
           "recipient": "Negara",
           "withholder": null,
           "effectiveFrom": "2024-01-01",
@@ -8672,28 +8689,33 @@
           "status": "berlaku",
           "legalBasis": [
             {
-              "regulation": "PP 28/2023",
-              "article": "Pasal 2",
-              "sourceUrl": "https://peraturan.bpk.go.id/Details/196894/pp-no-28-tahun-2023"
+              "regulation": "PP 12/2023",
+              "article": "Fasilitas pengurangan PPh badan bagi pelaku usaha di IKN (pengurangan 100% disusul 50%)"
+            },
+            {
+              "regulation": "PMK 28/2024",
+              "article": "Pasal 30-32 (fasilitas pengurangan PPh badan di IKN)",
+              "sourceUrl": "https://peraturan.bpk.go.id/Details/286058/pmk-no-28-tahun-2024"
             }
           ],
           "supersedes": [],
           "supersededBy": [],
-          "notes": "Tarif PPh badan 10% setelah masa fasilitas 0% di IKN.",
+          "notes": "Insentif PPh badan IKN diatur PP 12/2023 jo. PMK 28/2024 (BUKAN PP 28/2023 — PP 28/2023 adalah PP omnibus penyelenggaraan kewenangan pemerintah/pajak daerah). Struktur: pengurangan PPh badan 100% (efektif 0%) selama masa fasilitas sesuai nilai investasi, disusul pengurangan 50% dari PPh terutang -> efektif 11% (50% × 22%). Tidak ada tarif 10% dalam regulasi IKN.",
           "examples": [
             {
-              "scenario": "PT di IKN PKP Rp 1.000.000.000",
-              "calculation": "10% × 1.000.000.000",
-              "result": "PPh Badan = Rp 100.000.000"
+              "scenario": "PT di IKN PKP Rp 1.000.000.000 pada tahun pasca masa fasilitas 100%",
+              "calculation": "PPh terutang = 22% × 1 miliar, lalu dikurangi 50%",
+              "result": "PPh Badan = Rp 22.000.000 × 50% = Rp 11.000.000 (efektif 11%)"
             }
           ],
           "tags": [
             "pph-badan",
             "ikn",
             "fasilitas",
+            "tarif-dikurangi",
             "berlaku"
           ],
-          "lastVerified": "2026-05-28"
+          "lastVerified": "2026-09-05"
         }
       ]
     },
@@ -8708,7 +8730,7 @@
           "category": "PPh",
           "taxType": "PPh UMKM",
           "transactionType": "Penghasilan Usaha (Peredaran Bruto s.d. Rp 4,8 miliar) - Era PP 55/2022",
-          "description": "HISTORIS (era PP 55/2022): Tarif final PPh 0,5% atas penghasilan dari usaha yang diterima WP orang pribadi maupun WP badan (PT/CV) dengan peredaran bruto tertentu. Berakhir untuk WP badan sejak 22 April 2026 melalui PP 20/2026; untuk WP OP fasilitas dilanjutkan tanpa batas waktu oleh PP 20/2026.",
+          "description": "HISTORIS (era PP 55/2022): Tarif final PPh 0,5% atas penghasilan dari usaha yang diterima WP orang pribadi maupun WP badan (PT/CV) dengan peredaran bruto tertentu, berlaku sejak tahun pajak 2022 (menggantikan PP 23/2018). PP 20/2026 (22 April 2026) mengeluarkan PT/CV baru dari fasilitas; WP badan yang sudah terdaftar/memakai fasilitas tetap dapat memanfaatkan 0,5% sampai sisa masa fasilitasnya habis (ketentuan peralihan). Untuk WP OP fasilitas dilanjutkan tanpa batas waktu oleh PP 20/2026.",
           "rate": {
             "type": "percentage",
             "value": 0.5
@@ -8717,8 +8739,8 @@
           "payer": "WP Orang Pribadi dan WP Badan pelaku UMKM (masa PP 55/2022)",
           "recipient": "Negara",
           "withholder": null,
-          "effectiveFrom": "2023-01-01",
-          "effectiveTo": "2026-04-21",
+          "effectiveFrom": "2022-01-01",
+          "effectiveTo": null,
           "status": "diubah",
           "legalBasis": [
             {
@@ -8738,7 +8760,7 @@
           "supersededBy": [
             "pph-umkm-05pct-op-pp20-2026"
           ],
-          "notes": "PP 55/2022 memberikan fasilitas PPh final 0,5% dengan masa terbatas 7 tahun dan mencakup WP OP maupun WP badan (PT/CV). PP 20/2026 (berlaku 22 April 2026) merevisi PP 55/2022: (1) fasilitas WP Orang Pribadi tidak dibatasi masa berlaku (tidak ada lagi batas 7 tahun); (2) WP badan berbentuk PT dan CV TIDAK LAGI mendapat fasilitas PPh final 0,5% dan dikenai PPh tarif umum Pasal 17. Entri ini tetap relevan sebagai dasar untuk masa pajak s.d. 21 April 2026.",
+          "notes": "PP 55/2022 berlaku sejak tahun pajak 2022 (menggantikan PP 23/2018 yang diperpanjang UU HPP s.d. masa pajak April 2022) dan memberikan fasilitas PPh final 0,5% dengan masa terbatas 7 tahun, mencakup WP OP maupun WP badan (PT/CV). PP 20/2026 (berlaku 22 April 2026) merevisi PP 55/2022: (1) fasilitas WP Orang Pribadi tidak dibatasi masa berlaku (tidak ada lagi batas 7 tahun); (2) WP badan berbentuk PT dan CV TIDAK LAGI mendapat fasilitas PPh final 0,5% untuk pendaftar baru dan dikenai PPh tarif umum Pasal 17. Ketentuan peralihan: WP badan yang sudah terdaftar/memakai fasilitas sebelum PP 20/2026 tetap dapat memakai 0,5% sampai sisa masa fasilitasnya habis (mis. CV s.d. akhir tahun pajak 2026; koperasi hingga 2029) — sehingga effectiveTo tidak diberi tanggal mutlak. Lihat juga entri pph-umkm-0pct-500jt untuk fasilitas 0% atas omzet s.d. Rp 500 juta.",
           "tags": [
             "pph-umkm",
             "final",
@@ -8746,7 +8768,7 @@
             "diubah",
             "historis"
           ],
-          "lastVerified": "2026-05-26",
+          "lastVerified": "2026-09-05",
           "bppuKode": [
             {
               "kode": "28-423-01",
@@ -8761,7 +8783,7 @@
             {
               "kode": "28-423-03",
               "nama": "Pemotongan atau Pemungutan PPh atas transaksi penjualan barang atau penyerahan jasa yang dilakukan oleh Wajib Pajak orang pribadi yang memiliki peredaran bruto tertentu sesuai dengan PP 55 Tahun 2022 dengan peredaran usaha s.d Rp500.000.000,00.",
-              "tarif": 0.5
+              "tarif": 0
             },
             {
               "kode": "28-423-12",
@@ -8776,7 +8798,7 @@
           ],
           "examples": [
             {
-              "scenario": "Penghasilan Usaha (Peredaran Bruto s.d. Rp 4,8 miliar) Rp 100.000.000 (masa PP 55/2022, s.d. 21 April 2026)",
+              "scenario": "Penghasilan Usaha (Peredaran Bruto s.d. Rp 4,8 miliar) Rp 100.000.000 (masa PP 55/2022, tahun pajak 2022 s.d. peralihan PP 20/2026)",
               "calculation": "0.5% × 100.000.000",
               "result": "Pajak = Rp 500.000"
             }
@@ -8844,7 +8866,7 @@
             {
               "kode": "28-423-03",
               "nama": "Pemotongan atau Pemungutan PPh atas transaksi penjualan barang atau penyerahan jasa yang dilakukan oleh Wajib Pajak orang pribadi yang memiliki peredaran bruto tertentu sesuai dengan PP 55 Tahun 2022 dengan peredaran usaha s.d Rp500.000.000,00.",
-              "tarif": 0.5
+              "tarif": 0
             },
             {
               "kode": "28-423-12",
@@ -8866,6 +8888,68 @@
           ]
         },
         {
+          "id": "pph-umkm-0pct-500jt",
+          "category": "PPh",
+          "taxType": "PPh UMKM",
+          "transactionType": "Penghasilan Usaha WP OP (Omzet s.d. Rp 500 juta/tahun) - PPh Final 0%",
+          "description": "Fasilitas PPh final 0% atas penghasilan dari usaha WP Orang Pribadi dengan peredaran bruto sampai Rp 500 juta dalam tahun pajak (PP 55/2022 Pasal 2, dilanjutkan untuk WP OP dalam PP 20/2026). Fasilitas material bagi UMKM kecil: usaha dengan omzet s.d. Rp 500 juta/tahun tidak terutang PPh final.",
+          "rate": {
+            "type": "percentage",
+            "value": 0
+          },
+          "taxBase": "Peredaran bruto (omzet) bulanan",
+          "payer": "WP Orang Pribadi pelaku UMKM dengan omzet s.d. Rp 500 juta/tahun",
+          "recipient": "Negara",
+          "withholder": null,
+          "effectiveFrom": "2022-01-01",
+          "effectiveTo": null,
+          "status": "berlaku",
+          "legalBasis": [
+            {
+              "regulation": "PP 55/2022",
+              "article": "Pasal 2",
+              "sourceUrl": "https://peraturan.bpk.go.id/Details/196497/pp-no-55-tahun-2022"
+            },
+            {
+              "regulation": "PP 20/2026",
+              "article": "Pasal 1-3",
+              "sourceUrl": "https://peraturan.bpk.go.id/Details/349415/pp-no-20-tahun-2026"
+            },
+            {
+              "regulation": "UU 7/2021 (HPP)",
+              "article": "Pasal 4 ayat (2)",
+              "sourceUrl": "https://peraturan.bpk.go.id/Details/185162/uu-no-7-tahun-2021"
+            }
+          ],
+          "supersedes": [],
+          "supersededBy": [],
+          "notes": "Struktur fasilitas UMKM dua lapis: (1) omzet s.d. Rp 500 juta/tahun -> PPh final 0%; (2) omzet di atas Rp 500 juta s.d. Rp 4,8 miliar/tahun -> PPh final 0,5% (lihat entri pph-umkm-05pct-op-pp20-2026). PP 20/2026 melanjutkan fasilitas ini untuk WP Orang Pribadi. Kode objek pajak BPPU untuk transaksi penjualan/jasa WP OP dengan omzet s.d. Rp 500 juta: 28-423-03 dengan tarif 0%.",
+          "tags": [
+            "pph-umkm",
+            "final",
+            "0-persen",
+            "pp-55-2022",
+            "pp-20-2026",
+            "orang-pribadi",
+            "berlaku"
+          ],
+          "lastVerified": "2026-09-05",
+          "bppuKode": [
+            {
+              "kode": "28-423-03",
+              "nama": "Pemotongan atau Pemungutan PPh atas transaksi penjualan barang atau penyerahan jasa yang dilakukan oleh Wajib Pajak orang pribadi yang memiliki peredaran bruto tertentu sesuai dengan PP 55 Tahun 2022 dengan peredaran usaha s.d Rp500.000.000,00.",
+              "tarif": 0
+            }
+          ],
+          "examples": [
+            {
+              "scenario": "WP OP pedagang, omzet setahun Rp 450.000.000",
+              "calculation": "Omzet s.d. Rp 500 juta/tahun -> PPh final 0%",
+              "result": "PPh Final = Rp 0"
+            }
+          ]
+        },
+        {
           "id": "pph-umkm-05pct-2018",
           "category": "PPh",
           "taxType": "PPh UMKM",
@@ -8880,7 +8964,7 @@
           "recipient": "Negara",
           "withholder": null,
           "effectiveFrom": "2018-07-01",
-          "effectiveTo": "2022-12-31",
+          "effectiveTo": "2022-04-30",
           "status": "dicabut",
           "legalBasis": [
             {
@@ -8895,7 +8979,7 @@
           "supersededBy": [
             "pph-umkm-05pct-2023"
           ],
-          "notes": "Berlaku 3 tahun (bisa diperpanjang). Hanya untuk WP OP, bukan badan. Dicabut oleh PP 55/2022.",
+          "notes": "Berlaku 3 tahun (bisa diperpanjang), hanya untuk WP OP (bukan badan). Diperpanjang oleh UU HPP hingga masa pajak April 2022, dan digantikan PP 55/2022 yang berlaku sejak tahun pajak 2022 — effectiveTo disetel 30 April 2022 agar tidak tumpang tindih dengan era PP 55/2022.",
           "tags": [
             "pph-umkm",
             "final",
@@ -8994,6 +9078,11 @@
               "sourceUrl": "https://peraturan.bpk.go.id/Details/313574"
             },
             {
+              "regulation": "PMK 53/2025",
+              "article": "Perubahan atas PMK 11/2025 (Ketentuan Nilai Lain sebagai DPP dan Besaran Tertentu PPN)",
+              "sourceUrl": "https://peraturan.bpk.go.id/Details/326338/pmk-no-53-tahun-2025"
+            },
+            {
               "regulation": "UU 7/2021 (HPP)",
               "article": "Pasal 7 ayat (1)",
               "sourceUrl": "https://peraturan.bpk.go.id/Details/185162/uu-no-7-tahun-2021"
@@ -9004,7 +9093,7 @@
             "ppn-10pct"
           ],
           "supersededBy": [],
-          "notes": "UU HPP menaikkan tarif PPN dari 10% menjadi 11% (2022) lalu 12% (2025+). PMK 131/2024 menetapkan: BKP mewah (terutang PPnBM — kapal pesiar/pesiar pribadi, pesawat udara pribadi, rumah HJE > Rp 30 Miliar pada penyerahan pertama kali) dikenai 12% atas DPP penuh; selain barang mewah DPP nilai lain 11/12 sehingga efektif 11%. PMK 11/2025 (ditetapkan & diundangkan 4 Februari 2025, diubah PMK 53/2025) menegaskan skema DPP Nilai Lain dan Besaran Tertentu PPN sebagai penerus PMK 121/2015. Ekspor tetap 0%.",
+          "notes": "UU HPP menaikkan tarif PPN dari 10% menjadi 11% (2022) lalu 12% (2025+). PMK 131/2024 menetapkan: BKP mewah (terutang PPnBM — kapal pesiar/pesiar pribadi, pesawat udara pribadi, rumah HJE > Rp 30 Miliar pada penyerahan pertama kali) dikenai 12% atas DPP penuh; selain barang mewah DPP nilai lain 11/12 sehingga efektif 11%. PMK 11/2025 (ditetapkan & diundangkan 4 Februari 2025, diubah PMK 53/2025) menegaskan skema DPP Nilai Lain dan Besaran Tertentu PPN sebagai penerus PMK 121/2015. Untuk impor dan PMSE, PMK 131/2024 menambah kategori BKP mewah: antara lain mobil mewah, sepeda motor dengan kapasitas mesin 250 cc atau lebih, dan perhiasan/logam mulia dengan HJE Rp 5.000.000 atau lebih per lapak — dikenai 12% penuh atas harga penuh tanpa DPP nilai lain. Ekspor tetap 0%.",
           "examples": [
             {
               "scenario": "Penjualan BKP selain barang mewah Rp 1.200.000",
@@ -9020,7 +9109,7 @@
             "dpp-nilai-lain",
             "berlaku"
           ],
-          "lastVerified": "2026-08-28"
+          "lastVerified": "2026-09-05"
         },
         {
           "id": "ppn-11pct-2022",
@@ -9161,13 +9250,13 @@
           "category": "PPN",
           "taxType": "PPN",
           "transactionType": "Impor Barang Kena Pajak",
-          "description": "PPN atas impor Barang Kena Pajak Berwujud yang dikenakan dan dipungut bersamaan dengan pemungutan Bea Masuk, Cukai, dan pungutan lainnya oleh Direktorat Jenderal Bea dan Cukai.",
+          "description": "PPN atas impor Barang Kena Pajak Berwujud yang dikenakan dan dipungut bersamaan dengan pemungutan Bea Masuk, Cukai, dan pungutan lainnya oleh Direktorat Jenderal Bea dan Cukai. Untuk BKP umum (selain barang mewah) beban efektif 11% via DPP nilai lain 11/12; BKP mewah impor dikenai 12% penuh atas nilai impor tanpa DPP nilai lain.",
           "rate": {
             "type": "percentage",
             "value": 11,
-            "effectiveRate": "11% (PMK 131/2024)"
+            "effectiveRate": "Barang umum: 12% × 11/12 = efektif 11% dari nilai impor (PMK 131/2024 jo. PMK 11/2025); BKP mewah impor: 12% penuh"
           },
-          "taxBase": "Nilai pabean + Bea Masuk + pungutan lain (CIF + BM + Cukai)",
+          "taxBase": "Nilai pabean + Bea Masuk + pungutan lain (CIF + BM + Cukai); selain barang mewah DPP nilai lain 11/12 × nilai impor",
           "payer": "Importir",
           "recipient": "Negara",
           "withholder": "Direktorat Jenderal Bea dan Cukai",
@@ -9193,34 +9282,40 @@
           ],
           "supersedes": [],
           "supersededBy": [],
-          "notes": "PPN impor = tarif PPN × (Nilai CIF + BM + Cukai). Tidak ada pemisahan PPN-in dan PPN-out seperti pada penyerahan domestik.",
+          "notes": "PPN impor = tarif PPN × DPP × (Nilai CIF + BM + Cukai). Sejak 1 Januari 2025 (PMK 131/2024 jo. PMK 11/2025): barang impor selain barang mewah memakai DPP nilai lain 11/12 sehingga efektif 11%; BKP mewah impor dikenai 12% penuh tanpa DPP nilai lain. Kategori BKP mewah impor meliputi antara lain mobil mewah, sepeda motor dengan kapasitas mesin 250 cc atau lebih, perhiasan/logam mulia dengan HJE Rp 5.000.000 atau lebih per lapak, dan barang mewah lainnya sesuai daftar PMK 131/2024. Tidak ada pemisahan PPN-in dan PPN-out seperti pada penyerahan domestik.",
           "examples": [
             {
-              "scenario": "Impor barang CIF USD 10.000 (Rp 160.000.000), BM 10%, PPN 11%",
-              "calculation": "BM = 10% × 160jt = 16jt. DPP = 160jt + 16jt = 176jt. PPN = 11% × 176jt",
-              "result": "PPN Impor = Rp 19.360.000"
+              "scenario": "Impor barang umum CIF USD 10.000 (Rp 160.000.000), BM 10%, PPN efektif 11%",
+              "calculation": "BM = 10% × 160jt = 16jt. DPP = 160jt + 16jt = 176jt. PPN = 12% × 11/12 × 176jt",
+              "result": "PPN Impor = Rp 19.360.000 (efektif 11%)"
+            },
+            {
+              "scenario": "Impor sepeda motor 250 cc (BKP mewah) CIF + BM = Rp 100.000.000",
+              "calculation": "12% × 100.000.000 (tanpa DPP nilai lain)",
+              "result": "PPN Impor = Rp 12.000.000"
             }
           ],
           "tags": [
             "ppn",
             "impor",
             "bkp",
+            "barang-mewah",
             "berlaku"
           ],
-          "lastVerified": "2026-05-27"
+          "lastVerified": "2026-09-05"
         },
         {
           "id": "ppn-pmse",
           "category": "PPN",
           "taxType": "PPN",
           "transactionType": "Penyerahan melalui Perdagangan Melalui Sistem Elektronik (PMSE)",
-          "description": "PPN atas penyerahan BKP dan/atau JKP melalui PMSE (e-commerce/marketplace) baik dari pedagang dalam negeri maupun luar negeri. Penyelenggara PMSE bertindak sebagai pemungut PPN.",
+          "description": "PPN atas penyerahan BKP dan/atau JKP melalui PMSE (e-commerce/marketplace) baik dari pedagang dalam negeri maupun luar negeri. Penyelenggara PMSE bertindak sebagai pemungut PPN. BKP umum dikenai efektif 11% via DPP nilai lain 11/12; BKP mewah yang disalurkan via PMSE dikenai 12% penuh atas harga jual tanpa DPP nilai lain.",
           "rate": {
             "type": "percentage",
             "value": 11,
-            "effectiveRate": "11% (PMK 131/2024)"
+            "effectiveRate": "Barang umum: 12% × 11/12 = efektif 11% (PMK 131/2024 jo. PMK 11/2025); BKP mewah via PMSE: 12% penuh"
           },
-          "taxBase": "Harga jual/penggantian yang disepakati (DPP)",
+          "taxBase": "Harga jual/penggantian yang disepakati (DPP); selain barang mewah DPP nilai lain 11/12 × harga jual",
           "payer": "Konsumen",
           "recipient": "Negara",
           "withholder": "Penyelenggara PMSE (marketplace)",
@@ -9245,15 +9340,16 @@
           ],
           "supersedes": [],
           "supersededBy": [],
-          "notes": "PPN PMSE dipungut oleh penyelenggara (Shopee, Tokopedia, dll). PMSE luar negeri (Amazon, dll) wajib mendaftar sebagai PKP dan memungut PPN. DPP untuk BKP melalui PMSE = harga jual yang disepakati.",
+          "notes": "PPN PMSE dipungut oleh penyelenggara (Shopee, Tokopedia, dll). PMSE luar negeri (Amazon, dll) wajib mendaftar sebagai PKP dan memungut PPN. DPP untuk BKP melalui PMSE = harga jual yang disepakati. Sejak 1 Januari 2025 (PMK 131/2024 jo. PMK 11/2025): barang PMSE selain barang mewah efektif 11% (DPP nilai lain 11/12); kategori BKP mewah via PMSE/impor — antara lain mobil mewah, sepeda motor ≥ 250 cc, perhiasan/logam mulia dengan HJE ≥ Rp 5.000.000 per lapak, dan barang mewah lainnya sesuai daftar PMK 131/2024 — dikenai 12% penuh atas harga penuh. Penyelenggara PMSE memungut sesuai tarif yang berlaku untuk barang tersebut.",
           "tags": [
             "ppn",
             "pmse",
             "e-commerce",
             "marketplace",
+            "barang-mewah",
             "berlaku"
           ],
-          "lastVerified": "2026-05-27",
+          "lastVerified": "2026-09-05",
           "examples": [
             {
               "scenario": "Penyerahan melalui Perdagangan Melalui Sistem Elektronik (PMSE) Rp 100.000.000",
@@ -9294,14 +9390,14 @@
           ],
           "supersedes": [],
           "supersededBy": [],
-          "notes": "Penyerahan jasa tenaga listrik di atas 6.600 VA (rumah tangga) dikenakan PPN. Di bawah 6.600 VA: tidak dipungut PPN (subtansi bukan JKP).",
+          "notes": "Penyerahan jasa tenaga listrik di atas 6.600 VA (rumah tangga) dikenakan PPN. Untuk daya sampai dengan 6.600 VA: penyerahan tetap JKP tetapi PPN tidak dipungut (fasilitas).",
           "tags": [
             "ppn",
             "listrik",
             "pln",
             "berlaku"
           ],
-          "lastVerified": "2026-05-27",
+          "lastVerified": "2026-09-05",
           "examples": [
             {
               "scenario": "Penyerahan Jasa Tenaga Listrik Rp 100.000.000",
@@ -9481,11 +9577,16 @@
               "regulation": "UU 42/2009",
               "article": "Pasal 16B",
               "sourceUrl": "https://peraturan.bpk.go.id/Details/45861/uu-no-42-tahun-2009"
+            },
+            {
+              "regulation": "PP 49/2022",
+              "article": "Impor dan/atau Penyerahan BKP Tertentu atau Pemanfaatan JKP Tertentu yang Tidak Dipungut PPN",
+              "sourceUrl": "https://peraturan.bpk.go.id/Details/232943/pp-no-49-tahun-2022"
             }
           ],
           "supersedes": [],
           "supersededBy": [],
-          "notes": "Fasilitas PPN tidak dipungut diberikan antara lain untuk: mesin dan peralatan industri tertentu, kapal, pesawat, kereta api, BKP untuk keperluan pendidikan/penelitian, BKP untuk perwakilan diplomatik, dll.",
+          "notes": "Fasilitas PPN tidak dipungut diberikan antara lain untuk: mesin dan peralatan industri tertentu, kapal, pesawat, kereta api, BKP untuk keperluan pendidikan/penelitian, BKP untuk perwakilan diplomatik, dll. Pelaksana fasilitas PPN tidak dipungut untuk BKP/JKP strategis diatur dalam PP 49/2022 (implementasi Pasal 16B UU HPP) beserta peraturan menteri turunannya.",
           "tags": [
             "ppn",
             "fasilitas",
@@ -9507,82 +9608,107 @@
           "category": "PPN",
           "taxType": "PPN",
           "transactionType": "Jasa Kegiatan Usaha Persewaan (JKP)",
-          "description": "PPN atas JKP (sewa menyewa BKP/JKP). PPN dipungut penyewa.",
+          "description": "PPN atas jasa kegiatan usaha persewaan (sewa menyewa tanah, bangunan, kendaraan, mesin, dan barang lain). Jasa persewaan diperlakukan sebagai penyerahan JKP biasa: PKP pemberi sewa (lessor) yang memungut PPN atas nilai sewa dan menerbitkan faktur pajak. Mekanisme 'penyewa sebagai pemungut PPN' (penerima jasa memungut) adalah warisan era UU 8/1983 dan sudah tidak berlaku.",
           "rate": {
             "type": "percentage",
-            "value": 11
+            "value": 11,
+            "effectiveRate": "11% (12% × 11/12 DPP nilai lain untuk selain barang mewah, PMK 131/2024 jo. PMK 11/2025)"
           },
-          "taxBase": "Dasar Pengenaan Pajak (DPP)",
-          "payer": "Konsumen / pembeli akhir",
+          "taxBase": "Nilai sewa/imbalan persewaan yang diterima atau yang seharusnya diterima oleh pemberi sewa (termasuk penerimaan angsuran/uang muka)",
+          "payer": "Penyewa (konsumen akhir)",
           "recipient": "Negara",
-          "withholder": null,
-          "effectiveFrom": "1984-04-01",
+          "withholder": "PKP pemberi sewa (lessor) selaku penyerah JKP",
+          "effectiveFrom": "2025-01-01",
           "effectiveTo": null,
           "status": "berlaku",
           "legalBasis": [
             {
               "regulation": "UU 7/2021 (HPP)",
-              "article": "Pasal 4 ayat (3) huruf a angka 2",
+              "article": "Pasal 4 ayat (1) dan ayat (3)",
               "sourceUrl": "https://peraturan.bpk.go.id/Details/185162/uu-no-7-tahun-2021"
+            },
+            {
+              "regulation": "PP 1/2012 (Pelaksanaan UU PPN dan PPnBM, jo. PP 41/2021)",
+              "article": "Pasal 2 (usaha persewaan sebagai JKP) dan Pasal 20 (PKP memungut PPN)",
+              "sourceUrl": "https://jdih.kemenkeu.go.id/api/download/FullText/2012/1TAHUN2012PP.htm"
             }
           ],
           "supersedes": [],
           "supersededBy": [],
-          "notes": "JKP diperlakukan sebagai penyerahan BKP/JKP yang terutang PPN. Penyewa = pemungut PPN.",
+          "notes": "Jasa persewaan termasuk JKP sejak UU PPN (Pasal 4 ayat (1) menyebut secara eksplisit kegiatan usaha persewaan); penyerahannya terjadi pada saat penerimaan pembayaran (Pasal 4 ayat (3)). PKP pemberi sewa wajib memungut PPN dan menerbitkan faktur pajak atas penerimaan sewa. Pemberi sewa yang bukan PKP tidak memungut PPN atas sewa yang diserahkannya. Panduan resmi DJP/Kemenkeu dan praktik konsultan pajak konsisten bahwa pemungut PPN sewa adalah pemberi sewa yang merupakan PKP, bukan penyewa.",
           "examples": [
             {
-              "scenario": "Transaksi Jasa Kegiatan Usaha Persewaan (JKP) Rp 100.000.000",
-              "calculation": "11% × 100.000.000",
-              "result": "PPN = Rp 11.000.000"
+              "scenario": "Sewa gedung Rp 100.000.000 oleh PKP pemberi sewa",
+              "calculation": "11% (12% × 11/12) × 100.000.000",
+              "result": "PPN = Rp 11.000.000, dipungut dan difakturkan oleh PKP pemberi sewa"
             }
           ],
           "tags": [
             "ppn",
             "detail",
+            "persewaan",
+            "sewa",
             "berlaku"
           ],
-          "lastVerified": "2026-05-28"
+          "lastVerified": "2026-09-05"
         },
         {
           "id": "ppn-dpp-penghitungan",
           "category": "PPN",
           "taxType": "PPN",
           "transactionType": "Dasar Pengenaan Pajak (DPP) PPN",
-          "description": "Aturan penghitungan DPP untuk PPN. DPP umum = harga jual/penggantian/impor.",
+          "description": "Aturan penghitungan Dasar Pengenaan Pajak (DPP) PPN. DPP umum = harga jual/penggantian/nilai impor/nilai ekspor. Sejak 1 Januari 2025, untuk penyerahan BKP/JKP selain barang mewah DPP menggunakan nilai lain 11/12 dari harga jual sehingga beban efektif 11% dari tarif dasar 12% (PMK 131/2024 jo. PMK 11/2025); BKP mewah memakai DPP penuh.",
           "rate": {
             "type": "percentage",
-            "value": 11
+            "value": 11,
+            "effectiveRate": "12% × 11/12 = 11% untuk selain barang mewah; 12% penuh untuk BKP mewah"
           },
           "taxBase": "Dasar Pengenaan Pajak (DPP)",
           "payer": "Konsumen / pembeli akhir",
           "recipient": "Negara",
           "withholder": null,
-          "effectiveFrom": "1984-04-01",
+          "effectiveFrom": "2025-01-01",
           "effectiveTo": null,
           "status": "berlaku",
           "legalBasis": [
             {
-              "regulation": "UU 8/1983",
-              "article": "Pasal 8",
-              "sourceUrl": "https://peraturan.bpk.go.id/Details/44024/uu-no-8-tahun-1983"
+              "regulation": "UU 7/2021 (HPP)",
+              "article": "Pasal 11 (Dasar Pengenaan Pajak)",
+              "sourceUrl": "https://peraturan.bpk.go.id/Details/185162/uu-no-7-tahun-2021"
+            },
+            {
+              "regulation": "UU 42/2009",
+              "article": "Pasal 11",
+              "sourceUrl": "https://peraturan.bpk.go.id/Details/45861/uu-no-42-tahun-2009"
+            },
+            {
+              "regulation": "PMK 131/2024",
+              "article": "Pasal 2-3",
+              "sourceUrl": "https://peraturan.bpk.go.id/Details/204066/pmk-no-131-tahun-2024"
+            },
+            {
+              "regulation": "PMK 11/2025",
+              "article": "Pasal 2-3 (DPP Nilai Lain & Besaran Tertentu PPN)",
+              "sourceUrl": "https://peraturan.bpk.go.id/Details/313574"
             }
           ],
           "supersedes": [],
           "supersededBy": [],
-          "notes": "DPP PPN = Harga Jual/Penggantian/Nilai Impor/Nilai Ekspor. Industri tertentu: DPP = 65-100% HJE.",
+          "notes": "DPP PPN = Harga Jual/Penggantian/Nilai Impor/Nilai Ekspor (Pasal 11 UU PPN). Sejak 1 Januari 2025 (PMK 131/2024 jo. PMK 11/2025): BKP mewah → DPP penuh dengan tarif 12%; selain barang mewah → DPP nilai lain 11/12 (efektif 11%). Frasa 'industri tertentu: DPP = 65-100% HJE' adalah rezim lama pra-UU HPP dan sudah tidak digunakan.",
           "examples": [
             {
-              "scenario": "Transaksi Dasar Pengenaan Pajak (DPP) PPN Rp 100.000.000",
-              "calculation": "11% × 100.000.000",
-              "result": "PPN = Rp 11.000.000"
+              "scenario": "Penyerahan BKP selain barang mewah Rp 100.000.000",
+              "calculation": "12% × (11/12 × 100.000.000)",
+              "result": "PPN = Rp 11.000.000 (efektif 11%)"
             }
           ],
           "tags": [
             "ppn",
             "detail",
+            "dpp-nilai-lain",
             "berlaku"
           ],
-          "lastVerified": "2026-05-28"
+          "lastVerified": "2026-09-05"
         },
         {
           "id": "ppn-pengkreditan",
@@ -9603,9 +9729,14 @@
           "status": "berlaku",
           "legalBasis": [
             {
-              "regulation": "UU 8/1983",
+              "regulation": "UU 7/2021 (HPP)",
+              "article": "Pasal 9 (Pajak Masukan)",
+              "sourceUrl": "https://peraturan.bpk.go.id/Details/185162/uu-no-7-tahun-2021"
+            },
+            {
+              "regulation": "UU 42/2009",
               "article": "Pasal 9",
-              "sourceUrl": "https://peraturan.bpk.go.id/Details/44024/uu-no-8-tahun-1983"
+              "sourceUrl": "https://peraturan.bpk.go.id/Details/45861/uu-no-42-tahun-2009"
             }
           ],
           "supersedes": [],
@@ -9623,7 +9754,7 @@
             "detail",
             "berlaku"
           ],
-          "lastVerified": "2026-05-28"
+          "lastVerified": "2026-09-05"
         }
       ]
     },
@@ -14829,7 +14960,7 @@
               },
               "changeType": "amended",
               "effectiveDate": "2022-01-01",
-              "summary": "Perubahan tarif PPh 23 via PP 60/2023"
+              "summary": "Diubah oleh UU 7/2021 (HPP): dividen/bunga/royalti dikecualikan dari objek PPh 23; jasa katering 2%; sewa tanah/bangunan masuk PPh final Pasal 4(2). Catatan audit 2026-09-05: summary lama 'via PP 60/2023' merujuk regulasi fiktif"
             }
           ],
           "text": "(1) Atas penghasilan yang diterima atau diperoleh WP sehubungan dengan jasa tertentu, dipotong PPh oleh pihak yang wajib memotong.\n(2) Tarif PPh 23 sebesar:\na. 2% (dua persen) atas penghasilan bruto dari jasa lain yang ditetapkan dengan Peraturan Pemerintah;\nb. 2% (dua persen) atas penghasilan bruto dari jasa katering; atau\nc. 10% (sepuluh persen) atas penghasilan bruto dari sewa tanah dan/atau bangunan.\n(3) PPh sebagaimana dimaksud pada ayat (2) huruf a dan huruf b dipotong hanya apabila penghasilan bruto lebih dari Rp 2.000.000,00 (dua juta rupiah).",
@@ -14986,7 +15117,7 @@
               },
               "changeType": "amended",
               "effectiveDate": "2022-01-01",
-              "summary": "Perubahan PPh 22 via PP 60/2023"
+              "summary": "Diubah oleh UU 7/2021 (HPP): tarif PPh 22 ditetapkan dengan atau berdasarkan Peraturan Menteri Keuangan (penerapan kini PMK 51/PMK.010/2025). Catatan audit 2026-09-05: summary lama 'via PP 60/2023' merujuk regulasi fiktif"
             }
           ],
           "text": "(1) Atas penghasilan yang diterima atau diperoleh WP dari:\na. pembelian bahan-bahan untuk keperluan industri atau ekspor oleh badan pemerintah;\nb. pembelian bahan-bahan untuk keperluan industri atau ekspor oleh WP badan yang ditetapkan;\nc. penjualan hasil produksi dalam kegiatan usaha di bidang perminyakan, gas, dan geotermal;\nd. penjualan yang dilakukan di bursa;\ne. penjualan media domestik atau media luar negeri;\nf. penjualan kendaraan bermotor melalui distributer atau dealer;\ng. penjualan produsen kendaraan bermotor kepada distributor atau dealer;\nh. penjualan mobil oleh rental;\ni. pemindahan media teknologi informasi;\nj. penjualan alat tulis kantoran;\nk. penjualan makanan dan minuman restoran; atau\nl. penjualan barang dagangan yang ditetapkan oleh Dirjen Pajak,\ndipotong PPh oleh pihak yang wajib memotong.\n(2) Tarif PPh 22 sebagaimana dimaksud pada ayat (1) ditetapkan dengan Peraturan Pemerintah.",

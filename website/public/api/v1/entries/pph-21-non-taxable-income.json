@@ -1,7 +1,7 @@
 {
   "api": "tarif-pajak-id",
   "version": "v1",
-  "generated": "2026-08-29T07:16:55.000Z",
+  "generated": "2026-09-05T23:07:01.000Z",
   "data": {
     "id": "pph-21-non-taxable-income",
     "category": "PPh",
@@ -21,23 +21,29 @@
     "status": "berlaku",
     "legalBasis": [
       {
-        "regulation": "PMK 122/2015",
+        "regulation": "PMK 101/PMK.010/2016",
         "article": "Pasal 1",
-        "sourceUrl": "https://peraturan.bpk.go.id/Details/51529/pmk-no-122-tahun-2015"
+        "sourceUrl": "https://klikpajak.id/wp-content/uploads/2021/04/PMK-Nomor-101-Tahun-2016.pdf"
+      },
+      {
+        "regulation": "UU 7/2021 (HPP)",
+        "article": "Pasal 7 ayat (1)",
+        "sourceUrl": "https://peraturan.bpk.go.id/Details/185162/uu-no-7-tahun-2021",
+        "pasalUrl": "https://pasal.id/peraturan/uu/uu-no-7-tahun-2021"
       }
     ],
     "supersedes": [
       "pph-21-ptkp-2009"
     ],
     "supersededBy": [],
-    "notes": "PTKP: TK/0 = Rp 54.000.000; K/0 = Rp 58.500.000; K/1 = Rp 63.000.000; K/2 = Rp 67.500.000; K/3 = Rp 72.000.000. Belum ada perubahan sejak PMK 122/2015.",
+    "notes": "PTKP: TK/0 = Rp 54.000.000; K/0 = Rp 58.500.000; K/1 = Rp 63.000.000; K/2 = Rp 67.500.000; K/3 = Rp 72.000.000. PTKP Rp 54 juta (TK/0) ditetapkan PMK 101/PMK.010/2016 (YA 2016; PMK 122/2015 hanya menetapkan PTKP Rp 36 juta untuk YA 2015) — dan pasca UU HPP angka PTKP ini juga tertanam dalam UU 7/2021 Pasal 7 ayat (1). Belum ada perubahan angka sejak 2016.",
     "tags": [
       "pph-21",
       "ptkp",
       "pengurang",
       "berlaku"
     ],
-    "lastVerified": "2026-05-26",
+    "lastVerified": "2026-09-05",
     "examples": [
       {
         "scenario": "PTKP (Penghasilan Tidak Kena Pajak)",

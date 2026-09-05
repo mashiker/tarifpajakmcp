@@ -1,21 +1,19 @@
 {
   "api": "tarif-pajak-id",
   "version": "v1",
-  "generated": "2026-08-29T07:16:55.000Z",
+  "generated": "2026-09-05T23:07:01.000Z",
   "data": {
     "id": "pajak-daerah-parkir",
     "category": "Pajak Daerah",
     "taxType": "Pajak Daerah",
-    "transactionType": "Pajak Parkir",
-    "description": "Pajak atas penyelenggaraan tempat parkir.",
+    "transactionType": "PBJT Jasa Parkir (eks Pajak Parkir)",
+    "description": "Pajak Barang dan Jasa Tertentu (PBJT) atas jasa penyediaan tempat parkir. Sejak UU 1/2022, jasa parkir merupakan salah satu objek PBJT (bukan lagi 'Pajak Parkir' terpisah) dengan tarif paling tinggi 10% dari nilai konsumsi; besaran pastinya ditetapkan Perda dalam koridor maksimum 10%. Tarif s.d. 20% hanya sah pada rezim lama (PP 65/2001-UU 28/2009).",
     "rate": {
-      "type": "range",
-      "value": [
-        5,
-        20
-      ]
+      "type": "percentage",
+      "value": 10,
+      "effectiveRate": "Tarif paling tinggi 10% dari nilai konsumsi (Pasal 58 ayat (1) UU 1/2022); Perda menetapkan s.d. maksimum 10%"
     },
-    "taxBase": "Penerimaan parkir",
+    "taxBase": "Nilai konsumsi (penerimaan jasa parkir)",
     "payer": "WP Daerah",
     "recipient": "Pemerintah Daerah",
     "withholder": null,
@@ -25,25 +23,26 @@
     "legalBasis": [
       {
         "regulation": "UU 1/2022 (HKPD)",
-        "article": "Pasal 60",
-        "sourceUrl": "https://peraturan.bpk.go.id/Details/189054/uu-no-1-tahun-2022"
+        "article": "Pasal 58 ayat (1)",
+        "sourceUrl": "https://peraturan.bpk.go.id/Details/195696/uu-no-1-tahun-2022"
       }
     ],
     "supersedes": [],
     "supersededBy": [],
-    "notes": "Tarif 5-20%. Jakarta umumnya 15-20%.",
+    "notes": "Sejak UU 1/2022 (HKPD), pajak parkir dilebur ke PBJT Jasa Parkir dengan tarif paling tinggi 10% dari nilai konsumsi (Pasal 58 ayat (1)). Naik dari era UU 28/2009/PP 65/2001 yang membolehkan s.d. 20%. Ketentuan PBJT berlaku penuh sejak 5 Januari 2023; Perda daerah menyesuaikan dengan maksimum 10%.",
     "examples": [
       {
-        "scenario": "Parkir mall Rp 10.000",
-        "calculation": "20%×10rb",
-        "result": "Pajak=R2.000"
+        "scenario": "Parkir mall Rp 10.000 (tarif Perda 10%)",
+        "calculation": "10%×10rb",
+        "result": "Pajak = Rp 1.000"
       }
     ],
     "tags": [
       "pajak-daerah",
+      "pbjt",
       "parkir"
     ],
-    "lastVerified": "2026-05-28",
+    "lastVerified": "2026-09-05",
     "relatedEntries": {
       "sameCategory": [
         "pajak-daerah-hotel",

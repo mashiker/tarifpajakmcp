@@ -1,7 +1,7 @@
 {
   "api": "tarif-pajak-id",
   "version": "v1",
-  "generated": "2026-08-29T07:16:55.000Z",
+  "generated": "2026-09-05T23:07:01.000Z",
   "data": {
     "count": 15,
     "categories": [
@@ -20,7 +20,7 @@
         "count": 8
       },
       {
-        "category": "Pajak Daerah",
+        "category": "BPHTB",
         "taxType": "BPHTB",
         "slug": "bphtb",
         "description": "Bea Perolehan Hak atas Tanah dan Bangunan - Pajak yang dikenakan atas perolehan hak atas tanah dan/atau bangunan (UU 1/2022 HKPD berlaku penuh sejak 5 Januari 2025)",
@@ -30,7 +30,7 @@
         "category": "Cukai",
         "taxType": "Cukai",
         "slug": "cukai",
-        "description": "Cukai — pungutan negara atas barang tertentu (hasil tembakau, etil alkohol, MMEA, KMEA, rokok elektrik) — tarif 2025 = 2024 (dibekukan s.d. 2027)",
+        "description": "Cukai — pungutan negara atas barang tertentu (hasil tembakau, etil alkohol, MMEA, KMEA, rokok elektrik) — tarif 2025 = 2024; 2025-2026 terkonfirmasi tidak naik (2027 masih komitmen kebijakan)",
         "count": 3
       },
       {
@@ -41,7 +41,7 @@
         "count": 8
       },
       {
-        "category": "Pajak Daerah",
+        "category": "PBB",
         "taxType": "PBB",
         "slug": "pbb",
         "description": "Pajak Bumi dan Bangunan - Pajak atas bumi dan/atau bangunan yang dimiliki, dikuasai, dan/atau dimanfaatkan",
@@ -94,7 +94,7 @@
         "taxType": "PPh UMKM",
         "slug": "pph-umkm",
         "description": "Pajak Penghasilan atas penghasilan dari usaha UMKM - tarif final untuk WP yang memiliki peredaran bruto tertentu",
-        "count": 4
+        "count": 5
       },
       {
         "category": "PPN",

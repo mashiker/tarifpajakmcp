@@ -1,7 +1,7 @@
 # Tarif Pajak ID — LLM reference (llms-full.txt)
 
 > Database tarif pajak Indonesia, kanonik: https://tarif-pajak-id.pages.dev
-> Rilis: 2026-08-29 · versi 0.1.0 · sourceHash ca945dce06e5
+> Rilis: 2026-09-05 · versi 0.1.0 · sourceHash d562c4c7a8c0
 > Lisensi: MIT (kode) + CC-BY-SA 4.0 (data)
 
 ## Apa ini
@@ -16,7 +16,7 @@ Database referensi tarif pajak Indonesia yang machine-readable. Aturan memiliki:
 ## Statistik kanonik (data v2)
 - 67 aturan
 - 41 konsep
-- 7 kategori
+- 16 kategori
 - 49 aturan open-ended (tidak punya validToExclusive)
 - 47 aturan berstatus verified_primary (total di seluruh dataset)
 - 34 aturan berlaku saat ini (open-ended) DAN berstatus verified_primary
@@ -44,11 +44,20 @@ Setiap aturan punya status verifikasi. Hanya `verified_primary` yang boleh diruj
 - summary_only — berguna sebagai orientasi, BUKAN kalkulator. Jangan dijadikan dasar angka final tanpa sumber primer.
 
 ## Kategori (dengan jumlah aturan)
+- Bea Masuk — 0 aturan — https://tarif-pajak-id.pages.dev/kategori/bea-masuk
+- Bea Meterai — 0 aturan — https://tarif-pajak-id.pages.dev/kategori/bea-meterai
+- Bea Perolehan Hak atas Tanah dan Bangunan (BPHTB) — 0 aturan — https://tarif-pajak-id.pages.dev/kategori/bphtb
+- Cukai — 0 aturan — https://tarif-pajak-id.pages.dev/kategori/cukai
 - Illustrative fixtures — 5 aturan — https://tarif-pajak-id.pages.dev/kategori/illustrative
+- Pajak Bumi dan Bangunan (PBB-P2/PBB-P3) — 0 aturan — https://tarif-pajak-id.pages.dev/kategori/pbb
+- Pajak Daerah (UU 1/2022 HKPD) — 0 aturan — https://tarif-pajak-id.pages.dev/kategori/pajak-daerah
 - Pajak Penghasilan Badan — 8 aturan — https://tarif-pajak-id.pages.dev/kategori/pph-badan
 - Pajak Penghasilan Final Pasal 4(2) dan UMKM (PP 46/2013 / PP 23/2018 / PP 55/2022 / PP 20/2026) — 9 aturan — https://tarif-pajak-id.pages.dev/kategori/pph-final-umkm
 - Pajak Penghasilan Pasal 21 — 20 aturan — https://tarif-pajak-id.pages.dev/kategori/pph-21
+- Pajak Penghasilan Pasal 22 — 0 aturan — https://tarif-pajak-id.pages.dev/kategori/pph-22
 - Pajak Penghasilan Pasal 23 — 11 aturan — https://tarif-pajak-id.pages.dev/kategori/pph-23
+- Pajak Penghasilan Pasal 26 — 0 aturan — https://tarif-pajak-id.pages.dev/kategori/pph-26
+- Pajak Penjualan atas Barang Mewah (PPnBM) — 0 aturan — https://tarif-pajak-id.pages.dev/kategori/ppnbm
 - Pajak Pertambahan Nilai (PPN) — 13 aturan — https://tarif-pajak-id.pages.dev/kategori/ppn
 - Rezim Pajak Penghasilan Khusus (PPh Pasal 15 dan sejenisnya) — 1 aturan — https://tarif-pajak-id.pages.dev/kategori/pph-special-regimes
 

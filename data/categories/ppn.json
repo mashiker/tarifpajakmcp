@@ -33,6 +33,11 @@
           "sourceUrl": "https://peraturan.bpk.go.id/Details/313574"
         },
         {
+          "regulation": "PMK 53/2025",
+          "article": "Perubahan atas PMK 11/2025 (Ketentuan Nilai Lain sebagai DPP dan Besaran Tertentu PPN)",
+          "sourceUrl": "https://peraturan.bpk.go.id/Details/326338/pmk-no-53-tahun-2025"
+        },
+        {
           "regulation": "UU 7/2021 (HPP)",
           "article": "Pasal 7 ayat (1)",
           "sourceUrl": "https://peraturan.bpk.go.id/Details/185162/uu-no-7-tahun-2021"
@@ -43,7 +48,7 @@
         "ppn-10pct"
       ],
       "supersededBy": [],
-      "notes": "UU HPP menaikkan tarif PPN dari 10% menjadi 11% (2022) lalu 12% (2025+). PMK 131/2024 menetapkan: BKP mewah (terutang PPnBM — kapal pesiar/pesiar pribadi, pesawat udara pribadi, rumah HJE > Rp 30 Miliar pada penyerahan pertama kali) dikenai 12% atas DPP penuh; selain barang mewah DPP nilai lain 11/12 sehingga efektif 11%. PMK 11/2025 (ditetapkan & diundangkan 4 Februari 2025, diubah PMK 53/2025) menegaskan skema DPP Nilai Lain dan Besaran Tertentu PPN sebagai penerus PMK 121/2015. Ekspor tetap 0%.",
+      "notes": "UU HPP menaikkan tarif PPN dari 10% menjadi 11% (2022) lalu 12% (2025+). PMK 131/2024 menetapkan: BKP mewah (terutang PPnBM — kapal pesiar/pesiar pribadi, pesawat udara pribadi, rumah HJE > Rp 30 Miliar pada penyerahan pertama kali) dikenai 12% atas DPP penuh; selain barang mewah DPP nilai lain 11/12 sehingga efektif 11%. PMK 11/2025 (ditetapkan & diundangkan 4 Februari 2025, diubah PMK 53/2025) menegaskan skema DPP Nilai Lain dan Besaran Tertentu PPN sebagai penerus PMK 121/2015. Untuk impor dan PMSE, PMK 131/2024 menambah kategori BKP mewah: antara lain mobil mewah, sepeda motor dengan kapasitas mesin 250 cc atau lebih, dan perhiasan/logam mulia dengan HJE Rp 5.000.000 atau lebih per lapak — dikenai 12% penuh atas harga penuh tanpa DPP nilai lain. Ekspor tetap 0%.",
       "examples": [
         {
           "scenario": "Penjualan BKP selain barang mewah Rp 1.200.000",
@@ -59,7 +64,7 @@
         "dpp-nilai-lain",
         "berlaku"
       ],
-      "lastVerified": "2026-08-28"
+      "lastVerified": "2026-09-05"
     },
     {
       "id": "ppn-11pct-2022",
@@ -200,13 +205,13 @@
       "category": "PPN",
       "taxType": "PPN",
       "transactionType": "Impor Barang Kena Pajak",
-      "description": "PPN atas impor Barang Kena Pajak Berwujud yang dikenakan dan dipungut bersamaan dengan pemungutan Bea Masuk, Cukai, dan pungutan lainnya oleh Direktorat Jenderal Bea dan Cukai.",
+      "description": "PPN atas impor Barang Kena Pajak Berwujud yang dikenakan dan dipungut bersamaan dengan pemungutan Bea Masuk, Cukai, dan pungutan lainnya oleh Direktorat Jenderal Bea dan Cukai. Untuk BKP umum (selain barang mewah) beban efektif 11% via DPP nilai lain 11/12; BKP mewah impor dikenai 12% penuh atas nilai impor tanpa DPP nilai lain.",
       "rate": {
         "type": "percentage",
         "value": 11,
-        "effectiveRate": "11% (PMK 131/2024)"
+        "effectiveRate": "Barang umum: 12% × 11/12 = efektif 11% dari nilai impor (PMK 131/2024 jo. PMK 11/2025); BKP mewah impor: 12% penuh"
       },
-      "taxBase": "Nilai pabean + Bea Masuk + pungutan lain (CIF + BM + Cukai)",
+      "taxBase": "Nilai pabean + Bea Masuk + pungutan lain (CIF + BM + Cukai); selain barang mewah DPP nilai lain 11/12 × nilai impor",
       "payer": "Importir",
       "recipient": "Negara",
       "withholder": "Direktorat Jenderal Bea dan Cukai",
@@ -232,34 +237,40 @@
       ],
       "supersedes": [],
       "supersededBy": [],
-      "notes": "PPN impor = tarif PPN × (Nilai CIF + BM + Cukai). Tidak ada pemisahan PPN-in dan PPN-out seperti pada penyerahan domestik.",
+      "notes": "PPN impor = tarif PPN × DPP × (Nilai CIF + BM + Cukai). Sejak 1 Januari 2025 (PMK 131/2024 jo. PMK 11/2025): barang impor selain barang mewah memakai DPP nilai lain 11/12 sehingga efektif 11%; BKP mewah impor dikenai 12% penuh tanpa DPP nilai lain. Kategori BKP mewah impor meliputi antara lain mobil mewah, sepeda motor dengan kapasitas mesin 250 cc atau lebih, perhiasan/logam mulia dengan HJE Rp 5.000.000 atau lebih per lapak, dan barang mewah lainnya sesuai daftar PMK 131/2024. Tidak ada pemisahan PPN-in dan PPN-out seperti pada penyerahan domestik.",
       "examples": [
         {
-          "scenario": "Impor barang CIF USD 10.000 (Rp 160.000.000), BM 10%, PPN 11%",
-          "calculation": "BM = 10% × 160jt = 16jt. DPP = 160jt + 16jt = 176jt. PPN = 11% × 176jt",
-          "result": "PPN Impor = Rp 19.360.000"
+          "scenario": "Impor barang umum CIF USD 10.000 (Rp 160.000.000), BM 10%, PPN efektif 11%",
+          "calculation": "BM = 10% × 160jt = 16jt. DPP = 160jt + 16jt = 176jt. PPN = 12% × 11/12 × 176jt",
+          "result": "PPN Impor = Rp 19.360.000 (efektif 11%)"
+        },
+        {
+          "scenario": "Impor sepeda motor 250 cc (BKP mewah) CIF + BM = Rp 100.000.000",
+          "calculation": "12% × 100.000.000 (tanpa DPP nilai lain)",
+          "result": "PPN Impor = Rp 12.000.000"
         }
       ],
       "tags": [
         "ppn",
         "impor",
         "bkp",
+        "barang-mewah",
         "berlaku"
       ],
-      "lastVerified": "2026-05-27"
+      "lastVerified": "2026-09-05"
     },
     {
       "id": "ppn-pmse",
       "category": "PPN",
       "taxType": "PPN",
       "transactionType": "Penyerahan melalui Perdagangan Melalui Sistem Elektronik (PMSE)",
-      "description": "PPN atas penyerahan BKP dan/atau JKP melalui PMSE (e-commerce/marketplace) baik dari pedagang dalam negeri maupun luar negeri. Penyelenggara PMSE bertindak sebagai pemungut PPN.",
+      "description": "PPN atas penyerahan BKP dan/atau JKP melalui PMSE (e-commerce/marketplace) baik dari pedagang dalam negeri maupun luar negeri. Penyelenggara PMSE bertindak sebagai pemungut PPN. BKP umum dikenai efektif 11% via DPP nilai lain 11/12; BKP mewah yang disalurkan via PMSE dikenai 12% penuh atas harga jual tanpa DPP nilai lain.",
       "rate": {
         "type": "percentage",
         "value": 11,
-        "effectiveRate": "11% (PMK 131/2024)"
+        "effectiveRate": "Barang umum: 12% × 11/12 = efektif 11% (PMK 131/2024 jo. PMK 11/2025); BKP mewah via PMSE: 12% penuh"
       },
-      "taxBase": "Harga jual/penggantian yang disepakati (DPP)",
+      "taxBase": "Harga jual/penggantian yang disepakati (DPP); selain barang mewah DPP nilai lain 11/12 × harga jual",
       "payer": "Konsumen",
       "recipient": "Negara",
       "withholder": "Penyelenggara PMSE (marketplace)",
@@ -284,15 +295,16 @@
       ],
       "supersedes": [],
       "supersededBy": [],
-      "notes": "PPN PMSE dipungut oleh penyelenggara (Shopee, Tokopedia, dll). PMSE luar negeri (Amazon, dll) wajib mendaftar sebagai PKP dan memungut PPN. DPP untuk BKP melalui PMSE = harga jual yang disepakati.",
+      "notes": "PPN PMSE dipungut oleh penyelenggara (Shopee, Tokopedia, dll). PMSE luar negeri (Amazon, dll) wajib mendaftar sebagai PKP dan memungut PPN. DPP untuk BKP melalui PMSE = harga jual yang disepakati. Sejak 1 Januari 2025 (PMK 131/2024 jo. PMK 11/2025): barang PMSE selain barang mewah efektif 11% (DPP nilai lain 11/12); kategori BKP mewah via PMSE/impor — antara lain mobil mewah, sepeda motor ≥ 250 cc, perhiasan/logam mulia dengan HJE ≥ Rp 5.000.000 per lapak, dan barang mewah lainnya sesuai daftar PMK 131/2024 — dikenai 12% penuh atas harga penuh. Penyelenggara PMSE memungut sesuai tarif yang berlaku untuk barang tersebut.",
       "tags": [
         "ppn",
         "pmse",
         "e-commerce",
         "marketplace",
+        "barang-mewah",
         "berlaku"
       ],
-      "lastVerified": "2026-05-27",
+      "lastVerified": "2026-09-05",
       "examples": [
         {
           "scenario": "Penyerahan melalui Perdagangan Melalui Sistem Elektronik (PMSE) Rp 100.000.000",
@@ -333,14 +345,14 @@
       ],
       "supersedes": [],
       "supersededBy": [],
-      "notes": "Penyerahan jasa tenaga listrik di atas 6.600 VA (rumah tangga) dikenakan PPN. Di bawah 6.600 VA: tidak dipungut PPN (subtansi bukan JKP).",
+      "notes": "Penyerahan jasa tenaga listrik di atas 6.600 VA (rumah tangga) dikenakan PPN. Untuk daya sampai dengan 6.600 VA: penyerahan tetap JKP tetapi PPN tidak dipungut (fasilitas).",
       "tags": [
         "ppn",
         "listrik",
         "pln",
         "berlaku"
       ],
-      "lastVerified": "2026-05-27",
+      "lastVerified": "2026-09-05",
       "examples": [
         {
           "scenario": "Penyerahan Jasa Tenaga Listrik Rp 100.000.000",
@@ -520,11 +532,16 @@
           "regulation": "UU 42/2009",
           "article": "Pasal 16B",
           "sourceUrl": "https://peraturan.bpk.go.id/Details/45861/uu-no-42-tahun-2009"
+        },
+        {
+          "regulation": "PP 49/2022",
+          "article": "Impor dan/atau Penyerahan BKP Tertentu atau Pemanfaatan JKP Tertentu yang Tidak Dipungut PPN",
+          "sourceUrl": "https://peraturan.bpk.go.id/Details/232943/pp-no-49-tahun-2022"
         }
       ],
       "supersedes": [],
       "supersededBy": [],
-      "notes": "Fasilitas PPN tidak dipungut diberikan antara lain untuk: mesin dan peralatan industri tertentu, kapal, pesawat, kereta api, BKP untuk keperluan pendidikan/penelitian, BKP untuk perwakilan diplomatik, dll.",
+      "notes": "Fasilitas PPN tidak dipungut diberikan antara lain untuk: mesin dan peralatan industri tertentu, kapal, pesawat, kereta api, BKP untuk keperluan pendidikan/penelitian, BKP untuk perwakilan diplomatik, dll. Pelaksana fasilitas PPN tidak dipungut untuk BKP/JKP strategis diatur dalam PP 49/2022 (implementasi Pasal 16B UU HPP) beserta peraturan menteri turunannya.",
       "tags": [
         "ppn",
         "fasilitas",
@@ -546,82 +563,107 @@
       "category": "PPN",
       "taxType": "PPN",
       "transactionType": "Jasa Kegiatan Usaha Persewaan (JKP)",
-      "description": "PPN atas JKP (sewa menyewa BKP/JKP). PPN dipungut penyewa.",
+      "description": "PPN atas jasa kegiatan usaha persewaan (sewa menyewa tanah, bangunan, kendaraan, mesin, dan barang lain). Jasa persewaan diperlakukan sebagai penyerahan JKP biasa: PKP pemberi sewa (lessor) yang memungut PPN atas nilai sewa dan menerbitkan faktur pajak. Mekanisme 'penyewa sebagai pemungut PPN' (penerima jasa memungut) adalah warisan era UU 8/1983 dan sudah tidak berlaku.",
       "rate": {
         "type": "percentage",
-        "value": 11
+        "value": 11,
+        "effectiveRate": "11% (12% × 11/12 DPP nilai lain untuk selain barang mewah, PMK 131/2024 jo. PMK 11/2025)"
       },
-      "taxBase": "Dasar Pengenaan Pajak (DPP)",
-      "payer": "Konsumen / pembeli akhir",
+      "taxBase": "Nilai sewa/imbalan persewaan yang diterima atau yang seharusnya diterima oleh pemberi sewa (termasuk penerimaan angsuran/uang muka)",
+      "payer": "Penyewa (konsumen akhir)",
       "recipient": "Negara",
-      "withholder": null,
-      "effectiveFrom": "1984-04-01",
+      "withholder": "PKP pemberi sewa (lessor) selaku penyerah JKP",
+      "effectiveFrom": "2025-01-01",
       "effectiveTo": null,
       "status": "berlaku",
       "legalBasis": [
         {
           "regulation": "UU 7/2021 (HPP)",
-          "article": "Pasal 4 ayat (3) huruf a angka 2",
+          "article": "Pasal 4 ayat (1) dan ayat (3)",
           "sourceUrl": "https://peraturan.bpk.go.id/Details/185162/uu-no-7-tahun-2021"
+        },
+        {
+          "regulation": "PP 1/2012 (Pelaksanaan UU PPN dan PPnBM, jo. PP 41/2021)",
+          "article": "Pasal 2 (usaha persewaan sebagai JKP) dan Pasal 20 (PKP memungut PPN)",
+          "sourceUrl": "https://jdih.kemenkeu.go.id/api/download/FullText/2012/1TAHUN2012PP.htm"
         }
       ],
       "supersedes": [],
       "supersededBy": [],
-      "notes": "JKP diperlakukan sebagai penyerahan BKP/JKP yang terutang PPN. Penyewa = pemungut PPN.",
+      "notes": "Jasa persewaan termasuk JKP sejak UU PPN (Pasal 4 ayat (1) menyebut secara eksplisit kegiatan usaha persewaan); penyerahannya terjadi pada saat penerimaan pembayaran (Pasal 4 ayat (3)). PKP pemberi sewa wajib memungut PPN dan menerbitkan faktur pajak atas penerimaan sewa. Pemberi sewa yang bukan PKP tidak memungut PPN atas sewa yang diserahkannya. Panduan resmi DJP/Kemenkeu dan praktik konsultan pajak konsisten bahwa pemungut PPN sewa adalah pemberi sewa yang merupakan PKP, bukan penyewa.",
       "examples": [
         {
-          "scenario": "Transaksi Jasa Kegiatan Usaha Persewaan (JKP) Rp 100.000.000",
-          "calculation": "11% × 100.000.000",
-          "result": "PPN = Rp 11.000.000"
+          "scenario": "Sewa gedung Rp 100.000.000 oleh PKP pemberi sewa",
+          "calculation": "11% (12% × 11/12) × 100.000.000",
+          "result": "PPN = Rp 11.000.000, dipungut dan difakturkan oleh PKP pemberi sewa"
         }
       ],
       "tags": [
         "ppn",
         "detail",
+        "persewaan",
+        "sewa",
         "berlaku"
       ],
-      "lastVerified": "2026-05-28"
+      "lastVerified": "2026-09-05"
     },
     {
       "id": "ppn-dpp-penghitungan",
       "category": "PPN",
       "taxType": "PPN",
       "transactionType": "Dasar Pengenaan Pajak (DPP) PPN",
-      "description": "Aturan penghitungan DPP untuk PPN. DPP umum = harga jual/penggantian/impor.",
+      "description": "Aturan penghitungan Dasar Pengenaan Pajak (DPP) PPN. DPP umum = harga jual/penggantian/nilai impor/nilai ekspor. Sejak 1 Januari 2025, untuk penyerahan BKP/JKP selain barang mewah DPP menggunakan nilai lain 11/12 dari harga jual sehingga beban efektif 11% dari tarif dasar 12% (PMK 131/2024 jo. PMK 11/2025); BKP mewah memakai DPP penuh.",
       "rate": {
         "type": "percentage",
-        "value": 11
+        "value": 11,
+        "effectiveRate": "12% × 11/12 = 11% untuk selain barang mewah; 12% penuh untuk BKP mewah"
       },
       "taxBase": "Dasar Pengenaan Pajak (DPP)",
       "payer": "Konsumen / pembeli akhir",
       "recipient": "Negara",
       "withholder": null,
-      "effectiveFrom": "1984-04-01",
+      "effectiveFrom": "2025-01-01",
       "effectiveTo": null,
       "status": "berlaku",
       "legalBasis": [
         {
-          "regulation": "UU 8/1983",
-          "article": "Pasal 8",
-          "sourceUrl": "https://peraturan.bpk.go.id/Details/44024/uu-no-8-tahun-1983"
+          "regulation": "UU 7/2021 (HPP)",
+          "article": "Pasal 11 (Dasar Pengenaan Pajak)",
+          "sourceUrl": "https://peraturan.bpk.go.id/Details/185162/uu-no-7-tahun-2021"
+        },
+        {
+          "regulation": "UU 42/2009",
+          "article": "Pasal 11",
+          "sourceUrl": "https://peraturan.bpk.go.id/Details/45861/uu-no-42-tahun-2009"
+        },
+        {
+          "regulation": "PMK 131/2024",
+          "article": "Pasal 2-3",
+          "sourceUrl": "https://peraturan.bpk.go.id/Details/204066/pmk-no-131-tahun-2024"
+        },
+        {
+          "regulation": "PMK 11/2025",
+          "article": "Pasal 2-3 (DPP Nilai Lain & Besaran Tertentu PPN)",
+          "sourceUrl": "https://peraturan.bpk.go.id/Details/313574"
         }
       ],
       "supersedes": [],
       "supersededBy": [],
-      "notes": "DPP PPN = Harga Jual/Penggantian/Nilai Impor/Nilai Ekspor. Industri tertentu: DPP = 65-100% HJE.",
+      "notes": "DPP PPN = Harga Jual/Penggantian/Nilai Impor/Nilai Ekspor (Pasal 11 UU PPN). Sejak 1 Januari 2025 (PMK 131/2024 jo. PMK 11/2025): BKP mewah → DPP penuh dengan tarif 12%; selain barang mewah → DPP nilai lain 11/12 (efektif 11%). Frasa 'industri tertentu: DPP = 65-100% HJE' adalah rezim lama pra-UU HPP dan sudah tidak digunakan.",
       "examples": [
         {
-          "scenario": "Transaksi Dasar Pengenaan Pajak (DPP) PPN Rp 100.000.000",
-          "calculation": "11% × 100.000.000",
-          "result": "PPN = Rp 11.000.000"
+          "scenario": "Penyerahan BKP selain barang mewah Rp 100.000.000",
+          "calculation": "12% × (11/12 × 100.000.000)",
+          "result": "PPN = Rp 11.000.000 (efektif 11%)"
         }
       ],
       "tags": [
         "ppn",
         "detail",
+        "dpp-nilai-lain",
         "berlaku"
       ],
-      "lastVerified": "2026-05-28"
+      "lastVerified": "2026-09-05"
     },
     {
       "id": "ppn-pengkreditan",
@@ -642,9 +684,14 @@
       "status": "berlaku",
       "legalBasis": [
         {
-          "regulation": "UU 8/1983",
+          "regulation": "UU 7/2021 (HPP)",
+          "article": "Pasal 9 (Pajak Masukan)",
+          "sourceUrl": "https://peraturan.bpk.go.id/Details/185162/uu-no-7-tahun-2021"
+        },
+        {
+          "regulation": "UU 42/2009",
           "article": "Pasal 9",
-          "sourceUrl": "https://peraturan.bpk.go.id/Details/44024/uu-no-8-tahun-1983"
+          "sourceUrl": "https://peraturan.bpk.go.id/Details/45861/uu-no-42-tahun-2009"
         }
       ],
       "supersedes": [],
@@ -662,7 +709,7 @@
         "detail",
         "berlaku"
       ],
-      "lastVerified": "2026-05-28"
+      "lastVerified": "2026-09-05"
     }
   ]
 }

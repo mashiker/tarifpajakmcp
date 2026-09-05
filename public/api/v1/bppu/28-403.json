@@ -1,16 +1,23 @@
 {
   "api": "tarif-pajak-id",
   "version": "v1",
-  "generated": "2026-08-29T07:16:55.000Z",
+  "generated": "2026-09-05T23:07:01.000Z",
   "data": {
     "prefix": "28-403",
-    "count": 1,
+    "count": 2,
     "codes": [
       {
         "kode": "28-403-02",
         "nama": "Persewaan Tanah dan/atau Bangunan",
         "tarif": 10,
         "entryId": "pph-23-sewa-tanah-bangunan",
+        "entryTransactionType": "Sewa Tanah dan/atau Bangunan"
+      },
+      {
+        "kode": "28-403-02",
+        "nama": "Persewaan Tanah dan/atau Bangunan",
+        "tarif": 10,
+        "entryId": "pph-final-sewa-tanah",
         "entryTransactionType": "Sewa Tanah dan/atau Bangunan"
       }
     ]

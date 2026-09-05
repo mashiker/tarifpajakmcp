@@ -22,11 +22,6 @@
       "status": "berlaku",
       "legalBasis": [
         {
-          "regulation": "PP 60/2023",
-          "article": "Pasal 2",
-          "sourceUrl": "https://peraturan.go.id/id/pp-no-60-tahun-2023"
-        },
-        {
           "regulation": "PMK 51/2025",
           "article": "Pasal 3-4 (daftar barang impor)",
           "sourceUrl": "https://jdih.kemenkeu.go.id/dok/pmk-51-tahun-2025"
@@ -40,7 +35,7 @@
       ],
       "supersedes": [],
       "supersededBy": [],
-      "notes": "Tarif 7,5% untuk impor yang tidak menggunakan API atau menggunakan API umum (selain daftar barang impor tertentu yang dikenai 10% dan kedelai/gandum/tepung terigu API 0,5%). Impor dengan API produsen: 2,5%. Impor atas barang yang tidak dikuasai: 7,5% × harga jual lelang. Tanpa NPWP: tarif tidak final × 2. Daftar barang impor diperbarui melalui PMK 51/2025 (menggantikan PMK 34/PMK.010/2017 jo. PMK 41/PMK.010/2022 yang dicabut via PMK 81/2024).",
+      "notes": "Tarif 7,5% untuk impor yang tidak menggunakan API atau menggunakan API umum (selain daftar barang impor tertentu yang dikenai 10% dan kedelai/gandum/tepung terigu API 0,5%). Impor dengan API produsen: 2,5%. Impor atas barang yang tidak dikuasai: 7,5% × harga jual lelang. Tanpa NPWP: tarif tidak final × 2. Daftar barang impor diperbarui melalui PMK 51/2025 (mencabut dan menggantikan PMK 34/PMK.010/2017 jo. PMK 41/PMK.010/2022).",
       "tags": [
         "pph-22",
         "impor",
@@ -82,11 +77,6 @@
       "status": "berlaku",
       "legalBasis": [
         {
-          "regulation": "PP 60/2023",
-          "article": "Pasal 2",
-          "sourceUrl": "https://peraturan.go.id/id/pp-no-60-tahun-2023"
-        },
-        {
           "regulation": "PMK 51/2025",
           "article": "Pasal 3 (Lampiran daftar barang impor tertentu)",
           "sourceUrl": "https://jdih.kemenkeu.go.id/dok/pmk-51-tahun-2025"
@@ -99,7 +89,7 @@
       ],
       "supersedes": [],
       "supersededBy": [],
-      "notes": "Band 10% berlaku untuk barang dalam daftar PMK terlepas dari jenis API. Historis daftar: PMK 132/PMK.010/2015 → PMK 34/PMK.010/2017 → PMK 110/PMK.010/2018 → PMK 41/PMK.010/2022 (berlaku 1 April 2022, menaikkan banyak barang konsumsi dari 7,5% ke 10%) → PMK 41/2022 dicabut per 1 Januari 2025 via PMK 81/2024 → kini PMK 51/2025 (2025). Kedelai, gandum, dan tepung terigu oleh importir ber-API dikenai 0,5%.",
+      "notes": "Band 10% berlaku untuk barang dalam daftar PMK terlepas dari jenis API. Historis daftar: PMK 132/PMK.010/2015 → PMK 34/PMK.010/2017 → PMK 110/PMK.010/2018 → PMK 41/PMK.010/2022 (berlaku 1 April 2022, menaikkan banyak barang konsumsi dari 7,5% ke 10%) → dicabut dan diganti PMK 51/2025 (efektif 2025). Kedelai, gandum, dan tepung terigu oleh importir ber-API dikenai 0,5%.",
       "tags": [
         "pph-22",
         "impor",
@@ -135,9 +125,14 @@
       "status": "berlaku",
       "legalBasis": [
         {
-          "regulation": "PP 60/2023",
-          "article": "Pasal 3",
-          "sourceUrl": "https://peraturan.go.id/id/pp-no-60-tahun-2023"
+          "regulation": "UU 7/2021 (HPP)",
+          "article": "Pasal 22",
+          "sourceUrl": "https://peraturan.bpk.go.id/Details/185162/uu-no-7-tahun-2021"
+        },
+        {
+          "regulation": "PMK 51/2025",
+          "article": "Pemungutan atas pembelian barang/bahan untuk kegiatan usaha (daftar PMK)",
+          "sourceUrl": "https://jdih.kemenkeu.go.id/dok/pmk-51-tahun-2025"
         }
       ],
       "supersedes": [],
@@ -175,10 +170,13 @@
       "category": "PPh",
       "taxType": "PPh 22",
       "transactionType": "Penjualan Barang Tertentu oleh Badan Usaha Industri Tertentu",
-      "description": "Pemungutan PPh 22 atas penjualan barang yang sangat diperlukan oleh masyarakat luas seperti bahan bakar, gas, pupuk, dan lain-lain.",
+      "description": "Pemungutan PPh 22 atas penjualan hasil produksi oleh badan usaha/industri tertentu dengan tarif yang BERVARIASI per jenis industri/komoditas sesuai daftar pada peraturan pelaksana (kini PMK 51/2025), dari 0,1% hingga 5,0% — bukan tarif tunggal.",
       "rate": {
-        "type": "percentage",
-        "value": 0.5
+        "type": "range",
+        "value": [
+          0.1,
+          5.0
+        ]
       },
       "taxBase": "Harga jual bruto (DPP)",
       "payer": "Pembeli",
@@ -189,9 +187,14 @@
       "status": "berlaku",
       "legalBasis": [
         {
-          "regulation": "PP 60/2023",
-          "article": "Pasal 4",
-          "sourceUrl": "https://peraturan.go.id/id/pp-no-60-tahun-2023"
+          "regulation": "UU 7/2021 (HPP)",
+          "article": "Pasal 22",
+          "sourceUrl": "https://peraturan.bpk.go.id/Details/185162/uu-no-7-tahun-2021"
+        },
+        {
+          "regulation": "PMK 51/2025",
+          "article": "Daftar industri/barang yang dikenai tarif tertentu (0,1% - 5,0%)",
+          "sourceUrl": "https://jdih.kemenkeu.go.id/dok/pmk-51-tahun-2025"
         }
       ],
       "supersedes": [],
@@ -199,10 +202,10 @@
       "tags": [
         "pph-22",
         "penjualan",
-        "bahan-bakar",
+        "industri",
         "berlaku"
       ],
-      "lastVerified": "2026-05-26",
+      "lastVerified": "2026-09-05",
       "bppuKode": [
         {
           "kode": "22-100-07",
@@ -372,9 +375,9 @@
       ],
       "examples": [
         {
-          "scenario": "Penjualan Barang Tertentu oleh Badan Usaha Industri Tertentu Rp 100.000.000",
-          "calculation": "0.5% × 100.000.000",
-          "result": "Pajak = Rp 500.000"
+          "scenario": "Penjualan hasil produksi industri semen kepada distributor Rp 100.000.000 (kode 22-100-07)",
+          "calculation": "0.25% × 100.000.000",
+          "result": "Pajak = Rp 250.000 (tarif menyesuaikan jenis industri; lihat daftar bppuKode)"
         }
       ]
     },
@@ -396,10 +399,6 @@
       "effectiveTo": null,
       "status": "berlaku",
       "legalBasis": [
-        {
-          "regulation": "PP 60/2023",
-          "article": "Pasal 2 ayat (1)"
-        },
         {
           "regulation": "UU 7/2021 (HPP)",
           "article": "Pasal 22",
@@ -455,10 +454,6 @@
       "status": "berlaku",
       "legalBasis": [
         {
-          "regulation": "PP 60/2023",
-          "article": "Pasal 3 ayat (1)"
-        },
-        {
           "regulation": "UU 7/2021 (HPP)",
           "article": "Pasal 22",
           "sourceUrl": "https://peraturan.bpk.go.id/Details/185162/uu-no-7-tahun-2021"
@@ -507,10 +502,6 @@
       "effectiveTo": null,
       "status": "berlaku",
       "legalBasis": [
-        {
-          "regulation": "PP 60/2023",
-          "article": "Pasal 2 ayat (2)"
-        },
         {
           "regulation": "UU 7/2021 (HPP)",
           "article": "Pasal 22",
@@ -562,10 +553,6 @@
       "status": "berlaku",
       "legalBasis": [
         {
-          "regulation": "PP 60/2023",
-          "article": "Pasal 3 ayat (2)"
-        },
-        {
           "regulation": "UU 7/2021 (HPP)",
           "article": "Pasal 22",
           "sourceUrl": "https://peraturan.bpk.go.id/Details/185162/uu-no-7-tahun-2021"
@@ -614,10 +601,6 @@
       "effectiveTo": null,
       "status": "berlaku",
       "legalBasis": [
-        {
-          "regulation": "PP 60/2023",
-          "article": "Pasal 4 ayat (1)"
-        },
         {
           "regulation": "UU 7/2021 (HPP)",
           "article": "Pasal 22",
@@ -674,10 +657,6 @@
       "status": "berlaku",
       "legalBasis": [
         {
-          "regulation": "PP 60/2023",
-          "article": "Pasal 4 ayat (2)"
-        },
-        {
           "regulation": "UU 7/2021 (HPP)",
           "article": "Pasal 22",
           "sourceUrl": "https://peraturan.bpk.go.id/Details/185162/uu-no-7-tahun-2021"
@@ -719,25 +698,23 @@
       "category": "PPh",
       "taxType": "PPh 22",
       "transactionType": "Transaksi Aset Kripto",
-      "description": "Pemungutan PPh 22 atas penghasilan sehubungan dengan aset kripto yang dipungut oleh penyelenggara perdagangan melalui sistem elektronik.",
+      "description": "Pemungutan PPh Pasal 22 FINAL sebesar 0,21% dari nilai penjualan aset kripto yang dilakukan melalui Penyelenggara Perdagangan Melalui Sistem Elektronik (PPMSE) aset kripto, berlaku sejak 1 Agustus 2025 berdasarkan PMK 50/2025.",
       "rate": {
-        "type": "range",
-        "value": [
-          0.1,
-          0.2
-        ]
+        "type": "percentage",
+        "value": 0.21
       },
       "taxBase": "Nilai transaksi penjualan aset kripto",
-      "payer": "Pedagang/pemilik aset kripto",
+      "payer": "Penjual/pemilik aset kripto",
       "recipient": "Negara",
-      "withholder": "Penyelenggara perdagangan kripto (exchange)",
-      "effectiveFrom": "2024-01-01",
+      "withholder": "Penyelenggara perdagangan kripto (exchange/PPMSE aset kripto)",
+      "effectiveFrom": "2025-08-01",
       "effectiveTo": null,
       "status": "berlaku",
       "legalBasis": [
         {
-          "regulation": "PP 60/2023",
-          "article": "Pasal 4 ayat (3)"
+          "regulation": "PMK 50/2025",
+          "article": "Pasal 11 ayat (1)",
+          "sourceUrl": "https://datacenter.ortax.org/ortax/aturan/show/26356"
         },
         {
           "regulation": "UU 7/2021 (HPP)",
@@ -747,7 +724,7 @@
       ],
       "supersedes": [],
       "supersededBy": [],
-      "notes": "Pedagang fisik aset kripto: 0,1%. Bukan pedagang fisik: 0,2%.",
+      "notes": "Sejak 1 Agustus 2025 (PMK 50/2025): PPh Pasal 22 final TUNGGAL 0,21% dari nilai penjualan aset kripto melalui penyelenggara PPMSE aset kripto, menggantikan tarif lama 0,1% (pedagang fisik aset kripto) / 0,2% (bukan pedagang fisik) era PMK 68/PMK.03/2022. PPN atas penjualan aset kripto juga DIHAPUS karena kripto dipersamakan dengan aset keuangan (rangkaian UU P2SK).",
       "tags": [
         "pph-22",
         "kripto",
@@ -755,24 +732,24 @@
         "final",
         "berlaku"
       ],
-      "lastVerified": "2026-05-27",
+      "lastVerified": "2026-09-05",
       "bppuKode": [
         {
           "kode": "22-405-01",
           "nama": "Penghasilan Sehubungan dengan Aset Kripto yang dipungut oleh Penyelenggara Perdagangan Melalui Sistem Elektronik yang Merupakan Pedagang Fisik Aset Kripto",
-          "tarif": 0.1
+          "tarif": 0.21
         },
         {
           "kode": "22-405-02",
           "nama": "Penghasilan Sehubungan dengan Aset Kripto yang dipungut oleh Penyelenggara Perdagangan Melalui Sistem Elektronik yang Bukan Merupakan Pedagang Fisik Aset Kripto",
-          "tarif": 0.2
+          "tarif": 0.21
         }
       ],
       "examples": [
         {
-          "scenario": "Transaksi Aset Kripto Rp 100.000.000",
-          "calculation": "Tarif 0.1%-0.2% × 100jt",
-          "result": "Pajak = Rp 100.000 - Rp 200.000"
+          "scenario": "Penjualan aset kripto Rp 100.000.000 via exchange (per 1 Agustus 2025)",
+          "calculation": "0.21% × 100.000.000",
+          "result": "PPh 22 final = Rp 210.000"
         }
       ]
     },
@@ -780,8 +757,8 @@
       "id": "pph-22-pre2024",
       "category": "PPh",
       "taxType": "PPh 22",
-      "transactionType": "Tarif PPh 22 Pra-PP 60/2023",
-      "description": "Tarif PPh 22 sebelum PP 60/2023 berlaku, masih berdasarkan PP 94/2010 dan KMK 523/2002.",
+      "transactionType": "Tarif PPh 22 Pra-PMK 41/2022",
+      "description": "Tarif PPh 22 sebelum era daftar PMK termutakhir (PMK 41/2022 dan PMK 51/2025), masih berdasarkan rangkaian PMK pelaksana pemungutan PPh 22 (PMK 154/PMK.03/2010 dan perubahannya).",
       "rate": {
         "type": "range",
         "value": [
@@ -798,8 +775,8 @@
       "status": "diubah",
       "legalBasis": [
         {
-          "regulation": "PP 94/2010",
-          "article": "Pasal 2-4"
+          "regulation": "PMK 154/PMK.03/2010",
+          "article": "Pemungutan PPh Pasal 22 atas penyerahan barang dan kegiatan di bidang impor atau bidang lain (jo. perubahannya)"
         },
         {
           "regulation": "UU 36/2008",
@@ -814,16 +791,16 @@
         "pph-22-impor-2024",
         "pph-22-penjualan-barang-2024"
       ],
-      "notes": "Tarif pra-PP 60/2023: Impor non-API 7,5%, API produsen 2,5%, API umum 7,5%. Penjualan BBM 0,5%. Pembelian bahan industri 0,25%. Bendaharawan 1,5%.",
+      "notes": "Tarif pra-era PMK 41/2022/PMK 51/2025: Impor non-API 7,5%, API produsen 2,5%, API umum 7,5%. Penjualan BBM 0,5%. Pembelian bahan industri 0,25%. Bendaharawan 1,5%.",
       "tags": [
         "pph-22",
         "historis",
-        "pp-94-2010"
+        "pmk-154-2010"
       ],
       "lastVerified": "2026-05-27",
       "examples": [
         {
-          "scenario": "Tarif PPh 22 Pra-PP 60/2023 Rp 100.000.000",
+          "scenario": "Tarif PPh 22 Pra-PMK 41/2022 Rp 100.000.000",
           "calculation": "Tarif 0.25%-7.5% × 100jt",
           "result": "Pajak = Rp 250.000 - Rp 7.500.000"
         }

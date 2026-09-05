@@ -1,16 +1,19 @@
 {
   "api": "tarif-pajak-id",
   "version": "v1",
-  "generated": "2026-08-29T07:16:55.000Z",
+  "generated": "2026-09-05T23:07:01.000Z",
   "data": {
     "id": "pph-22-penjualan-barang-2024",
     "category": "PPh",
     "taxType": "PPh 22",
     "transactionType": "Penjualan Barang Tertentu oleh Badan Usaha Industri Tertentu",
-    "description": "Pemungutan PPh 22 atas penjualan barang yang sangat diperlukan oleh masyarakat luas seperti bahan bakar, gas, pupuk, dan lain-lain.",
+    "description": "Pemungutan PPh 22 atas penjualan hasil produksi oleh badan usaha/industri tertentu dengan tarif yang BERVARIASI per jenis industri/komoditas sesuai daftar pada peraturan pelaksana (kini PMK 51/2025), dari 0,1% hingga 5,0% — bukan tarif tunggal.",
     "rate": {
-      "type": "percentage",
-      "value": 0.5
+      "type": "range",
+      "value": [
+        0.1,
+        5
+      ]
     },
     "taxBase": "Harga jual bruto (DPP)",
     "payer": "Pembeli",
@@ -21,9 +24,14 @@
     "status": "berlaku",
     "legalBasis": [
       {
-        "regulation": "PP 60/2023",
-        "article": "Pasal 4",
-        "sourceUrl": "https://peraturan.go.id/id/pp-no-60-tahun-2023"
+        "regulation": "UU 7/2021 (HPP)",
+        "article": "Pasal 22",
+        "sourceUrl": "https://peraturan.bpk.go.id/Details/185162/uu-no-7-tahun-2021"
+      },
+      {
+        "regulation": "PMK 51/2025",
+        "article": "Daftar industri/barang yang dikenai tarif tertentu (0,1% - 5,0%)",
+        "sourceUrl": "https://jdih.kemenkeu.go.id/dok/pmk-51-tahun-2025"
       }
     ],
     "supersedes": [],
@@ -31,10 +39,10 @@
     "tags": [
       "pph-22",
       "penjualan",
-      "bahan-bakar",
+      "industri",
       "berlaku"
     ],
-    "lastVerified": "2026-05-26",
+    "lastVerified": "2026-09-05",
     "bppuKode": [
       {
         "kode": "22-100-07",
@@ -204,9 +212,9 @@
     ],
     "examples": [
       {
-        "scenario": "Penjualan Barang Tertentu oleh Badan Usaha Industri Tertentu Rp 100.000.000",
-        "calculation": "0.5% × 100.000.000",
-        "result": "Pajak = Rp 500.000"
+        "scenario": "Penjualan hasil produksi industri semen kepada distributor Rp 100.000.000 (kode 22-100-07)",
+        "calculation": "0.25% × 100.000.000",
+        "result": "Pajak = Rp 250.000 (tarif menyesuaikan jenis industri; lihat daftar bppuKode)"
       }
     ],
     "relatedEntries": {
